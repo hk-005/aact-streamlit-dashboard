@@ -1,12 +1,21 @@
 ﻿import json
 from pathlib import Path
 import pandas as pd
+import plotly.express as px
 import streamlit as st
 from table_utils import render_dataframe
-st.set_page_config(page_title="AACT Combination 2 Dashboard", layout="wide")
+
+st.set_page_config(
+    page_title="AACT Clinical Trials Dashboard",
+    page_icon="📊",
+    layout="wide",
+)
+
 st.title("Clinical Trials: Global Footprint & Sponsorship")
+st.caption("Interactive dashboard built from AACT summary exports (Combination 2: Studies, Sponsors, Facilities, Countries)")
 
 DATA_DIR = Path(__file__).parent / "data_summary"
+
 
 @st.cache_data
 def load_kpis() -> dict:
@@ -15,6 +24,7 @@ def load_kpis() -> dict:
         return {}
     return json.loads(kpi_path.read_text(encoding="utf-8"))
 
+
 @st.cache_data
 def load_csv(filename: str) -> pd.DataFrame:
     path = DATA_DIR / filename
@@ -22,30 +32,205 @@ def load_csv(filename: str) -> pd.DataFrame:
         return pd.DataFrame()
     return pd.read_csv(path)
 
+
+def find_col(df: pd.DataFrame, candidates: list[str], fallback_idx: int = 0) -> str:
+    lower_map = {c.lower(): c for c in df.columns}
+    for name in candidates:
+        if name.lower() in lower_map:
+            return lower_map[name.lower()]
+    return df.columns[fallback_idx]
+
+
+def find_num_col(df: pd.DataFrame) -> str | None:
+    nums = df.select_dtypes(include="number").columns.tolist()
+    return nums[-1] if nums else None
+
+
+# --- Load Data ---
 kpis = load_kpis()
+yearly = load_csv("yearly_starts.csv")
+agency = load_csv("agency_summary.csv")
+phase_agency = load_csv("phase_agency.csv")
+countries = load_csv("countries_summary.csv")
+cities = load_csv("top_cities.csv")
+sponsors = load_csv("top_sponsors.csv")
+
+# --- Sidebar Filters ---
+st.sidebar.header("Dashboard Filters")
+top_n = st.sidebar.slider("Top N items (Cities / Sponsors / Countries)", 5, 30, 15)
+
+if not yearly.empty and "year" in yearly.columns:
+    yr_vals = pd.to_numeric(yearly["year"], errors="coerce").dropna().astype(int)
+    if not yr_vals.empty:
+        yr_min, yr_max = int(yr_vals.min()), int(yr_vals.max())
+        year_range = st.sidebar.slider("Year Range", yr_min, yr_max, (max(yr_min, yr_max - 15), yr_max))
+        yearly = yearly[yearly["year"].between(year_range[0], year_range[1])]
+
+# --- KPI Row ---
 if kpis:
     cols = st.columns(len(kpis))
     for col, (label, value) in zip(cols, kpis.items()):
-        col.metric(label.replace("_", " ").title(), f"{value:,}" if isinstance(value, (int, float)) else value)
+        display_val = f"{value:,}" if isinstance(value, (int, float)) else value
+        col.metric(label.replace("_", " ").title(), display_val)
 
-datasets = {
-    "Yearly Starts": "yearly_starts.csv",
-    "Agency Summary": "agency_summary.csv",
-    "Phase by Agency": "phase_agency.csv",
-    "Countries Summary": "countries_summary.csv",
-    "Top Cities": "top_cities.csv",
-    "Top Sponsors": "top_sponsors.csv",
-}
+st.divider()
 
-for title, filename in datasets.items():
-    df = load_csv(filename)
-    st.subheader(title)
-    if df.empty:
-        st.info(f"{filename} not found or empty.")
-        continue
-    render_dataframe(df, key=f"tbl_{filename}")
-    numeric_cols = df.select_dtypes(include="number").columns.tolist()
-    if len(df.columns) >= 2 and numeric_cols:
-        idx_col = df.columns[0]
-        val_col = numeric_cols[-1]
-        st.bar_chart(df.set_index(idx_col)[val_col].head(20))
+# --- Tabs ---
+tab_overview, tab_geo, tab_sponsors, tab_data = st.tabs(
+    ["Overview & Trends", "Global Footprint", "Sponsors & Phases", "Data Explorer"]
+)
+
+# === TAB 1: OVERVIEW & TRENDS ===
+with tab_overview:
+    c1, c2 = st.columns((1.4, 1))
+
+    with c1:
+        st.subheader("Yearly Trial Starts (Area Chart)")
+        if not yearly.empty:
+            val_col = find_num_col(yearly)
+            y_col = find_col(yearly, ["year", "start_year"])
+            if val_col:
+                fig_yr = px.area(
+                    yearly.sort_values(y_col),
+                    x=y_col,
+                    y=val_col,
+                    markers=True,
+                    labels={y_col: "Year", val_col: val_col.replace("_", " ").title()},
+                    template="plotly_dark",
+                )
+                fig_yr.update_xaxes(type="category")
+                fig_yr.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=380)
+                st.plotly_chart(fig_yr, use_container_width=True)
+        else:
+            st.info("yearly_starts.csv not found.")
+
+    with c2:
+        st.subheader("Trials by Agency Class (Donut Chart)")
+        if not agency.empty:
+            val_col = find_num_col(agency)
+            cat_col = find_col(agency, ["agency_class", "agency"])
+            if val_col:
+                fig_ag = px.pie(
+                    agency,
+                    names=cat_col,
+                    values=val_col,
+                    hole=0.5,
+                    template="plotly_dark",
+                )
+                fig_ag.update_traces(textposition="inside", textinfo="percent+label")
+                fig_ag.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=380, showlegend=False)
+                st.plotly_chart(fig_ag, use_container_width=True)
+        else:
+            st.info("agency_summary.csv not found.")
+
+# === TAB 2: GLOBAL FOOTPRINT ===
+with tab_geo:
+    st.subheader("Global Distribution of Clinical Trials (World Map)")
+    if not countries.empty:
+        c_col = find_col(countries, ["country", "name"])
+        val_col = find_num_col(countries)
+        if val_col:
+            fig_map = px.choropleth(
+                countries,
+                locations=c_col,
+                locationmode="country names",
+                color=val_col,
+                color_continuous_scale="Tealgrn",
+                labels={val_col: val_col.replace("_", " ").title()},
+                template="plotly_dark",
+            )
+            fig_map.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=420)
+            st.plotly_chart(fig_map, use_container_width=True)
+
+    g1, g2 = st.columns(2)
+    with g1:
+        st.subheader(f"Top {top_n} Countries (Horizontal Bar)")
+        if not countries.empty:
+            c_col = find_col(countries, ["country", "name"])
+            val_col = find_num_col(countries)
+            if val_col:
+                top_c = countries.sort_values(val_col, ascending=False).head(top_n)
+                fig_c = px.bar(
+                    top_c.sort_values(val_col, ascending=True),
+                    x=val_col,
+                    y=c_col,
+                    orientation="h",
+                    color=val_col,
+                    color_continuous_scale="Blues",
+                    template="plotly_dark",
+                )
+                fig_c.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=10, t=10, b=10), height=420)
+                st.plotly_chart(fig_c, use_container_width=True)
+
+    with g2:
+        st.subheader(f"Top {top_n} Cities (Horizontal Bar)")
+        if not cities.empty:
+            city_col = find_col(cities, ["city", "name"])
+            val_col = find_num_col(cities)
+            if val_col:
+                top_ct = cities.sort_values(val_col, ascending=False).head(top_n)
+                fig_ct = px.bar(
+                    top_ct.sort_values(val_col, ascending=True),
+                    x=val_col,
+                    y=city_col,
+                    orientation="h",
+                    color=val_col,
+                    color_continuous_scale="Mint",
+                    template="plotly_dark",
+                )
+                fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=10, t=10, b=10), height=420)
+                st.plotly_chart(fig_ct, use_container_width=True)
+
+# === TAB 3: SPONSORS & PHASES ===
+with tab_sponsors:
+    st.subheader("Trial Phases by Agency Class (Stacked Bar Chart)")
+    if not phase_agency.empty:
+        p_col = find_col(phase_agency, ["phase"], 0)
+        a_col = find_col(phase_agency, ["agency_class", "agency"], 1)
+        val_col = find_num_col(phase_agency)
+        if val_col:
+            pa = phase_agency.copy()
+            pa[p_col] = pa[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
+            pa = pa.groupby([p_col, a_col], as_index=False)[val_col].sum()
+            fig_pa = px.bar(
+                pa,
+                x=p_col,
+                y=val_col,
+                color=a_col,
+                barmode="stack",
+                template="plotly_dark",
+                labels={p_col: "Phase", val_col: "Trials", a_col: "Agency Class"},
+            )
+            fig_pa.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=400)
+            st.plotly_chart(fig_pa, use_container_width=True)
+
+    st.subheader(f"Top {top_n} Sponsors (Treemap)")
+    if not sponsors.empty:
+        s_col = find_col(sponsors, ["name", "sponsor"])
+        val_col = find_num_col(sponsors)
+        if val_col:
+            top_s = sponsors.sort_values(val_col, ascending=False).head(top_n)
+            fig_tree = px.treemap(
+                top_s,
+                path=[s_col],
+                values=val_col,
+                color=val_col,
+                color_continuous_scale="Teal",
+                template="plotly_dark",
+            )
+            fig_tree.update_layout(margin=dict(l=10, r=10, t=10, b=10), height=420)
+            st.plotly_chart(fig_tree, use_container_width=True)
+
+# === TAB 4: DATA EXPLORER ===
+with tab_data:
+    st.subheader("Raw Summary Tables")
+    tables = {
+        "Yearly Starts": yearly,
+        "Agency Summary": agency,
+        "Phase by Agency": phase_agency,
+        "Countries Summary": countries,
+        "Top Cities": cities,
+        "Top Sponsors": sponsors,
+    }
+    choice = st.selectbox("Select table to inspect", list(tables.keys()))
+    render_dataframe(tables[choice], key=f"explorer_{choice}", height=450)
