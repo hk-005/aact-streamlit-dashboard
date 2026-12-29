@@ -149,9 +149,7 @@ st.info(
 st.divider()
 
 # --- Tabs ---
-tab_overview, tab_geo, tab_sponsors, tab_data = st.tabs(
-    ["Overview & Trends", "Global Footprint", "Sponsors & Phases", "Data Explorer"]
-)
+tab_overview, tab_geo, tab_sponsors, tab_summary = st.tabs(["Overview & Trends", "Global Footprint", "Sponsors & Phases", "Executive Summary"])
 
 # === TAB 1: OVERVIEW & TRENDS ===
 with tab_overview:
@@ -575,91 +573,6 @@ with tab_sponsors:
                 - **Top {top_n} Sponsors Volume:** Together they run **{int(top_n_s):,}** trials (averaging **{avg_s:,.0f}** trials per sponsor).
                 """
             )
-# === TAB 4: DATA EXPLORER ===
-with tab_data:
-    st.subheader("Summary Tables & Visual Preview")
-    tables = {
-        "Yearly Starts": yearly,
-        "Agency Summary": agency,
-        "Phase by Agency": phase_agency,
-        "Countries Summary": countries,
-        "Top Cities": cities,
-        "Top Sponsors": sponsors,
-    }
-    filenames = {
-        "Yearly Starts": "yearly_starts.csv",
-        "Agency Summary": "agency_summary.csv",
-        "Phase by Agency": "phase_agency.csv",
-        "Countries Summary": "countries_summary.csv",
-        "Top Cities": "top_cities.csv",
-        "Top Sponsors": "top_sponsors.csv",
-    }
-    choice = st.selectbox("Select table to inspect", list(tables.keys()))
-    selected_df = tables[choice]
-
-    if not selected_df.empty:
-        num_c = find_num_col(selected_df)
-        if choice == "Yearly Starts" and num_c:
-            y_c = find_col(selected_df, ["year", "start_year"])
-            fig_tbl = px.line(
-                selected_df.sort_values(y_c),
-                x=y_c,
-                y=num_c,
-                markers=True,
-                title="Yearly Starts Trend (Line Chart)",
-                template="plotly_dark",
-            )
-            fig_tbl.update_xaxes(type="category")
-            fig_tbl.update_traces(hovertemplate="<b>%{x}</b><br>Trials: %{y:,}<extra></extra>")
-            fig_tbl.update_layout(height=320, margin=dict(l=10, r=10, t=40, b=10))
-            st.plotly_chart(fig_tbl, use_container_width=True)
-        elif choice == "Phase by Agency" and num_c:
-            p_c = find_col(selected_df, ["phase"], 0)
-            a_c = find_col(selected_df, ["agency_class", "agency"], 1)
-            df_plot = filter_known_agencies(selected_df, a_c)
-            df_plot[p_c] = clean_phase_label(df_plot[p_c])
-            df_plot[a_c] = clean_agency_label(df_plot[a_c])
-            df_plot = df_plot.groupby([p_c, a_c], as_index=False)[num_c].sum()
-            fig_tbl = px.bar(
-                df_plot,
-                x=p_c,
-                y=num_c,
-                color=a_c,
-                barmode="stack",
-                title="Phase by Agency Breakdown",
-                template="plotly_dark",
-            )
-            fig_tbl.update_layout(height=340, margin=dict(l=10, r=10, t=40, b=10))
-            st.plotly_chart(fig_tbl, use_container_width=True)
-        elif num_c:
-            cat_c = selected_df.columns[0]
-            df_plot = selected_df.sort_values(num_c, ascending=False).head(top_n).copy()
-            if choice == "Agency Summary":
-                df_plot = filter_known_agencies(df_plot, cat_c)
-                df_plot[cat_c] = clean_agency_label(df_plot[cat_c])
-            fig_tbl = px.bar(
-                df_plot,
-                x=cat_c,
-                y=num_c,
-                color=num_c,
-                color_continuous_scale="Teal",
-                title=f"{choice} (Top {len(df_plot)})",
-                template="plotly_dark",
-            )
-            fig_tbl.update_traces(hovertemplate="<b>%{x}</b><br>Count: %{y:,}<extra></extra>")
-            fig_tbl.update_layout(coloraxis_showscale=False, height=320, margin=dict(l=10, r=10, t=40, b=10))
-            st.plotly_chart(fig_tbl, use_container_width=True)
-
-    render_dataframe(selected_df, key=f"explorer_{choice}", height=420)
-    if not selected_df.empty:
-        st.download_button(
-            label=f"Download {filenames[choice]}",
-            data=selected_df.to_csv(index=False).encode("utf-8"),
-            file_name=filenames[choice],
-            mime="text/csv",
-        )
-
-
 # === TAB 4: EXECUTIVE SUMMARY ===
 with tab_summary:
     st.subheader("Executive Summary & Scorecard")
@@ -762,3 +675,4 @@ with tab_summary:
             - **UNKNOWN / AMBIG:** Hidden from visual charts (0.01% of records) for readability.
             """
         )
+
