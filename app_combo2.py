@@ -25,6 +25,32 @@ st.markdown(
 
 DATA_DIR = Path(__file__).parent / "data_summary"
 
+AGENCY_LABELS = {
+    "OTHER": "Academic / Hospitals / NGOs",
+    "INDUSTRY": "Industry",
+    "OTHER_GOV": "Other Government",
+    "NIH": "NIH",
+    "NETWORK": "Network",
+    "FED": "Federal Agency",
+    "INDIV": "Individual",
+    "UNKNOWN": "Unknown",
+    "AMBIG": "Ambiguous",
+}
+
+PHASE_LABELS = {
+    "NONE": "Observational / Unphased",
+    "NOT SPECIFIED": "Observational / Unphased",
+    "NA": "Observational / Unphased",
+    "N/A": "Observational / Unphased",
+    "EARLY_PHASE1": "Early Phase 1",
+    "PHASE1": "Phase 1",
+    "PHASE1/PHASE2": "Phase 1 / 2",
+    "PHASE2": "Phase 2",
+    "PHASE2/PHASE3": "Phase 2 / 3",
+    "PHASE3": "Phase 3",
+    "PHASE4": "Phase 4",
+}
+
 
 @st.cache_data
 def load_kpis() -> dict:
@@ -61,6 +87,18 @@ def fmt_num(val) -> str:
     return str(val)
 
 
+def clean_agency_label(series: pd.Series) -> pd.Series:
+    return series.astype(str).str.strip().str.upper().map(AGENCY_LABELS).fillna(series.astype(str))
+
+
+def clean_phase_label(series: pd.Series) -> pd.Series:
+    cleaned = series.fillna("Observational / Unphased").astype(str).str.strip()
+    upper = cleaned.str.upper()
+    mask_empty = upper.isin({"", "NONE", "NULL", "NAN"})
+    mapped = upper.map(PHASE_LABELS).fillna(cleaned)
+    return mapped.where(~mask_empty, "Observational / Unphased")
+
+
 # --- Load Data ---
 kpis = load_kpis()
 yearly = load_csv("yearly_starts.csv")
@@ -73,8 +111,8 @@ sponsors = load_csv("top_sponsors.csv")
 # --- Sidebar Filters ---
 st.sidebar.header("Dashboard Filters")
 top_n = st.sidebar.slider("Top N items (Cities / Sponsors / Countries)", 5, 30, 10)
-include_other = st.sidebar.checkbox("Include OTHER agency class", value=True)
-include_unspecified_phase = st.sidebar.checkbox("Include Not Specified phases", value=True)
+include_other = st.sidebar.checkbox("Include Academic / Hospitals / NGOs", value=True)
+include_unspecified_phase = st.sidebar.checkbox("Include Observational / Unphased", value=True)
 
 if not yearly.empty and "year" in yearly.columns:
     yr_vals = pd.to_numeric(yearly["year"], errors="coerce").dropna().astype(int)
@@ -99,8 +137,8 @@ if kpis:
             cols2[idx].metric(label.replace("_", " ").title(), fmt_num(value))
 
 st.info(
-    "Note on catch-all labels: In AACT, **OTHER** groups academic centers, hospitals, and foundations (not a single sponsor), "
-    "and **Not Specified** mostly reflects observational or legacy trials without a phase tag. Use the sidebar toggles to isolate named classes."
+    "Display note: Raw AACT codes are mapped to readable labels for presentation (**OTHER** → Academic / Hospitals / NGOs, "
+    "**None / blank phase** → Observational / Unphased). Toggle the sidebar checkboxes to isolate named sponsors and clinical phases."
 )
 
 st.divider()
@@ -145,7 +183,8 @@ with tab_overview:
             cat_col = find_col(agency, ["agency_class", "agency"])
             ag_df = agency.copy()
             if not include_other:
-                ag_df = ag_df[ag_df[cat_col].astype(str).str.upper() != "OTHER"]
+                ag_df = ag_df[ag_df[cat_col].astype(str).str.strip().str.upper() != "OTHER"]
+            ag_df[cat_col] = clean_agency_label(ag_df[cat_col])
             if val_col and not ag_df.empty:
                 fig_ag = px.pie(
                     ag_df,
@@ -209,15 +248,17 @@ with tab_overview:
         total_ag = agency[v_col].sum()
         ag_sorted = agency.sort_values(v_col, ascending=False)
         top_ag = ag_sorted.iloc[0]
+        top_label = clean_agency_label(pd.Series([top_ag[cat_col]])).iloc[0]
         pct = (top_ag[v_col] / total_ag * 100) if total_ag else 0
         overview_notes.append(
-            f"- **Leading Funding Class:** **{top_ag[cat_col]}** accounts for **{int(top_ag[v_col]):,}** trials (**{pct:.1f}%** of the total)."
+            f"- **Leading Funding Class:** **{top_label}** accounts for **{int(top_ag[v_col]):,}** trials (**{pct:.1f}%** of the total)."
         )
-        non_other = ag_sorted[ag_sorted[cat_col].astype(str).str.upper() != "OTHER"]
+        non_other = ag_sorted[ag_sorted[cat_col].astype(str).str.strip().str.upper() != "OTHER"]
         if not non_other.empty:
             sec = non_other.iloc[0]
+            sec_label = clean_agency_label(pd.Series([sec[cat_col]])).iloc[0]
             overview_notes.append(
-                f"- **Largest Named Sponsor Group:** **{sec[cat_col]}** leads direct named classes with **{int(sec[v_col]):,}** trials."
+                f"- **Largest Direct Sponsor Group:** **{sec_label}** leads non-academic classes with **{int(sec[v_col]):,}** trials."
             )
     if overview_notes:
         st.markdown("\n".join(overview_notes))
@@ -364,11 +405,12 @@ with tab_sponsors:
             val_col = find_num_col(phase_agency)
             if val_col:
                 pa = phase_agency.copy()
-                pa[p_col] = pa[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
                 if not include_other:
-                    pa = pa[pa[a_col].astype(str).str.upper() != "OTHER"]
+                    pa = pa[pa[a_col].astype(str).str.strip().str.upper() != "OTHER"]
+                pa[p_col] = clean_phase_label(pa[p_col])
+                pa[a_col] = clean_agency_label(pa[a_col])
                 if not include_unspecified_phase:
-                    pa = pa[pa[p_col] != "Not Specified"]
+                    pa = pa[pa[p_col] != "Observational / Unphased"]
                 pa = pa.groupby([p_col, a_col], as_index=False)[val_col].sum()
                 fig_pa = px.bar(
                     pa,
@@ -393,11 +435,12 @@ with tab_sponsors:
             val_col = find_num_col(phase_agency)
             if val_col:
                 pa_norm = phase_agency.copy()
-                pa_norm[p_col] = pa_norm[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
                 if not include_other:
-                    pa_norm = pa_norm[pa_norm[a_col].astype(str).str.upper() != "OTHER"]
+                    pa_norm = pa_norm[pa_norm[a_col].astype(str).str.strip().str.upper() != "OTHER"]
+                pa_norm[p_col] = clean_phase_label(pa_norm[p_col])
+                pa_norm[a_col] = clean_agency_label(pa_norm[a_col])
                 if not include_unspecified_phase:
-                    pa_norm = pa_norm[pa_norm[p_col] != "Not Specified"]
+                    pa_norm = pa_norm[pa_norm[p_col] != "Observational / Unphased"]
                 pa_norm = pa_norm.groupby([a_col, p_col], as_index=False)[val_col].sum()
                 totals = pa_norm.groupby(a_col)[val_col].transform("sum")
                 pa_norm["share_pct"] = np.where(totals > 0, pa_norm[val_col] / totals * 100, 0)
@@ -443,11 +486,11 @@ with tab_sponsors:
         p_col = find_col(phase_agency, ["phase"], 0)
         val_col = find_num_col(phase_agency)
         pa_clean = phase_agency.copy()
-        pa_clean[p_col] = pa_clean[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
+        pa_clean[p_col] = clean_phase_label(pa_clean[p_col])
         phase_totals = pa_clean.groupby(p_col, as_index=False)[val_col].sum().sort_values(val_col, ascending=False)
         top_phase = phase_totals.iloc[0]
         sponsor_notes.append(
-            f"- **Largest Phase Bucket:** **{top_phase[p_col]}** holds **{int(top_phase[val_col]):,}** entries; toggle *Include Not Specified phases* in the sidebar to inspect clinical phases directly."
+            f"- **Largest Phase Bucket:** **{top_phase[p_col]}** holds **{int(top_phase[val_col]):,}** entries; toggle *Include Observational / Unphased* in the sidebar to focus on clinical phases."
         )
     if not sponsors.empty and find_num_col(sponsors):
         s_col = find_col(sponsors, ["name", "sponsor"])
