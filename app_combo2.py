@@ -438,13 +438,14 @@ with tab_sponsors:
             val_col = find_num_col(phase_agency)
             if val_col:
                 pa = phase_agency.copy()
+                pa = filter_known_agencies(pa, a_col)
                 if not include_other:
                     pa = pa[pa[a_col].astype(str).str.strip().str.upper() != "OTHER"]
                 pa[p_col] = clean_phase_label(pa[p_col])
                 pa[a_col] = clean_agency_label(pa[a_col])
                 if not include_unspecified_phase:
                     pa = pa[pa[p_col] != "Observational / Unphased"]
-                pa = pa.groupby([p_col, a_col], as_index=False)[val_col].sum()
+                pa = pa[~pa[a_col].astype(str).isin(["Unknown", "Ambiguous"])].groupby([p_col, a_col], as_index=False)[val_col].sum()
                 fig_pa = px.bar(
                     pa,
                     x=p_col,
@@ -468,13 +469,14 @@ with tab_sponsors:
             val_col = find_num_col(phase_agency)
             if val_col:
                 pa_norm = phase_agency.copy()
+                pa_norm = filter_known_agencies(pa_norm, a_col)
                 if not include_other:
                     pa_norm = pa_norm[pa_norm[a_col].astype(str).str.strip().str.upper() != "OTHER"]
                 pa_norm[p_col] = clean_phase_label(pa_norm[p_col])
                 pa_norm[a_col] = clean_agency_label(pa_norm[a_col])
                 if not include_unspecified_phase:
                     pa_norm = pa_norm[pa_norm[p_col] != "Observational / Unphased"]
-                pa_norm = pa_norm.groupby([a_col, p_col], as_index=False)[val_col].sum()
+                pa_norm = pa_norm[~pa_norm[a_col].astype(str).isin(["Unknown", "Ambiguous"])].groupby([a_col, p_col], as_index=False)[val_col].sum()
                 totals = pa_norm.groupby(a_col)[val_col].transform("sum")
                 pa_norm["share_pct"] = np.where(totals > 0, pa_norm[val_col] / totals * 100, 0)
                 fig_norm = px.bar(
@@ -567,6 +569,7 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
+
 
 
 
