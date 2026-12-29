@@ -348,25 +348,39 @@ with tab_geo:
                 fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
                 st.plotly_chart(fig_ct, use_container_width=True)
 
-    st.subheader("Cumulative Study Share by Country (Pareto)")
+    st.subheader(f"Study Concentration: Top {top_n} Countries vs. Rest of World")
     if not countries.empty:
         c_col = find_col(countries, ["country", "name"])
         val_col = find_num_col(countries)
         if val_col:
-            p_df = countries.sort_values(val_col, ascending=False).head(max(top_n, 15)).copy()
-            total_vol = countries[val_col].sum()
-            p_df["cum_pct"] = p_df[val_col].cumsum() / total_vol * 100 if total_vol else 0
-            fig_p = px.line(
-                p_df,
-                x=c_col,
-                y="cum_pct",
-                markers=True,
-                labels={c_col: "Country", "cum_pct": "Cumulative Share (%)"},
+            c_sorted_all = countries.sort_values(val_col, ascending=False)
+            top_sum = c_sorted_all.head(top_n)[val_col].sum()
+            rest_count = max(len(c_sorted_all) - top_n, 0)
+            rest_sum = c_sorted_all.iloc[top_n:][val_col].sum()
+            conc_df = pd.DataFrame(
+                {
+                    "Group": [f"Top {top_n} Countries", f"Remaining {rest_count} Countries"],
+                    "Studies": [top_sum, rest_sum],
+                }
+            )
+            fig_conc = px.pie(
+                conc_df,
+                names="Group",
+                values="Studies",
+                hole=0.55,
+                color="Group",
+                color_discrete_map={
+                    f"Top {top_n} Countries": "#3b82f6",
+                    f"Remaining {rest_count} Countries": "#334155",
+                },
                 template="plotly_dark",
             )
-            fig_p.update_traces(hovertemplate="<b>%{x}</b><br>Cumulative Share: %{y:.1f}%<extra></extra>")
-            fig_p.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=300)
-            st.plotly_chart(fig_p, use_container_width=True)
+            fig_conc.update_traces(
+                textinfo="none",
+                hovertemplate="<b>%{label}</b><br>Studies: %{value:,}<br>Share: %{percent}<extra></extra>",
+            )
+            fig_conc.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=320)
+            st.plotly_chart(fig_conc, use_container_width=True)
 
     st.subheader("Key Findings: Global Footprint")
     geo_notes = []
@@ -531,4 +545,5 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
+
 
