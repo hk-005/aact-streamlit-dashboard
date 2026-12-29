@@ -7,7 +7,7 @@ def render_dataframe(
     *,
     key: str | None = None,
     max_rows: int | None = None,
-    height: int | None = None,
+    height: int | str | None = "content",
 ) -> None:
     if df.empty:
         st.info("No rows available for this table.")
@@ -21,11 +21,13 @@ def render_dataframe(
             display_df[col] = display_df[col].astype(str)
             column_config[col] = st.column_config.TextColumn(col.replace("_", " ").title())
 
+    effective_height = "content" if height is None else height
+
     st.dataframe(
         display_df,
         use_container_width=True,
         hide_index=True,
         column_config=column_config or None,
-        height=height,
+        height=effective_height,
         key=key,
     )
