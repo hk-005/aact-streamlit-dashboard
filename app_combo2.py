@@ -87,6 +87,11 @@ def fmt_num(val) -> str:
     return str(val)
 
 
+HIDDEN_AGENCIES = {"UNKNOWN", "AMBIG"}
+
+def filter_known_agencies(df: pd.DataFrame, col: str) -> pd.DataFrame:
+    return df[~df[col].astype(str).str.strip().str.upper().isin(HIDDEN_AGENCIES)].copy()
+
 def clean_agency_label(series: pd.Series) -> pd.Series:
     return series.astype(str).str.strip().str.upper().map(AGENCY_LABELS).fillna(series.astype(str))
 
@@ -181,7 +186,7 @@ with tab_overview:
         if not agency.empty:
             val_col = find_num_col(agency)
             cat_col = find_col(agency, ["agency_class", "agency"])
-            ag_df = agency.copy()
+            ag_df = filter_known_agencies(agency, cat_col)
             if not include_other:
                 ag_df = ag_df[ag_df[cat_col].astype(str).str.strip().str.upper() != "OTHER"]
             ag_df[cat_col] = clean_agency_label(ag_df[cat_col])
@@ -562,6 +567,7 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
+
 
 
 
