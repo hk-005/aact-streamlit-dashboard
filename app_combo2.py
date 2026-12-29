@@ -175,7 +175,7 @@ with tab_overview:
                 )
                 fig_yr.update_xaxes(type="category")
                 fig_yr.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=390)
-                st.plotly_chart(fig_yr, use_container_width=True)
+                st.plotly_chart(fig_yr, width="stretch")
         else:
             st.info("yearly_starts.csv not found.")
 
@@ -205,7 +205,7 @@ with tab_overview:
                     height=390,
                     legend=dict(orientation="v", yanchor="middle", y=0.5),
                 )
-                st.plotly_chart(fig_ag, use_container_width=True)
+                st.plotly_chart(fig_ag, width="stretch")
 
     st.subheader("Year-over-Year Growth (%)")
     if not yearly.empty:
@@ -229,7 +229,7 @@ with tab_overview:
             )
             fig_yoy.update_xaxes(type="category")
             fig_yoy.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=10, t=20, b=10), height=300)
-            st.plotly_chart(fig_yoy, use_container_width=True)
+            st.plotly_chart(fig_yoy, width="stretch")
 
     st.subheader("Key Findings: Overview & Trends")
     if not yearly.empty and find_num_col(yearly):
@@ -315,7 +315,7 @@ with tab_geo:
                 )
             )
             fig_map.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=450)
-            st.plotly_chart(fig_map, use_container_width=True)
+            st.plotly_chart(fig_map, width="stretch")
 
     g1, g2 = st.columns(2)
     with g1:
@@ -342,7 +342,7 @@ with tab_geo:
                     hovertemplate="<b>%{y}</b><br>Studies: %{x:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>"
                 )
                 fig_c.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
-                st.plotly_chart(fig_c, use_container_width=True)
+                st.plotly_chart(fig_c, width="stretch")
 
     with g2:
         st.subheader(f"Top {top_n} Cities (by Trial Sites)")
@@ -368,7 +368,7 @@ with tab_geo:
                     hovertemplate="<b>%{y}</b><br>Trial Sites: %{x:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>"
                 )
                 fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
-                st.plotly_chart(fig_ct, use_container_width=True)
+                st.plotly_chart(fig_ct, width="stretch")
 
     st.subheader(f"Study Concentration: Top {top_n} Countries vs. Rest of World")
     if not countries.empty:
@@ -402,7 +402,7 @@ with tab_geo:
                 hovertemplate="<b>%{label}</b><br>Studies: %{value:,}<br>Share: %{percent}<extra></extra>",
             )
             fig_conc.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=320)
-            st.plotly_chart(fig_conc, use_container_width=True)
+            st.plotly_chart(fig_conc, width="stretch")
 
     st.subheader("Key Findings: Global Footprint")
     geo_left, geo_right = st.columns(2)
@@ -471,7 +471,7 @@ with tab_sponsors:
                     hovertemplate="<b>Phase:</b> %{x}<br><b>Agency:</b> %{fullData.name}<br><b>Trials:</b> %{y:,}<extra></extra>"
                 )
                 fig_pa.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=400)
-                st.plotly_chart(fig_pa, use_container_width=True)
+                st.plotly_chart(fig_pa, width="stretch")
 
     with n_col_tab:
         st.subheader("Phase Mix Within Each Agency (100% Normalized)")
@@ -504,7 +504,7 @@ with tab_sponsors:
                     hovertemplate="<b>Agency:</b> %{x}<br><b>Phase:</b> %{fullData.name}<br><b>Share:</b> %{y:.1f}%<extra></extra>"
                 )
                 fig_norm.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=400)
-                st.plotly_chart(fig_norm, use_container_width=True)
+                st.plotly_chart(fig_norm, width="stretch")
 
     st.subheader(f"Top {top_n} Sponsors")
     if not sponsors.empty:
@@ -528,7 +528,7 @@ with tab_sponsors:
                 hovertemplate="<b>%{label}</b><br>Trials: %{value:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>",
             )
             fig_tree.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=420)
-            st.plotly_chart(fig_tree, use_container_width=True)
+            st.plotly_chart(fig_tree, width="stretch")
 
     st.subheader("Key Findings: Sponsors & Phases")
     sp_left, sp_right = st.columns(2)
@@ -576,9 +576,19 @@ with tab_sponsors:
 # === TAB 4: EXECUTIVE SUMMARY ===
 with tab_summary:
     st.subheader("Executive Summary & Scorecard")
-    st.caption("Consolidated cross-tab takeaways, methodology notes, and a downloadable report aligned with your active sidebar filters.")
+    st.caption("Consolidated cross-tab takeaways, methodology notes, and downloadable reports aligned with your active sidebar filters.")
 
     summary_rows = []
+    growth_str = "N/A"
+    yr_range_str = "N/A"
+    peak_str = "N/A"
+    top_agency_str = "N/A"
+    top_agency_pct = "N/A"
+    top_country_str = "N/A"
+    top_country_pct = "N/A"
+    top_city_str = "N/A"
+    top_sponsor_str = "N/A"
+    top_sponsor_val = "N/A"
 
     if kpis:
         for k, v in kpis.items():
@@ -591,10 +601,13 @@ with tab_summary:
         peak_r = yr_s.loc[yr_s[v_col].idxmax()]
         start_r, end_r = yr_s.iloc[0], yr_s.iloc[-1]
         g_pct = ((end_r[v_col] - start_r[v_col]) / start_r[v_col] * 100) if start_r[v_col] else 0
+        growth_str = f"{g_pct:+,.1f}%"
+        yr_range_str = f"{int(start_r[y_col])} - {int(end_r[y_col])}"
+        peak_str = f"{int(peak_r[y_col])} ({int(peak_r[v_col]):,} trials)"
         summary_rows.extend([
-            {"Section": "Trends", "Metric": "Selected Year Range", "Value": f"{int(start_r[y_col])} - {int(end_r[y_col])}"},
-            {"Section": "Trends", "Metric": "Peak Registration Year", "Value": f"{int(peak_r[y_col])} ({int(peak_r[v_col]):,} trials)"},
-            {"Section": "Trends", "Metric": "Period Growth (%)", "Value": f"{g_pct:+,.1f}%"},
+            {"Section": "Trends", "Metric": "Selected Year Range", "Value": yr_range_str},
+            {"Section": "Trends", "Metric": "Peak Registration Year", "Value": peak_str},
+            {"Section": "Trends", "Metric": "Period Growth (%)", "Value": growth_str},
         ])
 
     if not agency.empty and find_num_col(agency):
@@ -606,10 +619,12 @@ with tab_summary:
         if not ag_s.empty:
             tot_ag = ag_s[v_col].sum()
             top_a = ag_s.iloc[0]
+            top_agency_str = str(top_a[cat_col])
+            top_agency_pct = f"{top_a[v_col]/tot_ag*100:.1f}%" if tot_ag else "0.0%"
             summary_rows.append({
                 "Section": "Funding",
                 "Metric": "Top Agency Class",
-                "Value": f"{top_a[cat_col]} ({int(top_a[v_col]):,} | {top_a[v_col]/tot_ag*100:.1f}%)",
+                "Value": f"{top_agency_str} ({int(top_a[v_col]):,} | {top_agency_pct})",
             })
 
     if not countries.empty and find_num_col(countries):
@@ -618,9 +633,11 @@ with tab_summary:
         c_s = countries.sort_values(v_col, ascending=False)
         tot_c = c_s[v_col].sum()
         top_c = c_s.iloc[0]
+        top_country_str = str(top_c[c_col])
+        top_country_pct = f"{top_c[v_col]/tot_c*100:.1f}%" if tot_c else "0.0%"
         top_n_pct = (c_s.head(top_n)[v_col].sum() / tot_c * 100) if tot_c else 0
         summary_rows.extend([
-            {"Section": "Geography", "Metric": "Top Country (Studies)", "Value": f"{top_c[c_col]} ({int(top_c[v_col]):,} | {top_c[v_col]/tot_c*100:.1f}%)"},
+            {"Section": "Geography", "Metric": "Top Country (Studies)", "Value": f"{top_country_str} ({int(top_c[v_col]):,} | {top_country_pct})"},
             {"Section": "Geography", "Metric": f"Top {top_n} Countries Share", "Value": f"{top_n_pct:.1f}%"},
         ])
 
@@ -628,31 +645,73 @@ with tab_summary:
         city_col = find_col(cities, ["city", "name"])
         v_col = find_num_col(cities)
         top_ct = cities.sort_values(v_col, ascending=False).iloc[0]
+        top_city_str = f"{top_ct[city_col]} ({int(top_ct[v_col]):,} sites)"
         summary_rows.append({
             "Section": "Geography",
             "Metric": "Top City (Trial Sites)",
-            "Value": f"{top_ct[city_col]} ({int(top_ct[v_col]):,} sites)",
+            "Value": top_city_str,
         })
 
     if not sponsors.empty and find_num_col(sponsors):
         s_col = find_col(sponsors, ["name", "sponsor"])
         v_col = find_num_col(sponsors)
         top_sp = sponsors.sort_values(v_col, ascending=False).iloc[0]
+        top_sponsor_str = str(top_sp[s_col])
+        top_sponsor_val = f"{int(top_sp[v_col]):,}"
         summary_rows.append({
             "Section": "Sponsors",
             "Metric": "Top Named Sponsor",
-            "Value": f"{top_sp[s_col]} ({int(top_sp[v_col]):,} trials)",
+            "Value": f"{top_sponsor_str} ({top_sponsor_val} trials)",
         })
 
+    # --- 1. Snapshot Highlight Cards ---
+    h1, h2, h3, h4 = st.columns(4)
+    h1.metric("Period Growth", growth_str)
+    h2.metric("Top Country Share", f"{top_country_str} ({top_country_pct})")
+    h3.metric("Top Agency Share", f"{top_agency_str} ({top_agency_pct})")
+    h4.metric("Top Sponsor Trials", f"{top_sponsor_val}")
+
+    # --- 2. Auto-Generated Executive Brief ---
+    brief_text = (
+        f"Across {yr_range_str}, annual clinical trial registrations shifted by {growth_str}, peaking in {peak_str}. "
+        f"Funding is led by {top_agency_str} ({top_agency_pct}), while geographic studies are anchored by "
+        f"{top_country_str} ({top_country_pct}) and site volume is led by {top_city_str}. "
+        f"Among named sponsors, {top_sponsor_str} leads with {top_sponsor_val} trials."
+    )
+    st.info(f"**Executive Brief:** {brief_text}")
+
+    # --- 3. Scorecard Table & Downloads ---
     summary_df = pd.DataFrame(summary_rows)
     if not summary_df.empty:
-        st.dataframe(summary_df, use_container_width=True, hide_index=True)
-        st.download_button(
-            label="Download Executive Summary (CSV)",
-            data=summary_df.to_csv(index=False).encode("utf-8"),
-            file_name="aact_executive_summary.csv",
-            mime="text/csv",
-        )
+        st.dataframe(summary_df, width="stretch", hide_index=True)
+
+        txt_lines = [
+            "AACT CLINICAL TRIALS - EXECUTIVE BRIEF",
+            "=" * 40,
+            brief_text,
+            "",
+            "SCORECARD",
+            "-" * 40,
+        ]
+        for row in summary_rows:
+            txt_lines.append(f"[{row['Section']}] {row['Metric']}: {row['Value']}")
+        txt_report = "\n".join(txt_lines)
+
+        d1, d2 = st.columns(2)
+        with d1:
+            st.download_button(
+                label="Download Executive Summary (CSV)",
+                data=summary_df.to_csv(index=False).encode("utf-8"),
+                file_name="aact_executive_summary.csv",
+                mime="text/csv",
+            )
+        with d2:
+            st.download_button(
+                label="Download Executive Brief (TXT)",
+                data=txt_report.encode("utf-8"),
+                file_name="aact_executive_brief.txt",
+                mime="text/plain",
+            )
 
     st.divider()
     m1, m2 = st.columns(2)
@@ -669,10 +728,9 @@ with tab_summary:
         st.subheader("Label Mapping")
         st.markdown(
             """
-            - **OTHER → Academic / Hospitals / NGOs:** Catch-all sponsor class for non-industry institutions.
-            - **OTHER_GOV → Government:** Non-US and regional government agencies.
-            - **None / Blank Phase → Observational / Unphased:** Studies without an assigned clinical trial phase.
+            - **OTHER -> Academic / Hospitals / NGOs:** Catch-all sponsor class for non-industry institutions.
+            - **OTHER_GOV -> Government:** Non-US and regional government agencies.
+            - **None / Blank Phase -> Observational / Unphased:** Studies without an assigned clinical trial phase.
             - **UNKNOWN / AMBIG:** Hidden from visual charts (0.01% of records) for readability.
             """
         )
-
