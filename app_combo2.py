@@ -234,40 +234,45 @@ with tab_overview:
             st.plotly_chart(fig_yoy, use_container_width=True)
 
     st.subheader("Key Findings: Overview & Trends")
-    overview_notes = []
     if not yearly.empty and find_num_col(yearly):
         y_col = find_col(yearly, ["year", "start_year"])
         v_col = find_num_col(yearly)
-        peak_row = yearly.loc[yearly[v_col].idxmax()]
-        start_row = yearly.sort_values(y_col).iloc[0]
-        end_row = yearly.sort_values(y_col).iloc[-1]
-        overview_notes.append(
-            f"- **Peak Registration Year:** **{int(peak_row[y_col])}** recorded the highest volume in the selected range with **{int(peak_row[v_col]):,}** new trials."
-        )
-        overview_notes.append(
-            f"- **Selected Period Shift:** Annual starts moved from **{int(start_row[v_col]):,}** in **{int(start_row[y_col])}** to **{int(end_row[v_col]):,}** in **{int(end_row[y_col])}**."
-        )
+        yr_sorted = yearly.sort_values(y_col)
+        peak_row = yr_sorted.loc[yr_sorted[v_col].idxmax()]
+        low_row = yr_sorted.loc[yr_sorted[v_col].idxmin()]
+        start_row = yr_sorted.iloc[0]
+        end_row = yr_sorted.iloc[-1]
+        avg_per_yr = yr_sorted[v_col].mean()
+        total_range = yr_sorted[v_col].sum()
+        growth_pct = ((end_row[v_col] - start_row[v_col]) / start_row[v_col] * 100) if start_row[v_col] else 0
+
+        f1, f2 = st.columns(2)
+        with f1:
+            st.markdown(
+                f"""
+                - **Selected Period Volume:** **{int(total_range):,}** trials started between **{int(start_row[y_col])}** and **{int(end_row[y_col])}** (averaging **{avg_per_yr:,.0f}** per year).
+                - **Overall Growth:** Annual starts changed from **{int(start_row[v_col]):,}** in **{int(start_row[y_col])}** to **{int(end_row[v_col]):,}** in **{int(end_row[y_col])}** (**{growth_pct:+,.1f}%**).
+                """
+            )
+        with f2:
+            st.markdown(
+                f"""
+                - **Peak vs. Lowest Year:** Peak was **{int(peak_row[y_col])}** (**{int(peak_row[v_col]):,}** trials); lowest in range was **{int(low_row[y_col])}** (**{int(low_row[v_col]):,}** trials).
+                """
+            )
     if not agency.empty and find_num_col(agency):
         cat_col = find_col(agency, ["agency_class", "agency"])
         v_col = find_num_col(agency)
-        total_ag = agency[v_col].sum()
-        ag_sorted = agency.sort_values(v_col, ascending=False)
-        top_ag = ag_sorted.iloc[0]
-        top_label = clean_agency_label(pd.Series([top_ag[cat_col]])).iloc[0]
-        pct = (top_ag[v_col] / total_ag * 100) if total_ag else 0
-        overview_notes.append(
-            f"- **Leading Funding Class:** **{top_label}** accounts for **{int(top_ag[v_col]):,}** trials (**{pct:.1f}%** of the total)."
-        )
-        non_other = ag_sorted[ag_sorted[cat_col].astype(str).str.strip().str.upper() != "OTHER"]
-        if not non_other.empty:
-            sec = non_other.iloc[0]
-            sec_label = clean_agency_label(pd.Series([sec[cat_col]])).iloc[0]
-            overview_notes.append(
-                f"- **Largest Direct Sponsor Group:** **{sec_label}** leads non-academic classes with **{int(sec[v_col]):,}** trials."
+        ag_clean = filter_known_agencies(agency, cat_col)
+        ag_clean[cat_col] = clean_agency_label(ag_clean[cat_col])
+        ag_sorted = ag_clean.sort_values(v_col, ascending=False)
+        total_ag = ag_sorted[v_col].sum()
+        if len(ag_sorted) >= 2:
+            top1 = ag_sorted.iloc[0]
+            top2 = ag_sorted.iloc[1]
+            st.markdown(
+                f"- **Top Two Funding Classes:** **{top1[cat_col]}** (**{int(top1[v_col]):,}**, {top1[v_col]/total_ag*100:.1f}%) and **{top2[cat_col]}** (**{int(top2[v_col]):,}**, {top2[v_col]/total_ag*100:.1f}%) together drive **{(top1[v_col]+top2[v_col])/total_ag*100:.1f}%** of all trials."
             )
-    if overview_notes:
-        st.markdown("\n".join(overview_notes))
-
 # === TAB 2: GLOBAL FOOTPRINT ===
 with tab_geo:
     st.subheader("Global Distribution (Country Studies)")
@@ -402,31 +407,40 @@ with tab_geo:
             st.plotly_chart(fig_conc, use_container_width=True)
 
     st.subheader("Key Findings: Global Footprint")
-    geo_notes = []
-    if not countries.empty and find_num_col(countries):
-        c_col = find_col(countries, ["country", "name"])
-        v_col = find_num_col(countries)
-        c_sorted = countries.sort_values(v_col, ascending=False)
-        top_country = c_sorted.iloc[0]
-        total_c = c_sorted[v_col].sum()
-        top_share = (top_country[v_col] / total_c * 100) if total_c else 0
-        top10_share = (c_sorted.head(10)[v_col].sum() / total_c * 100) if total_c else 0
-        geo_notes.append(
-            f"- **Top Country:** **{top_country[c_col]}** leads with **{int(top_country[v_col]):,}** studies (**{top_share:.1f}%** of country-level studies)."
-        )
-        geo_notes.append(
-            f"- **Geographic Concentration:** The top 10 countries account for **{top10_share:.1f}%** of tracked volume across **{len(c_sorted):,}** countries."
-        )
-    if not cities.empty and find_num_col(cities):
-        city_col = find_col(cities, ["city", "name"])
-        v_col = find_num_col(cities)
-        top_city = cities.sort_values(v_col, ascending=False).iloc[0]
-        geo_notes.append(
-            f"- **Top Research City:** **{top_city[city_col]}** hosts the highest city-level count with **{int(top_city[v_col]):,}** trial sites."
-        )
-    if geo_notes:
-        st.markdown("\n".join(geo_notes))
-
+    geo_left, geo_right = st.columns(2)
+    with geo_left:
+        if not countries.empty and find_num_col(countries):
+            c_col = find_col(countries, ["country", "name"])
+            v_col = find_num_col(countries)
+            c_sorted = countries.sort_values(v_col, ascending=False)
+            total_c = c_sorted[v_col].sum()
+            top1 = c_sorted.iloc[0]
+            top_n_sum = c_sorted.head(top_n)[v_col].sum()
+            top_n_pct = (top_n_sum / total_c * 100) if total_c else 0
+            st.markdown(
+                f"""
+                - **Leading Country:** **{top1[c_col]}** ranks #1 with **{int(top1[v_col]):,}** studies (**{top1[v_col]/total_c*100:.1f}%** of country-level studies).
+                - **Top {top_n} Concentration:** The top **{top_n}** countries account for **{top_n_sum:,}** studies (**{top_n_pct:.1f}%**), while the remaining **{max(len(c_sorted)-top_n, 0)}** countries hold **{100-top_n_pct:.1f}%**.
+                """
+            )
+    with geo_right:
+        if not cities.empty and find_num_col(cities):
+            city_col = find_col(cities, ["city", "name"])
+            v_col = find_num_col(cities)
+            ct_sorted = cities.sort_values(v_col, ascending=False)
+            top_ct = ct_sorted.iloc[0]
+            runner_ct = ct_sorted.iloc[1] if len(ct_sorted) > 1 else None
+            extra_city = (
+                f" ahead of **{runner_ct[city_col]}** (**{int(runner_ct[v_col]):,}** sites)"
+                if runner_ct is not None
+                else ""
+            )
+            st.markdown(
+                f"""
+                - **Leading Research City:** **{top_ct[city_col]}** hosts **{int(top_ct[v_col]):,}** trial sites{extra_city}.
+                - **Global Footprint:** Studies span **{len(countries):,}** countries, with secondary hubs clearly visible on the log-scaled world map.
+                """
+            )
 # === TAB 3: SPONSORS & PHASES ===
 with tab_sponsors:
     p_col_tab, n_col_tab = st.columns(2)
@@ -519,30 +533,51 @@ with tab_sponsors:
             st.plotly_chart(fig_tree, use_container_width=True)
 
     st.subheader("Key Findings: Sponsors & Phases")
-    sponsor_notes = []
-    if not phase_agency.empty and find_num_col(phase_agency):
-        p_col = find_col(phase_agency, ["phase"], 0)
-        val_col = find_num_col(phase_agency)
-        pa_clean = phase_agency.copy()
-        pa_clean[p_col] = clean_phase_label(pa_clean[p_col])
-        phase_totals = pa_clean.groupby(p_col, as_index=False)[val_col].sum().sort_values(val_col, ascending=False)
-        top_phase = phase_totals.iloc[0]
-        sponsor_notes.append(
-            f"- **Largest Phase Bucket:** **{top_phase[p_col]}** holds **{int(top_phase[val_col]):,}** entries; toggle *Include Observational / Unphased* in the sidebar to focus on clinical phases."
-        )
-    if not sponsors.empty and find_num_col(sponsors):
-        s_col = find_col(sponsors, ["name", "sponsor"])
-        v_col = find_num_col(sponsors)
-        top_sponsor = sponsors.sort_values(v_col, ascending=False).iloc[0]
-        sponsor_notes.append(
-            f"- **Top Named Sponsor:** **{top_sponsor[s_col]}** leads the exported sponsor table with **{int(top_sponsor[v_col]):,}** trials."
-        )
-    if sponsor_notes:
-        st.markdown("\n".join(sponsor_notes))
-
+    sp_left, sp_right = st.columns(2)
+    with sp_left:
+        if not phase_agency.empty and find_num_col(phase_agency):
+            p_col = find_col(phase_agency, ["phase"], 0)
+            a_col = find_col(phase_agency, ["agency_class", "agency"], 1)
+            val_col = find_num_col(phase_agency)
+            pa_clean = filter_known_agencies(phase_agency, a_col)
+            if not include_other:
+                pa_clean = pa_clean[pa_clean[a_col].astype(str).str.strip().str.upper() != "OTHER"]
+            pa_clean[p_col] = clean_phase_label(pa_clean[p_col])
+            if not include_unspecified_phase:
+                pa_clean = pa_clean[pa_clean[p_col] != "Observational / Unphased"]
+            phase_totals = pa_clean.groupby(p_col, as_index=False)[val_col].sum().sort_values(val_col, ascending=False)
+            if not phase_totals.empty:
+                tot_p = phase_totals[val_col].sum()
+                top_p = phase_totals.iloc[0]
+                sec_p = phase_totals.iloc[1] if len(phase_totals) > 1 else None
+                sec_txt = (
+                    f" followed by **{sec_p[p_col]}** (**{int(sec_p[val_col]):,}**, {sec_p[val_col]/tot_p*100:.1f}%)"
+                    if sec_p is not None
+                    else ""
+                )
+                st.markdown(
+                    f"""
+                    - **Dominant Phase (Current Filter):** **{top_p[p_col]}** leads with **{int(top_p[val_col]):,}** entries (**{top_p[val_col]/tot_p*100:.1f}%**){sec_txt}.
+                    - **Filtered Phase Total:** **{int(tot_p):,}** total phase-tagged entries are currently displayed across the selected toggles.
+                    """
+                )
+    with sp_right:
+        if not sponsors.empty and find_num_col(sponsors):
+            s_col = find_col(sponsors, ["name", "sponsor"])
+            v_col = find_num_col(sponsors)
+            s_sorted = sponsors.sort_values(v_col, ascending=False)
+            top_s1 = s_sorted.iloc[0]
+            top_n_s = s_sorted.head(top_n)[v_col].sum()
+            avg_s = s_sorted.head(top_n)[v_col].mean()
+            st.markdown(
+                f"""
+                - **Top Sponsor:** **{top_s1[s_col]}** leads with **{int(top_s1[v_col]):,}** trials.
+                - **Top {top_n} Sponsors Volume:** Together they run **{int(top_n_s):,}** trials (averaging **{avg_s:,.0f}** trials per sponsor).
+                """
+            )
 # === TAB 4: DATA EXPLORER ===
 with tab_data:
-    st.subheader("Raw Summary Tables")
+    st.subheader("Summary Tables & Visual Preview")
     tables = {
         "Yearly Starts": yearly,
         "Agency Summary": agency,
@@ -561,7 +596,61 @@ with tab_data:
     }
     choice = st.selectbox("Select table to inspect", list(tables.keys()))
     selected_df = tables[choice]
-    render_dataframe(selected_df, key=f"explorer_{choice}", height=450)
+
+    if not selected_df.empty:
+        num_c = find_num_col(selected_df)
+        if choice == "Yearly Starts" and num_c:
+            y_c = find_col(selected_df, ["year", "start_year"])
+            fig_tbl = px.line(
+                selected_df.sort_values(y_c),
+                x=y_c,
+                y=num_c,
+                markers=True,
+                title="Yearly Starts Trend (Line Chart)",
+                template="plotly_dark",
+            )
+            fig_tbl.update_xaxes(type="category")
+            fig_tbl.update_traces(hovertemplate="<b>%{x}</b><br>Trials: %{y:,}<extra></extra>")
+            fig_tbl.update_layout(height=320, margin=dict(l=10, r=10, t=40, b=10))
+            st.plotly_chart(fig_tbl, use_container_width=True)
+        elif choice == "Phase by Agency" and num_c:
+            p_c = find_col(selected_df, ["phase"], 0)
+            a_c = find_col(selected_df, ["agency_class", "agency"], 1)
+            df_plot = filter_known_agencies(selected_df, a_c)
+            df_plot[p_c] = clean_phase_label(df_plot[p_c])
+            df_plot[a_c] = clean_agency_label(df_plot[a_c])
+            df_plot = df_plot.groupby([p_c, a_c], as_index=False)[num_c].sum()
+            fig_tbl = px.bar(
+                df_plot,
+                x=p_c,
+                y=num_c,
+                color=a_c,
+                barmode="stack",
+                title="Phase by Agency Breakdown",
+                template="plotly_dark",
+            )
+            fig_tbl.update_layout(height=340, margin=dict(l=10, r=10, t=40, b=10))
+            st.plotly_chart(fig_tbl, use_container_width=True)
+        elif num_c:
+            cat_c = selected_df.columns[0]
+            df_plot = selected_df.sort_values(num_c, ascending=False).head(top_n).copy()
+            if choice == "Agency Summary":
+                df_plot = filter_known_agencies(df_plot, cat_c)
+                df_plot[cat_c] = clean_agency_label(df_plot[cat_c])
+            fig_tbl = px.bar(
+                df_plot,
+                x=cat_c,
+                y=num_c,
+                color=num_c,
+                color_continuous_scale="Teal",
+                title=f"{choice} (Top {len(df_plot)})",
+                template="plotly_dark",
+            )
+            fig_tbl.update_traces(hovertemplate="<b>%{x}</b><br>Count: %{y:,}<extra></extra>")
+            fig_tbl.update_layout(coloraxis_showscale=False, height=320, margin=dict(l=10, r=10, t=40, b=10))
+            st.plotly_chart(fig_tbl, use_container_width=True)
+
+    render_dataframe(selected_df, key=f"explorer_{choice}", height=420)
     if not selected_df.empty:
         st.download_button(
             label=f"Download {filenames[choice]}",
@@ -569,10 +658,3 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
-
-
-
-
-
-
-
