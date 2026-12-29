@@ -265,7 +265,7 @@ with tab_overview:
 
 # === TAB 2: GLOBAL FOOTPRINT ===
 with tab_geo:
-    st.subheader("Global Distribution of Clinical Trials")
+    st.subheader("Global Distribution (Country Studies)")
     if not countries.empty:
         c_col = find_col(countries, ["country", "name"])
         val_col = find_num_col(countries)
@@ -284,7 +284,7 @@ with tab_geo:
             fig_map.update_traces(
                 marker_line_color="rgba(255,255,255,0.22)",
                 marker_line_width=0.5,
-                hovertemplate="<b>%{location}</b><br>Sites / Trials: %{customdata[0]:,}<extra></extra>",
+                hovertemplate="<b>%{location}</b><br>Studies: %{customdata[0]:,}<extra></extra>",
             )
             fig_map.update_geos(
                 projection_type="natural earth",
@@ -299,7 +299,7 @@ with tab_geo:
             )
             fig_map.update_coloraxes(
                 colorbar=dict(
-                    title="Volume (log scale)",
+                    title="Studies (log scale)",
                     tickvals=[1, 2, 3, 4, 5],
                     ticktext=["10", "100", "1K", "10K", "100K"],
                 )
@@ -309,7 +309,7 @@ with tab_geo:
 
     g1, g2 = st.columns(2)
     with g1:
-        st.subheader(f"Top {top_n} Countries")
+        st.subheader(f"Top {top_n} Countries (by Studies)")
         if not countries.empty:
             c_col = find_col(countries, ["country", "name"])
             val_col = find_num_col(countries)
@@ -324,12 +324,12 @@ with tab_geo:
                     color_continuous_scale="Blues",
                     template="plotly_dark",
                 )
-                fig_c.update_traces(hovertemplate="<b>%{y}</b><br>Sites / Trials: %{x:,}<extra></extra>")
+                fig_c.update_traces(hovertemplate="<b>%{y}</b><br>Count: %{x:,}<extra></extra>")
                 fig_c.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
                 st.plotly_chart(fig_c, use_container_width=True)
 
     with g2:
-        st.subheader(f"Top {top_n} Cities")
+        st.subheader(f"Top {top_n} Cities (by Trial Sites)")
         if not cities.empty:
             city_col = find_col(cities, ["city", "name"])
             val_col = find_num_col(cities)
@@ -344,11 +344,11 @@ with tab_geo:
                     color_continuous_scale="Mint",
                     template="plotly_dark",
                 )
-                fig_ct.update_traces(hovertemplate="<b>%{y}</b><br>Sites / Trials: %{x:,}<extra></extra>")
+                fig_ct.update_traces(hovertemplate="<b>%{y}</b><br>Count: %{x:,}<extra></extra>")
                 fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
                 st.plotly_chart(fig_ct, use_container_width=True)
 
-    st.subheader("Cumulative Country Share (Pareto)")
+    st.subheader("Cumulative Study Share by Country (Pareto)")
     if not countries.empty:
         c_col = find_col(countries, ["country", "name"])
         val_col = find_num_col(countries)
@@ -379,7 +379,7 @@ with tab_geo:
         top_share = (top_country[v_col] / total_c * 100) if total_c else 0
         top10_share = (c_sorted.head(10)[v_col].sum() / total_c * 100) if total_c else 0
         geo_notes.append(
-            f"- **Top Country:** **{top_country[c_col]}** leads with **{int(top_country[v_col]):,}** (**{top_share:.1f}%** of country-level volume)."
+            f"- **Top Country:** **{top_country[c_col]}** leads with **{int(top_country[v_col]):,}** studies (**{top_share:.1f}%** of country-level studies)."
         )
         geo_notes.append(
             f"- **Geographic Concentration:** The top 10 countries account for **{top10_share:.1f}%** of tracked volume across **{len(c_sorted):,}** countries."
@@ -389,7 +389,7 @@ with tab_geo:
         v_col = find_num_col(cities)
         top_city = cities.sort_values(v_col, ascending=False).iloc[0]
         geo_notes.append(
-            f"- **Top Research City:** **{top_city[city_col]}** hosts the highest city-level count with **{int(top_city[v_col]):,}**."
+            f"- **Top Research City:** **{top_city[city_col]}** hosts the highest city-level count with **{int(top_city[v_col]):,}** trial sites."
         )
     if geo_notes:
         st.markdown("\n".join(geo_notes))
@@ -531,3 +531,4 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
+
