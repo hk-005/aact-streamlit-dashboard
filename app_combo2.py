@@ -590,10 +590,6 @@ with tab_summary:
     top_sponsor_str = "N/A"
     top_sponsor_val = "N/A"
 
-    if kpis:
-        for k, v in kpis.items():
-            summary_rows.append({"Section": "Dataset Scale", "Metric": k.replace("_", " ").title(), "Value": fmt_num(v)})
-
     if not yearly.empty and find_num_col(yearly):
         y_col = find_col(yearly, ["year", "start_year"])
         v_col = find_num_col(yearly)
@@ -664,12 +660,12 @@ with tab_summary:
             "Value": f"{top_sponsor_str} ({top_sponsor_val} trials)",
         })
 
-    # --- 1. Snapshot Highlight Cards ---
+    # --- 1. Snapshot Highlight Cards (no text truncation) ---
     h1, h2, h3, h4 = st.columns(4)
-    h1.metric("Period Growth", growth_str)
-    h2.metric("Top Country Share", f"{top_country_str} ({top_country_pct})")
-    h3.metric("Top Agency Share", f"{top_agency_str} ({top_agency_pct})")
-    h4.metric("Top Sponsor Trials", f"{top_sponsor_val}")
+    h1.metric("Period Growth", growth_str, yr_range_str)
+    h2.metric("Top Country Share", top_country_pct, top_country_str)
+    h3.metric("Top Agency Share", top_agency_pct, top_agency_str)
+    h4.metric("Top Sponsor Trials", top_sponsor_val, top_sponsor_str)
 
     # --- 2. Auto-Generated Executive Brief ---
     brief_text = (
@@ -680,10 +676,13 @@ with tab_summary:
     )
     st.info(f"**Executive Brief:** {brief_text}")
 
-    # --- 3. Scorecard Table & Downloads ---
+    # --- 3. Filtered Scorecard Table & Downloads ---
     summary_df = pd.DataFrame(summary_rows)
     if not summary_df.empty:
-        st.dataframe(summary_df, width="stretch", hide_index=True)
+        section_opts = ["All"] + sorted(summary_df["Section"].unique().tolist())
+        chosen_sec = st.selectbox("Filter scorecard section", section_opts, key="summary_sec_filter")
+        view_df = summary_df if chosen_sec == "All" else summary_df[summary_df["Section"] == chosen_sec]
+        st.dataframe(view_df, width="stretch", hide_index=True)
 
         txt_lines = [
             "AACT CLINICAL TRIALS - EXECUTIVE BRIEF",
