@@ -658,3 +658,107 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
+
+
+# === TAB 4: EXECUTIVE SUMMARY ===
+with tab_summary:
+    st.subheader("Executive Summary & Scorecard")
+    st.caption("Consolidated cross-tab takeaways, methodology notes, and a downloadable report aligned with your active sidebar filters.")
+
+    summary_rows = []
+
+    if kpis:
+        for k, v in kpis.items():
+            summary_rows.append({"Section": "Dataset Scale", "Metric": k.replace("_", " ").title(), "Value": fmt_num(v)})
+
+    if not yearly.empty and find_num_col(yearly):
+        y_col = find_col(yearly, ["year", "start_year"])
+        v_col = find_num_col(yearly)
+        yr_s = yearly.sort_values(y_col)
+        peak_r = yr_s.loc[yr_s[v_col].idxmax()]
+        start_r, end_r = yr_s.iloc[0], yr_s.iloc[-1]
+        g_pct = ((end_r[v_col] - start_r[v_col]) / start_r[v_col] * 100) if start_r[v_col] else 0
+        summary_rows.extend([
+            {"Section": "Trends", "Metric": "Selected Year Range", "Value": f"{int(start_r[y_col])} - {int(end_r[y_col])}"},
+            {"Section": "Trends", "Metric": "Peak Registration Year", "Value": f"{int(peak_r[y_col])} ({int(peak_r[v_col]):,} trials)"},
+            {"Section": "Trends", "Metric": "Period Growth (%)", "Value": f"{g_pct:+,.1f}%"},
+        ])
+
+    if not agency.empty and find_num_col(agency):
+        cat_col = find_col(agency, ["agency_class", "agency"])
+        v_col = find_num_col(agency)
+        ag_c = filter_known_agencies(agency, cat_col)
+        ag_c[cat_col] = clean_agency_label(ag_c[cat_col])
+        ag_s = ag_c.sort_values(v_col, ascending=False)
+        if not ag_s.empty:
+            tot_ag = ag_s[v_col].sum()
+            top_a = ag_s.iloc[0]
+            summary_rows.append({
+                "Section": "Funding",
+                "Metric": "Top Agency Class",
+                "Value": f"{top_a[cat_col]} ({int(top_a[v_col]):,} | {top_a[v_col]/tot_ag*100:.1f}%)",
+            })
+
+    if not countries.empty and find_num_col(countries):
+        c_col = find_col(countries, ["country", "name"])
+        v_col = find_num_col(countries)
+        c_s = countries.sort_values(v_col, ascending=False)
+        tot_c = c_s[v_col].sum()
+        top_c = c_s.iloc[0]
+        top_n_pct = (c_s.head(top_n)[v_col].sum() / tot_c * 100) if tot_c else 0
+        summary_rows.extend([
+            {"Section": "Geography", "Metric": "Top Country (Studies)", "Value": f"{top_c[c_col]} ({int(top_c[v_col]):,} | {top_c[v_col]/tot_c*100:.1f}%)"},
+            {"Section": "Geography", "Metric": f"Top {top_n} Countries Share", "Value": f"{top_n_pct:.1f}%"},
+        ])
+
+    if not cities.empty and find_num_col(cities):
+        city_col = find_col(cities, ["city", "name"])
+        v_col = find_num_col(cities)
+        top_ct = cities.sort_values(v_col, ascending=False).iloc[0]
+        summary_rows.append({
+            "Section": "Geography",
+            "Metric": "Top City (Trial Sites)",
+            "Value": f"{top_ct[city_col]} ({int(top_ct[v_col]):,} sites)",
+        })
+
+    if not sponsors.empty and find_num_col(sponsors):
+        s_col = find_col(sponsors, ["name", "sponsor"])
+        v_col = find_num_col(sponsors)
+        top_sp = sponsors.sort_values(v_col, ascending=False).iloc[0]
+        summary_rows.append({
+            "Section": "Sponsors",
+            "Metric": "Top Named Sponsor",
+            "Value": f"{top_sp[s_col]} ({int(top_sp[v_col]):,} trials)",
+        })
+
+    summary_df = pd.DataFrame(summary_rows)
+    if not summary_df.empty:
+        st.dataframe(summary_df, use_container_width=True, hide_index=True)
+        st.download_button(
+            label="Download Executive Summary (CSV)",
+            data=summary_df.to_csv(index=False).encode("utf-8"),
+            file_name="aact_executive_summary.csv",
+            mime="text/csv",
+        )
+
+    st.divider()
+    m1, m2 = st.columns(2)
+    with m1:
+        st.subheader("Methodology & Definitions")
+        st.markdown(
+            """
+            - **Data Source:** Aggregated CSV/JSON exports from PostgreSQL loaded with AACT (*ClinicalTrials.gov*) tables: *Studies, Sponsors, Facilities, and Countries*.
+            - **Studies vs. Trial Sites:** Country views count **distinct studies** per country, while city views count **trial sites (facilities)**—avoiding misleading comparisons.
+            - **Log-Scaled World Map:** Uses a base-10 log color scale so secondary research hubs remain visible alongside the United States.
+            """
+        )
+    with m2:
+        st.subheader("Label Mapping")
+        st.markdown(
+            """
+            - **OTHER → Academic / Hospitals / NGOs:** Catch-all sponsor class for non-industry institutions.
+            - **OTHER_GOV → Government:** Non-US and regional government agencies.
+            - **None / Blank Phase → Observational / Unphased:** Studies without an assigned clinical trial phase.
+            - **UNKNOWN / AMBIG:** Hidden from visual charts (0.01% of records) for readability.
+            """
+        )
