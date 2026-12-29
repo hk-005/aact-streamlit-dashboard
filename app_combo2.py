@@ -73,6 +73,8 @@ sponsors = load_csv("top_sponsors.csv")
 # --- Sidebar Filters ---
 st.sidebar.header("Dashboard Filters")
 top_n = st.sidebar.slider("Top N items (Cities / Sponsors / Countries)", 5, 30, 10)
+include_other = st.sidebar.checkbox("Include OTHER agency class", value=True)
+include_unspecified_phase = st.sidebar.checkbox("Include Not Specified phases", value=True)
 
 if not yearly.empty and "year" in yearly.columns:
     yr_vals = pd.to_numeric(yearly["year"], errors="coerce").dropna().astype(int)
@@ -95,6 +97,11 @@ if kpis:
         cols2 = st.columns(4)
         for idx, (label, value) in enumerate(row2):
             cols2[idx].metric(label.replace("_", " ").title(), fmt_num(value))
+
+st.info(
+    "Note on catch-all labels: In AACT, **OTHER** groups academic centers, hospitals, and foundations (not a single sponsor), "
+    "and **Not Specified** mostly reflects observational or legacy trials without a phase tag. Use the sidebar toggles to isolate named classes."
+)
 
 st.divider()
 
@@ -126,7 +133,7 @@ with tab_overview:
                     hovertemplate="<b>Year:</b> %{x}<br><b>Trials:</b> %{y:,}<extra></extra>"
                 )
                 fig_yr.update_xaxes(type="category")
-                fig_yr.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=400)
+                fig_yr.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=390)
                 st.plotly_chart(fig_yr, use_container_width=True)
         else:
             st.info("yearly_starts.csv not found.")
@@ -136,9 +143,12 @@ with tab_overview:
         if not agency.empty:
             val_col = find_num_col(agency)
             cat_col = find_col(agency, ["agency_class", "agency"])
-            if val_col:
+            ag_df = agency.copy()
+            if not include_other:
+                ag_df = ag_df[ag_df[cat_col].astype(str).str.upper() != "OTHER"]
+            if val_col and not ag_df.empty:
                 fig_ag = px.pie(
-                    agency,
+                    ag_df,
                     names=cat_col,
                     values=val_col,
                     hole=0.55,
@@ -150,12 +160,34 @@ with tab_overview:
                 )
                 fig_ag.update_layout(
                     margin=dict(l=10, r=10, t=25, b=10),
-                    height=400,
+                    height=390,
                     legend=dict(orientation="v", yanchor="middle", y=0.5),
                 )
                 st.plotly_chart(fig_ag, use_container_width=True)
-        else:
-            st.info("agency_summary.csv not found.")
+
+    st.subheader("Year-over-Year Growth (%)")
+    if not yearly.empty:
+        val_col = find_num_col(yearly)
+        y_col = find_col(yearly, ["year", "start_year"])
+        if val_col:
+            yoy_df = yearly.sort_values(y_col).copy()
+            yoy_df["yoy_pct"] = yoy_df[val_col].pct_change() * 100
+            yoy_df = yoy_df.dropna(subset=["yoy_pct"])
+            fig_yoy = px.bar(
+                yoy_df,
+                x=y_col,
+                y="yoy_pct",
+                color="yoy_pct",
+                color_continuous_scale="RdYlGn",
+                labels={y_col: "Year", "yoy_pct": "YoY Change (%)"},
+                template="plotly_dark",
+            )
+            fig_yoy.update_traces(
+                hovertemplate="<b>Year:</b> %{x}<br><b>YoY Growth:</b> %{y:.1f}%<extra></extra>"
+            )
+            fig_yoy.update_xaxes(type="category")
+            fig_yoy.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=10, t=20, b=10), height=300)
+            st.plotly_chart(fig_yoy, use_container_width=True)
 
     st.subheader("Key Findings: Overview & Trends")
     overview_notes = []
@@ -181,6 +213,12 @@ with tab_overview:
         overview_notes.append(
             f"- **Leading Funding Class:** **{top_ag[cat_col]}** accounts for **{int(top_ag[v_col]):,}** trials (**{pct:.1f}%** of the total)."
         )
+        non_other = ag_sorted[ag_sorted[cat_col].astype(str).str.upper() != "OTHER"]
+        if not non_other.empty:
+            sec = non_other.iloc[0]
+            overview_notes.append(
+                f"- **Largest Named Sponsor Group:** **{sec[cat_col]}** leads direct named classes with **{int(sec[v_col]):,}** trials."
+            )
     if overview_notes:
         st.markdown("\n".join(overview_notes))
 
@@ -225,7 +263,7 @@ with tab_geo:
                     ticktext=["10", "100", "1K", "10K", "100K"],
                 )
             )
-            fig_map.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=460)
+            fig_map.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=450)
             st.plotly_chart(fig_map, use_container_width=True)
 
     g1, g2 = st.columns(2)
@@ -245,10 +283,8 @@ with tab_geo:
                     color_continuous_scale="Blues",
                     template="plotly_dark",
                 )
-                fig_c.update_traces(
-                    hovertemplate="<b>%{y}</b><br>Sites / Trials: %{x:,}<extra></extra>"
-                )
-                fig_c.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=440)
+                fig_c.update_traces(hovertemplate="<b>%{y}</b><br>Sites / Trials: %{x:,}<extra></extra>")
+                fig_c.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
                 st.plotly_chart(fig_c, use_container_width=True)
 
     with g2:
@@ -267,11 +303,29 @@ with tab_geo:
                     color_continuous_scale="Mint",
                     template="plotly_dark",
                 )
-                fig_ct.update_traces(
-                    hovertemplate="<b>%{y}</b><br>Sites / Trials: %{x:,}<extra></extra>"
-                )
-                fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=440)
+                fig_ct.update_traces(hovertemplate="<b>%{y}</b><br>Sites / Trials: %{x:,}<extra></extra>")
+                fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
                 st.plotly_chart(fig_ct, use_container_width=True)
+
+    st.subheader("Cumulative Country Share (Pareto)")
+    if not countries.empty:
+        c_col = find_col(countries, ["country", "name"])
+        val_col = find_num_col(countries)
+        if val_col:
+            p_df = countries.sort_values(val_col, ascending=False).head(max(top_n, 15)).copy()
+            total_vol = countries[val_col].sum()
+            p_df["cum_pct"] = p_df[val_col].cumsum() / total_vol * 100 if total_vol else 0
+            fig_p = px.line(
+                p_df,
+                x=c_col,
+                y="cum_pct",
+                markers=True,
+                labels={c_col: "Country", "cum_pct": "Cumulative Share (%)"},
+                template="plotly_dark",
+            )
+            fig_p.update_traces(hovertemplate="<b>%{x}</b><br>Cumulative Share: %{y:.1f}%<extra></extra>")
+            fig_p.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=300)
+            st.plotly_chart(fig_p, use_container_width=True)
 
     st.subheader("Key Findings: Global Footprint")
     geo_notes = []
@@ -282,11 +336,12 @@ with tab_geo:
         top_country = c_sorted.iloc[0]
         total_c = c_sorted[v_col].sum()
         top_share = (top_country[v_col] / total_c * 100) if total_c else 0
+        top10_share = (c_sorted.head(10)[v_col].sum() / total_c * 100) if total_c else 0
         geo_notes.append(
-            f"- **Top Country:** **{top_country[c_col]}** leads with **{int(top_country[v_col]):,}** ({top_share:.1f}% of country-level volume)."
+            f"- **Top Country:** **{top_country[c_col]}** leads with **{int(top_country[v_col]):,}** (**{top_share:.1f}%** of country-level volume)."
         )
         geo_notes.append(
-            f"- **Global Reach:** Trials span **{len(c_sorted):,}** countries, with the **log-scaled map** revealing strong secondary hubs across Europe, East Asia, and North America."
+            f"- **Geographic Concentration:** The top 10 countries account for **{top10_share:.1f}%** of tracked volume across **{len(c_sorted):,}** countries."
         )
     if not cities.empty and find_num_col(cities):
         city_col = find_col(cities, ["city", "name"])
@@ -300,30 +355,66 @@ with tab_geo:
 
 # === TAB 3: SPONSORS & PHASES ===
 with tab_sponsors:
-    st.subheader("Trial Phases by Agency Class")
-    if not phase_agency.empty:
-        p_col = find_col(phase_agency, ["phase"], 0)
-        a_col = find_col(phase_agency, ["agency_class", "agency"], 1)
-        val_col = find_num_col(phase_agency)
-        if val_col:
-            pa = phase_agency.copy()
-            pa[p_col] = pa[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
-            pa = pa.groupby([p_col, a_col], as_index=False)[val_col].sum()
+    p_col_tab, n_col_tab = st.columns(2)
+    with p_col_tab:
+        st.subheader("Trial Phases by Agency Class (Counts)")
+        if not phase_agency.empty:
+            p_col = find_col(phase_agency, ["phase"], 0)
+            a_col = find_col(phase_agency, ["agency_class", "agency"], 1)
+            val_col = find_num_col(phase_agency)
+            if val_col:
+                pa = phase_agency.copy()
+                pa[p_col] = pa[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
+                if not include_other:
+                    pa = pa[pa[a_col].astype(str).str.upper() != "OTHER"]
+                if not include_unspecified_phase:
+                    pa = pa[pa[p_col] != "Not Specified"]
+                pa = pa.groupby([p_col, a_col], as_index=False)[val_col].sum()
+                fig_pa = px.bar(
+                    pa,
+                    x=p_col,
+                    y=val_col,
+                    color=a_col,
+                    barmode="stack",
+                    template="plotly_dark",
+                    labels={p_col: "Phase", val_col: "Trials", a_col: "Agency Class"},
+                )
+                fig_pa.update_traces(
+                    hovertemplate="<b>Phase:</b> %{x}<br><b>Agency:</b> %{fullData.name}<br><b>Trials:</b> %{y:,}<extra></extra>"
+                )
+                fig_pa.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=400)
+                st.plotly_chart(fig_pa, use_container_width=True)
 
-            fig_pa = px.bar(
-                pa,
-                x=p_col,
-                y=val_col,
-                color=a_col,
-                barmode="stack",
-                template="plotly_dark",
-                labels={p_col: "Phase", val_col: "Trials", a_col: "Agency Class"},
-            )
-            fig_pa.update_traces(
-                hovertemplate="<b>Phase:</b> %{x}<br><b>Agency:</b> %{fullData.name}<br><b>Trials:</b> %{y:,}<extra></extra>"
-            )
-            fig_pa.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=420)
-            st.plotly_chart(fig_pa, use_container_width=True)
+    with n_col_tab:
+        st.subheader("Phase Mix Within Each Agency (100% Normalized)")
+        if not phase_agency.empty:
+            p_col = find_col(phase_agency, ["phase"], 0)
+            a_col = find_col(phase_agency, ["agency_class", "agency"], 1)
+            val_col = find_num_col(phase_agency)
+            if val_col:
+                pa_norm = phase_agency.copy()
+                pa_norm[p_col] = pa_norm[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
+                if not include_other:
+                    pa_norm = pa_norm[pa_norm[a_col].astype(str).str.upper() != "OTHER"]
+                if not include_unspecified_phase:
+                    pa_norm = pa_norm[pa_norm[p_col] != "Not Specified"]
+                pa_norm = pa_norm.groupby([a_col, p_col], as_index=False)[val_col].sum()
+                totals = pa_norm.groupby(a_col)[val_col].transform("sum")
+                pa_norm["share_pct"] = np.where(totals > 0, pa_norm[val_col] / totals * 100, 0)
+                fig_norm = px.bar(
+                    pa_norm,
+                    x=a_col,
+                    y="share_pct",
+                    color=p_col,
+                    barmode="stack",
+                    template="plotly_dark",
+                    labels={a_col: "Agency Class", "share_pct": "Share (%)", p_col: "Phase"},
+                )
+                fig_norm.update_traces(
+                    hovertemplate="<b>Agency:</b> %{x}<br><b>Phase:</b> %{fullData.name}<br><b>Share:</b> %{y:.1f}%<extra></extra>"
+                )
+                fig_norm.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=400)
+                st.plotly_chart(fig_norm, use_container_width=True)
 
     st.subheader(f"Top {top_n} Sponsors")
     if not sponsors.empty:
@@ -343,7 +434,7 @@ with tab_sponsors:
                 textinfo="label",
                 hovertemplate="<b>%{label}</b><br>Trials: %{value:,}<extra></extra>",
             )
-            fig_tree.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=440)
+            fig_tree.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=420)
             st.plotly_chart(fig_tree, use_container_width=True)
 
     st.subheader("Key Findings: Sponsors & Phases")
@@ -356,15 +447,14 @@ with tab_sponsors:
         phase_totals = pa_clean.groupby(p_col, as_index=False)[val_col].sum().sort_values(val_col, ascending=False)
         top_phase = phase_totals.iloc[0]
         sponsor_notes.append(
-            f"- **Largest Phase Category:** **{top_phase[p_col]}** represents the largest group with **{int(top_phase[val_col]):,}** trials (click any legend item on the chart above to isolate an agency class)."
+            f"- **Largest Phase Bucket:** **{top_phase[p_col]}** holds **{int(top_phase[val_col]):,}** entries; toggle *Include Not Specified phases* in the sidebar to inspect clinical phases directly."
         )
     if not sponsors.empty and find_num_col(sponsors):
         s_col = find_col(sponsors, ["name", "sponsor"])
         v_col = find_num_col(sponsors)
-        s_sorted = sponsors.sort_values(v_col, ascending=False)
-        top_sponsor = s_sorted.iloc[0]
+        top_sponsor = sponsors.sort_values(v_col, ascending=False).iloc[0]
         sponsor_notes.append(
-            f"- **Top Sponsor:** **{top_sponsor[s_col]}** leads the exported sponsor list with **{int(top_sponsor[v_col]):,}** trials."
+            f"- **Top Named Sponsor:** **{top_sponsor[s_col]}** leads the exported sponsor table with **{int(top_sponsor[v_col]):,}** trials."
         )
     if sponsor_notes:
         st.markdown("\n".join(sponsor_notes))
