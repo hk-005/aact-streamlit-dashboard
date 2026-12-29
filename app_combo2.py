@@ -71,8 +71,7 @@ sponsors = load_csv("top_sponsors.csv")
 
 # --- Sidebar Filters ---
 st.sidebar.header("Dashboard Filters")
-top_n = st.sidebar.slider("Top N items (Cities / Sponsors / Countries)", 5, 30, 15)
-show_labels = st.sidebar.checkbox("Show data labels on charts", value=True)
+top_n = st.sidebar.slider("Top N items (Cities / Sponsors / Countries)", 5, 30, 10)
 
 if not yearly.empty and "year" in yearly.columns:
     yr_vals = pd.to_numeric(yearly["year"], errors="coerce").dropna().astype(int)
@@ -121,19 +120,19 @@ with tab_overview:
             y_col = find_col(yearly, ["year", "start_year"])
             if val_col:
                 yr_df = yearly.sort_values(y_col).copy()
-                yr_df["label"] = yr_df[val_col].apply(lambda v: f"{v/1000:.1f}k" if v >= 1000 else f"{v:,}")
                 fig_yr = px.area(
                     yr_df,
                     x=y_col,
                     y=val_col,
                     markers=True,
-                    text="label" if show_labels else None,
                     labels={y_col: "Year", val_col: "Trials"},
                     template="plotly_dark",
                 )
-                fig_yr.update_traces(textposition="top center", cliponaxis=False)
+                fig_yr.update_traces(
+                    hovertemplate="<b>Year:</b> %{x}<br><b>Trials:</b> %{y:,}<extra></extra>"
+                )
                 fig_yr.update_xaxes(type="category")
-                fig_yr.update_layout(margin=dict(l=10, r=10, t=30, b=10), height=400)
+                fig_yr.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=400)
                 st.plotly_chart(fig_yr, use_container_width=True)
         else:
             st.info("yearly_starts.csv not found.")
@@ -148,14 +147,18 @@ with tab_overview:
                     agency,
                     names=cat_col,
                     values=val_col,
-                    hole=0.52,
+                    hole=0.55,
                     template="plotly_dark",
                 )
                 fig_ag.update_traces(
-                    textposition="outside",
-                    textinfo="label+percent" if show_labels else "percent",
+                    textinfo="none",
+                    hovertemplate="<b>%{label}</b><br>Trials: %{value:,}<br>Share: %{percent}<extra></extra>",
                 )
-                fig_ag.update_layout(margin=dict(l=10, r=10, t=30, b=10), height=400, showlegend=False)
+                fig_ag.update_layout(
+                    margin=dict(l=10, r=10, t=25, b=10),
+                    height=400,
+                    legend=dict(orientation="v", yanchor="middle", y=0.5),
+                )
                 st.plotly_chart(fig_ag, use_container_width=True)
         else:
             st.info("agency_summary.csv not found.")
@@ -177,6 +180,9 @@ with tab_geo:
                 labels={val_col: "Sites / Trials"},
                 template="plotly_dark",
             )
+            fig_map.update_traces(
+                hovertemplate="<b>%{location}</b><br>Sites / Trials: %{z:,}<extra></extra>"
+            )
             fig_map.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=420)
             st.plotly_chart(fig_map, use_container_width=True)
 
@@ -187,20 +193,20 @@ with tab_geo:
             c_col = find_col(countries, ["country", "name"])
             val_col = find_num_col(countries)
             if val_col:
-                top_c = countries.sort_values(val_col, ascending=False).head(top_n).sort_values(val_col, ascending=True).copy()
-                top_c["label"] = top_c[val_col].apply(lambda v: f"{v:,}")
+                top_c = countries.sort_values(val_col, ascending=False).head(top_n).sort_values(val_col, ascending=True)
                 fig_c = px.bar(
                     top_c,
                     x=val_col,
                     y=c_col,
                     orientation="h",
-                    text="label" if show_labels else None,
                     color=val_col,
                     color_continuous_scale="Blues",
                     template="plotly_dark",
                 )
-                fig_c.update_traces(textposition="outside", cliponaxis=False)
-                fig_c.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=60, t=20, b=10), height=440)
+                fig_c.update_traces(
+                    hovertemplate="<b>%{y}</b><br>Sites / Trials: %{x:,}<extra></extra>"
+                )
+                fig_c.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=440)
                 st.plotly_chart(fig_c, use_container_width=True)
 
     with g2:
@@ -209,20 +215,20 @@ with tab_geo:
             city_col = find_col(cities, ["city", "name"])
             val_col = find_num_col(cities)
             if val_col:
-                top_ct = cities.sort_values(val_col, ascending=False).head(top_n).sort_values(val_col, ascending=True).copy()
-                top_ct["label"] = top_ct[val_col].apply(lambda v: f"{v:,}")
+                top_ct = cities.sort_values(val_col, ascending=False).head(top_n).sort_values(val_col, ascending=True)
                 fig_ct = px.bar(
                     top_ct,
                     x=val_col,
                     y=city_col,
                     orientation="h",
-                    text="label" if show_labels else None,
                     color=val_col,
                     color_continuous_scale="Mint",
                     template="plotly_dark",
                 )
-                fig_ct.update_traces(textposition="outside", cliponaxis=False)
-                fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=60, t=20, b=10), height=440)
+                fig_ct.update_traces(
+                    hovertemplate="<b>%{y}</b><br>Sites / Trials: %{x:,}<extra></extra>"
+                )
+                fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=440)
                 st.plotly_chart(fig_ct, use_container_width=True)
 
 # === TAB 3: SPONSORS & PHASES ===
@@ -239,8 +245,6 @@ with tab_sponsors:
             if selected_agencies:
                 pa = pa[pa[a_col].astype(str).isin(selected_agencies)]
             pa = pa.groupby([p_col, a_col], as_index=False)[val_col].sum()
-            phase_totals = pa.groupby(p_col, as_index=False)[val_col].sum()
-            phase_totals["total_label"] = phase_totals[val_col].apply(lambda v: f"{v:,}")
 
             fig_pa = px.bar(
                 pa,
@@ -251,16 +255,10 @@ with tab_sponsors:
                 template="plotly_dark",
                 labels={p_col: "Phase", val_col: "Trials", a_col: "Agency Class"},
             )
-            if show_labels:
-                fig_pa.add_scatter(
-                    x=phase_totals[p_col],
-                    y=phase_totals[val_col],
-                    mode="text",
-                    text=phase_totals["total_label"],
-                    textposition="top center",
-                    showlegend=False,
-                )
-            fig_pa.update_layout(margin=dict(l=10, r=10, t=35, b=10), height=420)
+            fig_pa.update_traces(
+                hovertemplate="<b>Phase:</b> %{x}<br><b>Agency:</b> %{fullData.name}<br><b>Trials:</b> %{y:,}<extra></extra>"
+            )
+            fig_pa.update_layout(margin=dict(l=10, r=10, t=25, b=10), height=420)
             st.plotly_chart(fig_pa, use_container_width=True)
 
     st.subheader(f"Top {top_n} Sponsors")
@@ -268,8 +266,7 @@ with tab_sponsors:
         s_col = find_col(sponsors, ["name", "sponsor"])
         val_col = find_num_col(sponsors)
         if val_col:
-            top_s = sponsors.sort_values(val_col, ascending=False).head(top_n).copy()
-            top_s["label"] = top_s[val_col].apply(lambda v: f"{v:,}")
+            top_s = sponsors.sort_values(val_col, ascending=False).head(top_n)
             fig_tree = px.treemap(
                 top_s,
                 path=[s_col],
@@ -279,8 +276,8 @@ with tab_sponsors:
                 template="plotly_dark",
             )
             fig_tree.update_traces(
-                textinfo="label+value" if show_labels else "label",
-                texttemplate="%{label}<br>%{value:,}" if show_labels else "%{label}",
+                textinfo="label",
+                hovertemplate="<b>%{label}</b><br>Trials: %{value:,}<extra></extra>",
             )
             fig_tree.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=440)
             st.plotly_chart(fig_tree, use_container_width=True)
