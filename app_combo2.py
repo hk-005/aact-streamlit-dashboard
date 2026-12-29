@@ -28,7 +28,7 @@ DATA_DIR = Path(__file__).parent / "data_summary"
 AGENCY_LABELS = {
     "OTHER": "Academic / Hospitals / NGOs",
     "INDUSTRY": "Industry",
-    "OTHER_GOV": "Other Government",
+    "OTHER_GOV": "Government",
     "NIH": "NIH",
     "NETWORK": "Network",
     "FED": "Federal Agency",
@@ -569,6 +569,7 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
+
 
 
 
