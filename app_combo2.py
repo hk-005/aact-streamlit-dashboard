@@ -14,6 +14,14 @@ st.set_page_config(
 st.title("Clinical Trials: Global Footprint & Sponsorship")
 st.caption("Interactive dashboard built from AACT summary exports (Combination 2: Studies, Sponsors, Facilities, Countries)")
 
+st.markdown(
+    """
+    **Project Objective:** Evaluate the global footprint, registration trends, and sponsorship structure
+    of **616,324** clinical trials from the AACT database (*Combination 2: Studies, Sponsors, Facilities, Countries*)
+    to understand who funds trials, which phases dominate, and where research sites are concentrated.
+    """
+)
+
 DATA_DIR = Path(__file__).parent / "data_summary"
 
 
@@ -82,6 +90,7 @@ tab_overview, tab_geo, tab_sponsors, tab_data = st.tabs(
 
 # === TAB 1: OVERVIEW & TRENDS ===
 with tab_overview:
+    st.caption("Question 1: How has clinical trial registration grown over time, and which agency classes lead funding?")
     c1, c2 = st.columns((1.4, 1))
 
     with c1:
@@ -125,6 +134,7 @@ with tab_overview:
 
 # === TAB 2: GLOBAL FOOTPRINT ===
 with tab_geo:
+    st.caption("Question 2: Where are clinical trial facilities concentrated globally, and which countries/cities host the most sites?")
     st.subheader("Global Distribution of Clinical Trials (World Map)")
     if not countries.empty:
         c_col = find_col(countries, ["country", "name"])
@@ -183,6 +193,7 @@ with tab_geo:
 
 # === TAB 3: SPONSORS & PHASES ===
 with tab_sponsors:
+    st.caption("Question 3: How do trial phases differ by agency class, and who are the top sponsors?")
     st.subheader("Trial Phases by Agency Class (Stacked Bar Chart)")
     if not phase_agency.empty:
         p_col = find_col(phase_agency, ["phase"], 0)
@@ -223,6 +234,7 @@ with tab_sponsors:
 
 # === TAB 4: DATA EXPLORER ===
 with tab_data:
+    st.caption("Question 4: Underlying aggregated summary tables exported from PostgreSQL for full transparency.")
     st.subheader("Raw Summary Tables")
     tables = {
         "Yearly Starts": yearly,
@@ -234,3 +246,15 @@ with tab_data:
     }
     choice = st.selectbox("Select table to inspect", list(tables.keys()))
     render_dataframe(tables[choice], key=f"explorer_{choice}", height=450)
+
+# --- Key Findings ---
+st.divider()
+st.subheader("Key Findings")
+st.markdown(
+    """
+    - **Scale of Research:** The dataset spans **616,324** registered studies across **226** countries and **3,581,411** research sites, supported by **104,192** unique sponsors.
+    - **Trial Status & Size:** **338,225** trials are marked completed and **65,304** are actively recruiting, with a typical (median) enrollment of **72** participants per study.
+    - **Sponsorship & Phase Mix:** Use the *Overview & Trends* and *Sponsors & Phases* tabs to compare how *OTHER* (academic/non-profit) and *INDUSTRY* sponsors distribute volume across clinical phases.
+    - **Geographic Footprint:** The *Global Footprint* tab highlights which countries and cities concentrate the largest share of trial sites worldwide.
+    """
+)
