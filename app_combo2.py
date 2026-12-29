@@ -1,5 +1,6 @@
 ﻿import json
 from pathlib import Path
+import numpy as np
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -80,12 +81,6 @@ if not yearly.empty and "year" in yearly.columns:
         year_range = st.sidebar.slider("Year Range", yr_min, yr_max, (max(yr_min, yr_max - 15), yr_max))
         yearly = yearly[yearly["year"].between(year_range[0], year_range[1])]
 
-selected_agencies = []
-if not phase_agency.empty:
-    a_col_filter = find_col(phase_agency, ["agency_class", "agency"], 1)
-    all_agencies = sorted(phase_agency[a_col_filter].dropna().astype(str).unique().tolist())
-    selected_agencies = st.sidebar.multiselect("Agency Classes (Phase view)", all_agencies, default=all_agencies)
-
 # --- KPI Rows (4 + 3 so full numbers never truncate) ---
 if kpis:
     items = list(kpis.items())
@@ -110,7 +105,6 @@ tab_overview, tab_geo, tab_sponsors, tab_data = st.tabs(
 
 # === TAB 1: OVERVIEW & TRENDS ===
 with tab_overview:
-    st.caption("Question 1: How has clinical trial registration grown over time, and which agency classes lead funding?")
     c1, c2 = st.columns((1.35, 1))
 
     with c1:
@@ -163,27 +157,75 @@ with tab_overview:
         else:
             st.info("agency_summary.csv not found.")
 
+    st.subheader("Key Findings: Overview & Trends")
+    overview_notes = []
+    if not yearly.empty and find_num_col(yearly):
+        y_col = find_col(yearly, ["year", "start_year"])
+        v_col = find_num_col(yearly)
+        peak_row = yearly.loc[yearly[v_col].idxmax()]
+        start_row = yearly.sort_values(y_col).iloc[0]
+        end_row = yearly.sort_values(y_col).iloc[-1]
+        overview_notes.append(
+            f"- **Peak Registration Year:** **{int(peak_row[y_col])}** recorded the highest volume in the selected range with **{int(peak_row[v_col]):,}** new trials."
+        )
+        overview_notes.append(
+            f"- **Selected Period Shift:** Annual starts moved from **{int(start_row[v_col]):,}** in **{int(start_row[y_col])}** to **{int(end_row[v_col]):,}** in **{int(end_row[y_col])}**."
+        )
+    if not agency.empty and find_num_col(agency):
+        cat_col = find_col(agency, ["agency_class", "agency"])
+        v_col = find_num_col(agency)
+        total_ag = agency[v_col].sum()
+        ag_sorted = agency.sort_values(v_col, ascending=False)
+        top_ag = ag_sorted.iloc[0]
+        pct = (top_ag[v_col] / total_ag * 100) if total_ag else 0
+        overview_notes.append(
+            f"- **Leading Funding Class:** **{top_ag[cat_col]}** accounts for **{int(top_ag[v_col]):,}** trials (**{pct:.1f}%** of the total)."
+        )
+    if overview_notes:
+        st.markdown("\n".join(overview_notes))
+
 # === TAB 2: GLOBAL FOOTPRINT ===
 with tab_geo:
-    st.caption("Question 2: Where are clinical trial facilities concentrated globally, and which countries/cities host the most sites?")
     st.subheader("Global Distribution of Clinical Trials")
     if not countries.empty:
         c_col = find_col(countries, ["country", "name"])
         val_col = find_num_col(countries)
         if val_col:
+            map_df = countries.copy()
+            map_df["log_scale"] = np.log10(map_df[val_col].clip(lower=1))
             fig_map = px.choropleth(
-                countries,
+                map_df,
                 locations=c_col,
                 locationmode="country names",
-                color=val_col,
-                color_continuous_scale="Tealgrn",
-                labels={val_col: "Sites / Trials"},
+                color="log_scale",
+                custom_data=[val_col],
+                color_continuous_scale="Turbo",
                 template="plotly_dark",
             )
             fig_map.update_traces(
-                hovertemplate="<b>%{location}</b><br>Sites / Trials: %{z:,}<extra></extra>"
+                marker_line_color="rgba(255,255,255,0.22)",
+                marker_line_width=0.5,
+                hovertemplate="<b>%{location}</b><br>Sites / Trials: %{customdata[0]:,}<extra></extra>",
             )
-            fig_map.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=420)
+            fig_map.update_geos(
+                projection_type="natural earth",
+                showcoastlines=True,
+                coastlinecolor="rgba(255,255,255,0.25)",
+                showland=True,
+                landcolor="#1e222a",
+                showocean=True,
+                oceancolor="#0e1117",
+                showframe=False,
+                bgcolor="#0e1117",
+            )
+            fig_map.update_coloraxes(
+                colorbar=dict(
+                    title="Volume (log scale)",
+                    tickvals=[1, 2, 3, 4, 5],
+                    ticktext=["10", "100", "1K", "10K", "100K"],
+                )
+            )
+            fig_map.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=460)
             st.plotly_chart(fig_map, use_container_width=True)
 
     g1, g2 = st.columns(2)
@@ -231,9 +273,33 @@ with tab_geo:
                 fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=440)
                 st.plotly_chart(fig_ct, use_container_width=True)
 
+    st.subheader("Key Findings: Global Footprint")
+    geo_notes = []
+    if not countries.empty and find_num_col(countries):
+        c_col = find_col(countries, ["country", "name"])
+        v_col = find_num_col(countries)
+        c_sorted = countries.sort_values(v_col, ascending=False)
+        top_country = c_sorted.iloc[0]
+        total_c = c_sorted[v_col].sum()
+        top_share = (top_country[v_col] / total_c * 100) if total_c else 0
+        geo_notes.append(
+            f"- **Top Country:** **{top_country[c_col]}** leads with **{int(top_country[v_col]):,}** ({top_share:.1f}% of country-level volume)."
+        )
+        geo_notes.append(
+            f"- **Global Reach:** Trials span **{len(c_sorted):,}** countries, with the **log-scaled map** revealing strong secondary hubs across Europe, East Asia, and North America."
+        )
+    if not cities.empty and find_num_col(cities):
+        city_col = find_col(cities, ["city", "name"])
+        v_col = find_num_col(cities)
+        top_city = cities.sort_values(v_col, ascending=False).iloc[0]
+        geo_notes.append(
+            f"- **Top Research City:** **{top_city[city_col]}** hosts the highest city-level count with **{int(top_city[v_col]):,}**."
+        )
+    if geo_notes:
+        st.markdown("\n".join(geo_notes))
+
 # === TAB 3: SPONSORS & PHASES ===
 with tab_sponsors:
-    st.caption("Question 3: How do trial phases differ by agency class, and who are the top sponsors?")
     st.subheader("Trial Phases by Agency Class")
     if not phase_agency.empty:
         p_col = find_col(phase_agency, ["phase"], 0)
@@ -242,8 +308,6 @@ with tab_sponsors:
         if val_col:
             pa = phase_agency.copy()
             pa[p_col] = pa[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
-            if selected_agencies:
-                pa = pa[pa[a_col].astype(str).isin(selected_agencies)]
             pa = pa.groupby([p_col, a_col], as_index=False)[val_col].sum()
 
             fig_pa = px.bar(
@@ -282,9 +346,31 @@ with tab_sponsors:
             fig_tree.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=440)
             st.plotly_chart(fig_tree, use_container_width=True)
 
+    st.subheader("Key Findings: Sponsors & Phases")
+    sponsor_notes = []
+    if not phase_agency.empty and find_num_col(phase_agency):
+        p_col = find_col(phase_agency, ["phase"], 0)
+        val_col = find_num_col(phase_agency)
+        pa_clean = phase_agency.copy()
+        pa_clean[p_col] = pa_clean[p_col].fillna("Not Specified").replace({"None": "Not Specified", "": "Not Specified"})
+        phase_totals = pa_clean.groupby(p_col, as_index=False)[val_col].sum().sort_values(val_col, ascending=False)
+        top_phase = phase_totals.iloc[0]
+        sponsor_notes.append(
+            f"- **Largest Phase Category:** **{top_phase[p_col]}** represents the largest group with **{int(top_phase[val_col]):,}** trials (click any legend item on the chart above to isolate an agency class)."
+        )
+    if not sponsors.empty and find_num_col(sponsors):
+        s_col = find_col(sponsors, ["name", "sponsor"])
+        v_col = find_num_col(sponsors)
+        s_sorted = sponsors.sort_values(v_col, ascending=False)
+        top_sponsor = s_sorted.iloc[0]
+        sponsor_notes.append(
+            f"- **Top Sponsor:** **{top_sponsor[s_col]}** leads the exported sponsor list with **{int(top_sponsor[v_col]):,}** trials."
+        )
+    if sponsor_notes:
+        st.markdown("\n".join(sponsor_notes))
+
 # === TAB 4: DATA EXPLORER ===
 with tab_data:
-    st.caption("Question 4: Underlying aggregated summary tables exported from PostgreSQL for full transparency.")
     st.subheader("Raw Summary Tables")
     tables = {
         "Yearly Starts": yearly,
@@ -312,15 +398,3 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
-
-# --- Key Findings ---
-st.divider()
-st.subheader("Key Findings")
-st.markdown(
-    """
-    - **Scale of Research:** The dataset spans **616,324** registered studies across **226** countries and **3,581,411** research sites, supported by **104,192** unique sponsors.
-    - **Trial Status & Size:** **338,225** trials are marked completed and **65,304** are actively recruiting, with a typical (median) enrollment of **72** participants per study.
-    - **Sponsorship & Phase Mix:** Use the *Overview & Trends* and *Sponsors & Phases* tabs to compare how *OTHER* (academic/non-profit) and *INDUSTRY* sponsors distribute volume across clinical phases.
-    - **Geographic Footprint:** The *Global Footprint* tab highlights which countries and cities concentrate the largest share of trial sites worldwide.
-    """
-)
