@@ -271,20 +271,22 @@ with tab_geo:
         val_col = find_num_col(countries)
         if val_col:
             map_df = countries.copy()
+            total_c_map = countries[val_col].sum()
+            map_df["share_pct"] = (map_df[val_col] / total_c_map * 100) if total_c_map else 0
             map_df["log_scale"] = np.log10(map_df[val_col].clip(lower=1))
             fig_map = px.choropleth(
                 map_df,
                 locations=c_col,
                 locationmode="country names",
                 color="log_scale",
-                custom_data=[val_col],
+                custom_data=[val_col, "share_pct"],
                 color_continuous_scale="Turbo",
                 template="plotly_dark",
             )
             fig_map.update_traces(
                 marker_line_color="rgba(255,255,255,0.22)",
                 marker_line_width=0.5,
-                hovertemplate="<b>%{location}</b><br>Studies: %{customdata[0]:,}<extra></extra>",
+                hovertemplate="<b>%{location}</b><br>Studies: %{customdata[0]:,}<br>Share: %{customdata[1]:.2f}%<extra></extra>",
             )
             fig_map.update_geos(
                 projection_type="natural earth",
@@ -314,7 +316,9 @@ with tab_geo:
             c_col = find_col(countries, ["country", "name"])
             val_col = find_num_col(countries)
             if val_col:
-                top_c = countries.sort_values(val_col, ascending=False).head(top_n).sort_values(val_col, ascending=True)
+                total_c_bar = countries[val_col].sum()
+                top_c = countries.sort_values(val_col, ascending=False).head(top_n).sort_values(val_col, ascending=True).copy()
+                top_c["share_pct"] = (top_c[val_col] / total_c_bar * 100) if total_c_bar else 0
                 fig_c = px.bar(
                     top_c,
                     x=val_col,
@@ -334,7 +338,9 @@ with tab_geo:
             city_col = find_col(cities, ["city", "name"])
             val_col = find_num_col(cities)
             if val_col:
-                top_ct = cities.sort_values(val_col, ascending=False).head(top_n).sort_values(val_col, ascending=True)
+                total_ct_bar = cities[val_col].sum()
+                top_ct = cities.sort_values(val_col, ascending=False).head(top_n).sort_values(val_col, ascending=True).copy()
+                top_ct["share_pct"] = (top_ct[val_col] / total_ct_bar * 100) if total_ct_bar else 0
                 fig_ct = px.bar(
                     top_ct,
                     x=val_col,
@@ -478,7 +484,9 @@ with tab_sponsors:
         s_col = find_col(sponsors, ["name", "sponsor"])
         val_col = find_num_col(sponsors)
         if val_col:
-            top_s = sponsors.sort_values(val_col, ascending=False).head(top_n)
+            total_s = sponsors[val_col].sum()
+            top_s = sponsors.sort_values(val_col, ascending=False).head(top_n).copy()
+            top_s["share_pct"] = (top_s[val_col] / total_s * 100) if total_s else 0
             fig_tree = px.treemap(
                 top_s,
                 path=[s_col],
@@ -489,7 +497,8 @@ with tab_sponsors:
             )
             fig_tree.update_traces(
                 textinfo="label",
-                hovertemplate="<b>%{label}</b><br>Trials: %{value:,}<extra></extra>",
+                customdata=top_s[["share_pct"]],
+                hovertemplate="<b>%{label}</b><br>Trials: %{value:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>",
             )
             fig_tree.update_layout(margin=dict(l=10, r=10, t=20, b=10), height=420)
             st.plotly_chart(fig_tree, use_container_width=True)
@@ -545,5 +554,6 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
+
 
 
