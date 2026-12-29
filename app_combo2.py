@@ -2,7 +2,7 @@
 from pathlib import Path
 import pandas as pd
 import streamlit as st
-
+from table_utils import render_dataframe
 st.set_page_config(page_title="AACT Combination 2 Dashboard", layout="wide")
 st.title("Clinical Trials: Global Footprint & Sponsorship")
 
@@ -43,7 +43,7 @@ for title, filename in datasets.items():
     if df.empty:
         st.info(f"{filename} not found or empty.")
         continue
-    st.dataframe(df, use_container_width=True)
+    render_dataframe(df, key=f"tbl_{filename}")
     numeric_cols = df.select_dtypes(include="number").columns.tolist()
     if len(df.columns) >= 2 and numeric_cols:
         idx_col = df.columns[0]
