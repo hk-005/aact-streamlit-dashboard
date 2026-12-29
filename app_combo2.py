@@ -326,9 +326,13 @@ with tab_geo:
                     orientation="h",
                     color=val_col,
                     color_continuous_scale="Blues",
+                    custom_data=["share_pct"],
+                    labels={val_col: "Studies", c_col: "Country"},
                     template="plotly_dark",
                 )
-                fig_c.update_traces(hovertemplate="<b>%{y}</b><br>Count: %{x:,}<extra></extra>")
+                fig_c.update_traces(
+                    hovertemplate="<b>%{y}</b><br>Studies: %{x:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>"
+                )
                 fig_c.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
                 st.plotly_chart(fig_c, use_container_width=True)
 
@@ -348,9 +352,13 @@ with tab_geo:
                     orientation="h",
                     color=val_col,
                     color_continuous_scale="Mint",
+                    custom_data=["share_pct"],
+                    labels={val_col: "Trial Sites", city_col: "City"},
                     template="plotly_dark",
                 )
-                fig_ct.update_traces(hovertemplate="<b>%{y}</b><br>Count: %{x:,}<extra></extra>")
+                fig_ct.update_traces(
+                    hovertemplate="<b>%{y}</b><br>Trial Sites: %{x:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>"
+                )
                 fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
                 st.plotly_chart(fig_ct, use_container_width=True)
 
@@ -554,6 +562,7 @@ with tab_data:
             file_name=filenames[choice],
             mime="text/csv",
         )
+
 
 
 
