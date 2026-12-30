@@ -631,24 +631,71 @@ with tab_summary:
                 yearly_by_country["country"].astype(str).str.lower() == selected_country.lower()
             ].sort_values("year")
             if not c_yr.empty:
-                st.markdown(f"**Year-Wise Trial Registrations: {selected_country}**")
-                fig_yr = px.area(
-                    c_yr,
-                    x="year",
-                    y="studies",
-                    markers=True,
-                    template="plotly_dark",
-                    color_discrete_sequence=["#3b82f6"],
-                )
-                fig_yr.update_traces(
-                    hovertemplate="<b>%{x}</b><br>Studies: %{y:,}<extra></extra>"
-                )
-                fig_yr.update_layout(
-                    height=300,
-                    margin=dict(l=40, r=20, t=20, b=20),
-                    xaxis=dict(title="Year", dtick=1, automargin=True),
-                    yaxis=dict(title="Studies", automargin=True),
-                )
+                chart_col1, chart_col2 = st.columns([3, 2])
+                with chart_col1:
+                    st.markdown(f"**Year-Wise Trial Registrations: {selected_country}**")
+                with chart_col2:
+                    chart_mode = st.radio(
+                        "View",
+                        ["Bar + Trend", "YoY Growth %"],
+                        horizontal=True,
+                        label_visibility="collapsed",
+                        key="country_yr_mode",
+                    )
+
+                if chart_mode == "Bar + Trend":
+                    import plotly.graph_objects as go
+                    fig_yr = go.Figure()
+                    fig_yr.add_bar(
+                        x=c_yr["year"],
+                        y=c_yr["studies"],
+                        name="Studies",
+                        marker_color="#3b82f6",
+                        opacity=0.85,
+                        hovertemplate="<b>%{x}</b><br>Studies: %{y:,}<extra></extra>",
+                    )
+                    fig_yr.add_scatter(
+                        x=c_yr["year"],
+                        y=c_yr["studies"],
+                        mode="lines+markers",
+                        name="Trend",
+                        line=dict(color="#f59e0b", width=2.5),
+                        marker=dict(size=6, color="#f59e0b"),
+                        hoverinfo="skip",
+                    )
+                    fig_yr.update_layout(
+                        template="plotly_dark",
+                        height=310,
+                        margin=dict(l=40, r=20, t=20, b=20),
+                        showlegend=False,
+                        xaxis=dict(title="Year", dtick=1, automargin=True),
+                        yaxis=dict(title="Studies", automargin=True),
+                    )
+                else:
+                    c_yr = c_yr.copy()
+                    c_yr["yoy_pct"] = c_yr["studies"].pct_change() * 100
+                    c_yr_yoy = c_yr.dropna(subset=["yoy_pct"])
+                    colors = ["#10b981" if v >= 0 else "#ef4444" for v in c_yr_yoy["yoy_pct"]]
+                    import plotly.graph_objects as go
+                    fig_yr = go.Figure(
+                        go.Bar(
+                            x=c_yr_yoy["year"],
+                            y=c_yr_yoy["yoy_pct"],
+                            marker_color=colors,
+                            text=c_yr_yoy["yoy_pct"].map(lambda v: f"{v:+.1f}%"),
+                            textposition="outside",
+                            cliponaxis=False,
+                            hovertemplate="<b>%{x}</b><br>YoY Change: %{y:+.1f}%<extra></extra>",
+                        )
+                    )
+                    fig_yr.update_layout(
+                        template="plotly_dark",
+                        height=310,
+                        margin=dict(l=40, r=20, t=30, b=20),
+                        xaxis=dict(title="Year", dtick=1, automargin=True),
+                        yaxis=dict(title="YoY Change (%)", zeroline=True, zerolinecolor="#64748b", automargin=True),
+                    )
+
                 st.plotly_chart(fig_yr, width="stretch")
 
         # Top Cities & Top Sponsors with Share %
@@ -735,4 +782,5 @@ with tab_summary:
             xaxis=dict(automargin=True),
         )
         st.plotly_chart(fig_cmp, width="stretch")
+
 
