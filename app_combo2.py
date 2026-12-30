@@ -620,8 +620,6 @@ with tab_summary:
             textposition="outside",
             hovertemplate="<b>%{x}</b><br>Studies: %{y:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>",
         )
-        max_y = cmp_df["Studies"].max() * 1.18
-        fig_cmp.update_traces(cliponaxis=False)
         max_y = cmp_df["Studies"].max() * 1.22
         fig_cmp.update_traces(cliponaxis=False)
         fig_cmp.update_layout(
@@ -630,8 +628,6 @@ with tab_summary:
             margin=dict(l=40, r=20, t=45, b=20),
             yaxis=dict(range=[0, max_y], title="Studies", automargin=True),
             xaxis=dict(automargin=True),
-        ),
-            yaxis=dict(range=[0, max_y], title="Studies"),
         )
         st.plotly_chart(fig_cmp, width="stretch")
 
@@ -680,5 +676,6 @@ with tab_summary:
                 st.dataframe(hits[["Rank", sp_col, v_col, "Share %"]], width="stretch", hide_index=True)
     else:
         st.caption("Type a name above to check its rank, count, and share across countries, cities, and sponsors.")
+
 
 
