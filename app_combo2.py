@@ -140,12 +140,12 @@ if kpis:
 
     cols1 = st.columns(max(len(row1), 1))
     for col, (label, value) in zip(cols1, row1):
-        col.metric(label.replace("_", " ").title(), fmt_num(value))
+        col.metric(("Study-Site Participations" if label == "total_sites" else label.replace("_", " ").title()), fmt_num(value))
 
     if row2:
         cols2 = st.columns(4)
         for idx, (label, value) in enumerate(row2):
-            cols2[idx].metric(label.replace("_", " ").title(), fmt_num(value))
+            cols2[idx].metric(("Study-Site Participations" if label == "total_sites" else label.replace("_", " ").title()), fmt_num(value))
 
 st.divider()
 
@@ -346,7 +346,7 @@ with tab_geo:
                 st.plotly_chart(fig_c, width="stretch")
 
     with g2:
-        st.subheader(f"Top {top_n} Cities (by Trial Sites)")
+        st.subheader(f"Top {top_n} Cities (by Study-Site Participations)")
         if not cities.empty:
             city_col = find_col(cities, ["city", "name"])
             val_col = find_num_col(cities)
@@ -362,11 +362,11 @@ with tab_geo:
                     color=val_col,
                     color_continuous_scale="Mint",
                     custom_data=["share_pct"],
-                    labels={val_col: "Trial Sites", city_col: "City"},
+                    labels={val_col: "Study-Site Participations", city_col: "City"},
                     template="plotly_dark",
                 )
                 fig_ct.update_traces(
-                    hovertemplate="<b>%{y}</b><br>Trial Sites: %{x:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>"
+                    hovertemplate="<b>%{y}</b><br>Study-Site Participations: %{x:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>"
                 )
                 fig_ct.update_layout(coloraxis_showscale=False, margin=dict(l=10, r=20, t=20, b=10), height=420)
                 st.plotly_chart(fig_ct, width="stretch")
@@ -782,6 +782,7 @@ with tab_summary:
             xaxis=dict(automargin=True),
         )
         st.plotly_chart(fig_cmp, width="stretch")
+
 
 
 
