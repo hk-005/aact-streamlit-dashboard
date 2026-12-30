@@ -144,7 +144,7 @@ if kpis:
 st.divider()
 
 # --- Tabs ---
-tab_overview, tab_geo, tab_sponsors, tab_summary = st.tabs(["Overview & Trends", "Global Footprint", "Sponsors & Phases", "Executive Summary"])
+tab_overview, tab_geo, tab_sponsors, tab_summary = st.tabs(["Overview & Trends", "Global Footprint", "Sponsors & Phases", "Compare & Lookup"])
 
 # === TAB 1: OVERVIEW & TRENDS ===
 with tab_overview:
@@ -568,154 +568,101 @@ with tab_sponsors:
                 - **Top {top_n} Sponsors Volume:** Together they run **{int(top_n_s):,}** trials (averaging **{avg_s:,.0f}** trials per sponsor).
                 """
             )
-# === TAB 4: EXECUTIVE SUMMARY ===
+# === TAB 4: COMPARE & LOOKUP ===
 with tab_summary:
-    st.subheader("Executive Summary & Scorecard")
-    st.caption("Consolidated cross-tab takeaways, methodology notes, and downloadable reports aligned with your active sidebar filters.")
+    st.subheader("Country Comparator & Entity Lookup")
+    st.caption("Compare any two countries head-to-head or search across countries, cities, and sponsors.")
 
-    summary_rows = []
-    growth_str = "N/A"
-    yr_range_str = "N/A"
-    peak_str = "N/A"
-    top_agency_str = "N/A"
-    top_agency_pct = "N/A"
-    top_country_str = "N/A"
-    top_country_pct = "N/A"
-    top_city_str = "N/A"
-    top_sponsor_str = "N/A"
-    top_sponsor_val = "N/A"
-
-    if not yearly.empty and find_num_col(yearly):
-        y_col = find_col(yearly, ["year", "start_year"])
-        v_col = find_num_col(yearly)
-        yr_s = yearly.sort_values(y_col)
-        peak_r = yr_s.loc[yr_s[v_col].idxmax()]
-        start_r, end_r = yr_s.iloc[0], yr_s.iloc[-1]
-        g_pct = ((end_r[v_col] - start_r[v_col]) / start_r[v_col] * 100) if start_r[v_col] else 0
-        growth_str = f"{g_pct:+,.1f}%"
-        yr_range_str = f"{int(start_r[y_col])} - {int(end_r[y_col])}"
-        peak_str = f"{int(peak_r[y_col])} ({int(peak_r[v_col]):,} trials)"
-        summary_rows.extend([
-            {"Section": "Trends", "Metric": "Selected Year Range", "Value": yr_range_str},
-            {"Section": "Trends", "Metric": "Peak Registration Year", "Value": peak_str},
-            {"Section": "Trends", "Metric": "Period Growth (%)", "Value": growth_str},
-        ])
-
-    if not agency.empty and find_num_col(agency):
-        cat_col = find_col(agency, ["agency_class", "agency"])
-        v_col = find_num_col(agency)
-        ag_c = filter_known_agencies(agency, cat_col)
-        ag_c[cat_col] = clean_agency_label(ag_c[cat_col])
-        ag_s = ag_c.sort_values(v_col, ascending=False)
-        if not ag_s.empty:
-            tot_ag = ag_s[v_col].sum()
-            top_a = ag_s.iloc[0]
-            top_agency_str = str(top_a[cat_col])
-            top_agency_pct = f"{top_a[v_col]/tot_ag*100:.1f}%" if tot_ag else "0.0%"
-            summary_rows.append({
-                "Section": "Funding",
-                "Metric": "Top Agency Class",
-                "Value": f"{top_agency_str} ({int(top_a[v_col]):,} | {top_agency_pct})",
-            })
-
+    # --- 1. Head-to-Head Country Comparison ---
     if not countries.empty and find_num_col(countries):
         c_col = find_col(countries, ["country", "name"])
         v_col = find_num_col(countries)
-        c_s = countries.sort_values(v_col, ascending=False)
-        tot_c = c_s[v_col].sum()
-        top_c = c_s.iloc[0]
-        top_country_str = str(top_c[c_col])
-        top_country_pct = f"{top_c[v_col]/tot_c*100:.1f}%" if tot_c else "0.0%"
-        top_n_pct = (c_s.head(top_n)[v_col].sum() / tot_c * 100) if tot_c else 0
-        summary_rows.extend([
-            {"Section": "Geography", "Metric": "Top Country (Studies)", "Value": f"{top_country_str} ({int(top_c[v_col]):,} | {top_country_pct})"},
-            {"Section": "Geography", "Metric": f"Top {top_n} Countries Share", "Value": f"{top_n_pct:.1f}%"},
-        ])
+        c_ranked = countries.sort_values(v_col, ascending=False).reset_index(drop=True)
+        c_ranked["rank"] = c_ranked.index + 1
+        tot_c = c_ranked[v_col].sum()
+        c_ranked["share_pct"] = (c_ranked[v_col] / tot_c * 100) if tot_c else 0
+        all_countries = c_ranked[c_col].tolist()
 
-    if not cities.empty and find_num_col(cities):
-        city_col = find_col(cities, ["city", "name"])
-        v_col = find_num_col(cities)
-        top_ct = cities.sort_values(v_col, ascending=False).iloc[0]
-        top_city_str = f"{top_ct[city_col]} ({int(top_ct[v_col]):,} sites)"
-        summary_rows.append({
-            "Section": "Geography",
-            "Metric": "Top City (Trial Sites)",
-            "Value": top_city_str,
+        col_a, col_b = st.columns(2)
+        with col_a:
+            c1 = st.selectbox("Country A", all_countries, index=0, key="cmp_c1")
+        with col_b:
+            default_b = 1 if len(all_countries) > 1 else 0
+            c2 = st.selectbox("Country B", all_countries, index=default_b, key="cmp_c2")
+
+        r1 = c_ranked[c_ranked[c_col] == c1].iloc[0]
+        r2 = c_ranked[c_ranked[c_col] == c2].iloc[0]
+
+        m1, m2, m3 = st.columns(3)
+        m1.metric(f"{c1} (Rank #{int(r1['rank'])})", f"{int(r1[v_col]):,}", f"{r1['share_pct']:.2f}% share")
+        m2.metric(f"{c2} (Rank #{int(r2['rank'])})", f"{int(r2[v_col]):,}", f"{r2['share_pct']:.2f}% share")
+        ratio = (r1[v_col] / r2[v_col]) if r2[v_col] else 0
+        m3.metric("Volume Ratio (A / B)", f"{ratio:.2f}x", f"{int(r1[v_col] - r2[v_col]):+,} studies")
+
+        cmp_df = pd.DataFrame({
+            "Country": [c1, c2],
+            "Studies": [int(r1[v_col]), int(r2[v_col])],
+            "Share (%)": [r1["share_pct"], r2["share_pct"]],
         })
-
-    if not sponsors.empty and find_num_col(sponsors):
-        s_col = find_col(sponsors, ["name", "sponsor"])
-        v_col = find_num_col(sponsors)
-        top_sp = sponsors.sort_values(v_col, ascending=False).iloc[0]
-        top_sponsor_str = str(top_sp[s_col])
-        top_sponsor_val = f"{int(top_sp[v_col]):,}"
-        summary_rows.append({
-            "Section": "Sponsors",
-            "Metric": "Top Named Sponsor",
-            "Value": f"{top_sponsor_str} ({top_sponsor_val} trials)",
-        })
-
-    # --- 1. Snapshot Highlight Cards (no text truncation) ---
-    h1, h2, h3, h4 = st.columns(4)
-    h1.metric("Period Growth", growth_str, yr_range_str)
-    h2.metric("Top Country Share", top_country_pct, top_country_str)
-    h3.metric("Top Agency Share", top_agency_pct, top_agency_str)
-    h4.metric("Top Sponsor Trials", top_sponsor_val, top_sponsor_str)
-
-        # --- 3. Filtered Scorecard Table & Downloads ---
-    summary_df = pd.DataFrame(summary_rows)
-    if not summary_df.empty:
-        section_opts = ["All"] + sorted(summary_df["Section"].unique().tolist())
-        chosen_sec = st.selectbox("Filter scorecard section", section_opts, key="summary_sec_filter")
-        view_df = summary_df if chosen_sec == "All" else summary_df[summary_df["Section"] == chosen_sec]
-        st.dataframe(view_df, width="stretch", hide_index=True)
-
-        txt_lines = [
-            "AACT CLINICAL TRIALS - EXECUTIVE BRIEF",
-            "=" * 40,
-            
-            "SCORECARD",
-            "-" * 40,
-        ]
-        for row in summary_rows:
-            txt_lines.append(f"[{row['Section']}] {row['Metric']}: {row['Value']}")
-        txt_report = "\n".join(txt_lines)
-
-        d1, d2 = st.columns(2)
-        with d1:
-            st.download_button(
-                label="Download Executive Summary (CSV)",
-                data=summary_df.to_csv(index=False).encode("utf-8"),
-                file_name="aact_executive_summary.csv",
-                mime="text/csv",
-            )
-        with d2:
-            st.download_button(
-                label="Download Executive Brief (TXT)",
-                data=txt_report.encode("utf-8"),
-                file_name="aact_executive_brief.txt",
-                mime="text/plain",
-            )
+        fig_cmp = px.bar(
+            cmp_df,
+            x="Country",
+            y="Studies",
+            color="Country",
+            text="Studies",
+            custom_data=["Share (%)"],
+            color_discrete_sequence=["#3b82f6", "#10b981"],
+            template="plotly_dark",
+        )
+        fig_cmp.update_traces(
+            texttemplate="%{text:,}",
+            textposition="outside",
+            hovertemplate="<b>%{x}</b><br>Studies: %{y:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>",
+        )
+        fig_cmp.update_layout(showlegend=False, height=320, margin=dict(l=10, r=10, t=20, b=10))
+        st.plotly_chart(fig_cmp, width="stretch")
 
     st.divider()
-    m1, m2 = st.columns(2)
-    with m1:
-        st.subheader("Methodology & Definitions")
-        st.markdown(
-            """
-            - **Data Source:** Aggregated CSV/JSON exports from PostgreSQL loaded with AACT (*ClinicalTrials.gov*) tables: *Studies, Sponsors, Facilities, and Countries*.
-            - **Studies vs. Trial Sites:** Country views count **distinct studies** per country, while city views count **trial sites (facilities)**—avoiding misleading comparisons.
-            - **Log-Scaled World Map:** Uses a base-10 log color scale so secondary research hubs remain visible alongside the United States.
-            """
-        )
-    with m2:
-        st.subheader("Label Mapping")
-        st.markdown(
-            """
-            - **OTHER -> Academic / Hospitals / NGOs:** Catch-all sponsor class for non-industry institutions.
-            - **OTHER_GOV -> Government:** Non-US and regional government agencies.
-            - **None / Blank Phase -> Observational / Unphased:** Studies without an assigned clinical trial phase.
-            - **UNKNOWN / AMBIG:** Hidden from visual charts (0.01% of records) for readability.
-            """
-        )
 
+    # --- 2. Instant Search (Countries, Cities, Sponsors) ---
+    st.subheader("Quick Lookup")
+    query = st.text_input("Search a country, city, or sponsor", placeholder="e.g., India, New York, Pfizer", key="entity_lookup")
+
+    if query.strip():
+        q = query.strip()
+        s1, s2, s3 = st.columns(3)
+
+        with s1:
+            st.markdown("**Countries (Studies)**")
+            if not countries.empty and find_num_col(countries):
+                c_col = find_col(countries, ["country", "name"])
+                v_col = find_num_col(countries)
+                df_s = countries.sort_values(v_col, ascending=False).reset_index(drop=True)
+                df_s["Rank"] = df_s.index + 1
+                df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
+                hits = df_s[df_s[c_col].astype(str).str.contains(q, case=False, na=False)].head(10)
+                st.dataframe(hits[["Rank", c_col, v_col, "Share %"]], width="stretch", hide_index=True)
+
+        with s2:
+            st.markdown("**Cities (Trial Sites)**")
+            if not cities.empty and find_num_col(cities):
+                ct_col = find_col(cities, ["city", "name"])
+                v_col = find_num_col(cities)
+                df_s = cities.sort_values(v_col, ascending=False).reset_index(drop=True)
+                df_s["Rank"] = df_s.index + 1
+                df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
+                hits = df_s[df_s[ct_col].astype(str).str.contains(q, case=False, na=False)].head(10)
+                st.dataframe(hits[["Rank", ct_col, v_col, "Share %"]], width="stretch", hide_index=True)
+
+        with s3:
+            st.markdown("**Sponsors (Trials)**")
+            if not sponsors.empty and find_num_col(sponsors):
+                sp_col = find_col(sponsors, ["name", "sponsor"])
+                v_col = find_num_col(sponsors)
+                df_s = sponsors.sort_values(v_col, ascending=False).reset_index(drop=True)
+                df_s["Rank"] = df_s.index + 1
+                df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
+                hits = df_s[df_s[sp_col].astype(str).str.contains(q, case=False, na=False)].head(10)
+                st.dataframe(hits[["Rank", sp_col, v_col, "Share %"]], width="stretch", hide_index=True)
+    else:
+        st.caption("Type a name above to check its rank, count, and share across countries, cities, and sponsors.")
