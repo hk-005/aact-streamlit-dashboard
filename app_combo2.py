@@ -141,11 +141,6 @@ if kpis:
         for idx, (label, value) in enumerate(row2):
             cols2[idx].metric(label.replace("_", " ").title(), fmt_num(value))
 
-st.info(
-    "Display note: Raw AACT codes are mapped to readable labels for presentation (**OTHER** → Academic / Hospitals / NGOs, "
-    "**None / blank phase** → Observational / Unphased). Toggle the sidebar checkboxes to isolate named sponsors and clinical phases."
-)
-
 st.divider()
 
 # --- Tabs ---
@@ -667,16 +662,7 @@ with tab_summary:
     h3.metric("Top Agency Share", top_agency_pct, top_agency_str)
     h4.metric("Top Sponsor Trials", top_sponsor_val, top_sponsor_str)
 
-    # --- 2. Auto-Generated Executive Brief ---
-    brief_text = (
-        f"Across {yr_range_str}, annual clinical trial registrations shifted by {growth_str}, peaking in {peak_str}. "
-        f"Funding is led by {top_agency_str} ({top_agency_pct}), while geographic studies are anchored by "
-        f"{top_country_str} ({top_country_pct}) and site volume is led by {top_city_str}. "
-        f"Among named sponsors, {top_sponsor_str} leads with {top_sponsor_val} trials."
-    )
-    st.info(f"**Executive Brief:** {brief_text}")
-
-    # --- 3. Filtered Scorecard Table & Downloads ---
+        # --- 3. Filtered Scorecard Table & Downloads ---
     summary_df = pd.DataFrame(summary_rows)
     if not summary_df.empty:
         section_opts = ["All"] + sorted(summary_df["Section"].unique().tolist())
@@ -687,8 +673,7 @@ with tab_summary:
         txt_lines = [
             "AACT CLINICAL TRIALS - EXECUTIVE BRIEF",
             "=" * 40,
-            brief_text,
-            "",
+            
             "SCORECARD",
             "-" * 40,
         ]
@@ -733,3 +718,4 @@ with tab_summary:
             - **UNKNOWN / AMBIG:** Hidden from visual charts (0.01% of records) for readability.
             """
         )
+
