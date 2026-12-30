@@ -112,7 +112,10 @@ agency = load_csv("agency_summary.csv")
 phase_agency = load_csv("phase_agency.csv")
 countries = load_csv("countries_summary.csv")
 cities = load_csv("top_cities.csv")
-sponsors = load_csv("top_sponsors.csv")
+sponsors = load_csv("top_sponsors.csv")
+cities_by_country = load_csv("data_summary/cities_by_country.csv")
+sponsors_by_country = load_csv("data_summary/sponsors_by_country.csv")
+yearly_by_country = load_csv("data_summary/yearly_by_country.csv")
 cities_by_country = load_csv("data_summary/cities_by_country.csv")
 sponsors_by_country = load_csv("data_summary/sponsors_by_country.csv")
 
@@ -147,7 +150,7 @@ if kpis:
 st.divider()
 
 # --- Tabs ---
-tab_overview, tab_geo, tab_sponsors, tab_summary = st.tabs(["Overview & Trends", "Global Footprint", "Sponsors & Phases", "Compare & Lookup"])
+tab_overview, tab_geo, tab_sponsors, tab_summary = st.tabs(["Overview & Trends", "Global Footprint", "Sponsors & Phases", "Country Profile"])
 
 # === TAB 1: OVERVIEW & TRENDS ===
 with tab_overview:
@@ -571,26 +574,116 @@ with tab_sponsors:
                 - **Top {top_n} Sponsors Volume:** Together they run **{int(top_n_s):,}** trials (averaging **{avg_s:,.0f}** trials per sponsor).
                 """
             )
-# === TAB 4: COMPARE & LOOKUP ===
+# === TAB 4: COUNTRY PROFILE ===
 with tab_summary:
-    st.subheader("Country Comparator & Entity Lookup")
-    st.caption("Compare any two countries head-to-head or search across countries, cities, and sponsors.")
+    st.subheader("Country Deep Dive & Comparison")
+    st.caption("Explore a complete profile for any country—year-wise trend, top cities, and leading sponsors with share %—or compare two countries side by side.")
 
-    # --- 1. Head-to-Head Country Comparison ---
+    # --- 1. Full Single-Country Profile ---
     if not countries.empty and find_num_col(countries):
         c_col = find_col(countries, ["country", "name"])
         v_col = find_num_col(countries)
         c_ranked = countries.sort_values(v_col, ascending=False).reset_index(drop=True)
         c_ranked["rank"] = c_ranked.index + 1
-        tot_c = c_ranked[v_col].sum()
-        c_ranked["share_pct"] = (c_ranked[v_col] / tot_c * 100) if tot_c else 0
+        tot_global = c_ranked[v_col].sum()
+        c_ranked["share_pct"] = (c_ranked[v_col] / tot_global * 100) if tot_global else 0
         all_countries = c_ranked[c_col].tolist()
 
+        default_idx = all_countries.index("India") if "India" in all_countries else 0
+        selected_country = st.selectbox(
+            "Select or type a country for full summary",
+            all_countries,
+            index=default_idx,
+            key="profile_country",
+        )
+
+        row_c = c_ranked[c_ranked[c_col] == selected_country].iloc[0]
+        c_studies = int(row_c[v_col])
+        c_rank = int(row_c["rank"])
+        c_share = float(row_c["share_pct"])
+
+        # KPI Row
+        p1, p2, p3, p4 = st.columns(4)
+        p1.metric("Global Rank", f"#{c_rank}")
+        p2.metric("Distinct Studies", f"{c_studies:,}")
+        p3.metric("Global Share", f"{c_share:.2f}%")
+
+        c_cities = pd.DataFrame()
+        if not cities_by_country.empty:
+            c_cities = cities_by_country[
+                cities_by_country["country"].astype(str).str.lower() == selected_country.lower()
+            ].sort_values("sites", ascending=False).reset_index(drop=True)
+        p4.metric("Top Cities Shown", f"{len(c_cities)}")
+
+        # Year-Wise Trend Chart for Selected Country
+        if not yearly_by_country.empty:
+            c_yr = yearly_by_country[
+                yearly_by_country["country"].astype(str).str.lower() == selected_country.lower()
+            ].sort_values("year")
+            if not c_yr.empty:
+                st.markdown(f"**Year-Wise Trial Registrations: {selected_country}**")
+                fig_yr = px.area(
+                    c_yr,
+                    x="year",
+                    y="studies",
+                    markers=True,
+                    template="plotly_dark",
+                    color_discrete_sequence=["#3b82f6"],
+                )
+                fig_yr.update_traces(
+                    hovertemplate="<b>%{x}</b><br>Studies: %{y:,}<extra></extra>"
+                )
+                fig_yr.update_layout(
+                    height=300,
+                    margin=dict(l=40, r=20, t=20, b=20),
+                    xaxis=dict(title="Year", dtick=1, automargin=True),
+                    yaxis=dict(title="Studies", automargin=True),
+                )
+                st.plotly_chart(fig_yr, width="stretch")
+
+        # Top Cities & Top Sponsors with Share %
+        left_col, right_col = st.columns(2)
+        with left_col:
+            st.markdown(f"**Top Cities in {selected_country} (Study-Site Participations)**")
+            if not c_cities.empty:
+                tot_city_sites = c_cities["sites"].sum()
+                c_cities["Rank"] = c_cities.index + 1
+                c_cities["Share %"] = (c_cities["sites"] / tot_city_sites * 100).round(2) if tot_city_sites else 0
+                st.dataframe(
+                    c_cities[["Rank", "city", "sites", "Share %"]].head(top_n),
+                    width="stretch",
+                    hide_index=True,
+                )
+            else:
+                st.caption("No city records available for this country.")
+
+        with right_col:
+            st.markdown(f"**Top Lead Sponsors in {selected_country} (Trials)**")
+            if not sponsors_by_country.empty:
+                c_spon = sponsors_by_country[
+                    sponsors_by_country["country"].astype(str).str.lower() == selected_country.lower()
+                ].sort_values("trials", ascending=False).reset_index(drop=True)
+                if not c_spon.empty:
+                    tot_sp = c_spon["trials"].sum()
+                    c_spon["Rank"] = c_spon.index + 1
+                    c_spon["Share %"] = (c_spon["trials"] / tot_sp * 100).round(2) if tot_sp else 0
+                    st.dataframe(
+                        c_spon[["Rank", "sponsor", "trials", "Share %"]].head(top_n),
+                        width="stretch",
+                        hide_index=True,
+                    )
+                else:
+                    st.caption("No sponsor records available for this country.")
+
+        st.divider()
+
+        # --- 2. Head-to-Head Country Comparator ---
+        st.subheader("Head-to-Head Country Comparison")
         col_a, col_b = st.columns(2)
         with col_a:
             c1 = st.selectbox("Country A", all_countries, index=0, key="cmp_c1")
         with col_b:
-            default_b = 1 if len(all_countries) > 1 else 0
+            default_b = all_countries.index("India") if "India" in all_countries else (1 if len(all_countries) > 1 else 0)
             c2 = st.selectbox("Country B", all_countries, index=default_b, key="cmp_c2")
 
         r1 = c_ranked[c_ranked[c_col] == c1].iloc[0]
@@ -617,82 +710,18 @@ with tab_summary:
             color_discrete_sequence=["#3b82f6", "#10b981"],
             template="plotly_dark",
         )
+        max_y = cmp_df["Studies"].max() * 1.25
         fig_cmp.update_traces(
             texttemplate="%{text:,}",
             textposition="outside",
+            cliponaxis=False,
             hovertemplate="<b>%{x}</b><br>Studies: %{y:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>",
         )
-        max_y = cmp_df["Studies"].max() * 1.22
-        fig_cmp.update_traces(cliponaxis=False)
         fig_cmp.update_layout(
             showlegend=False,
             height=380,
-            margin=dict(l=40, r=20, t=45, b=20),
+            margin=dict(l=50, r=20, t=45, b=20),
             yaxis=dict(range=[0, max_y], title="Studies", automargin=True),
             xaxis=dict(automargin=True),
         )
         st.plotly_chart(fig_cmp, width="stretch")
-
-    st.divider()
-
-    # --- 2. Instant Search (Countries, Cities, Sponsors) ---
-    st.subheader("Quick Lookup")
-    query = st.text_input("Search a country, city, or sponsor", placeholder="e.g., India, New York, Pfizer", key="entity_lookup")
-
-    if query.strip():
-        terms = [t.strip() for t in query.split(",") if t.strip()]
-        pattern = "|".join([rf"\b{re.escape(t)}\b" for t in terms])
-        s1, s2, s3 = st.columns(3)
-
-        with s1:
-            st.markdown("**Countries (Studies)**")
-            if not countries.empty and find_num_col(countries):
-                c_col = find_col(countries, ["country", "name"])
-                v_col = find_num_col(countries)
-                df_s = countries.sort_values(v_col, ascending=False).reset_index(drop=True)
-                df_s["Rank"] = df_s.index + 1
-                df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
-                hits = df_s[df_s[c_col].astype(str).str.contains(pattern, case=False, na=False)].head(10)
-                st.dataframe(hits[["Rank", c_col, v_col, "Share %"]], width="stretch", hide_index=True)
-
-        with s2:
-            st.markdown("**Cities (Trial Sites)**")
-            if not cities_by_country.empty:
-                hits = cities_by_country[
-                    cities_by_country["country"].astype(str).str.contains(pattern, case=False, na=False)
-                    | cities_by_country["city"].astype(str).str.contains(pattern, case=False, na=False)
-                ].sort_values("sites", ascending=False).head(10).reset_index(drop=True)
-                hits["Rank"] = hits.index + 1
-                st.dataframe(hits[["Rank", "city", "sites"]], width="stretch", hide_index=True)
-            elif not cities.empty and find_num_col(cities):
-                ct_col = find_col(cities, ["city", "name"])
-                v_col = find_num_col(cities)
-                df_s = cities.sort_values(v_col, ascending=False).reset_index(drop=True)
-                df_s["Rank"] = df_s.index + 1
-                df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
-                hits = df_s[df_s[ct_col].astype(str).str.contains(pattern, case=False, na=False)].head(10)
-                st.dataframe(hits[["Rank", ct_col, v_col, "Share %"]], width="stretch", hide_index=True)
-
-        with s3:
-            st.markdown("**Sponsors (Trials)**")
-            if not sponsors_by_country.empty:
-                hits = sponsors_by_country[
-                    sponsors_by_country["country"].astype(str).str.contains(pattern, case=False, na=False)
-                    | sponsors_by_country["sponsor"].astype(str).str.contains(pattern, case=False, na=False)
-                ].sort_values("trials", ascending=False).head(10).reset_index(drop=True)
-                hits["Rank"] = hits.index + 1
-                st.dataframe(hits[["Rank", "sponsor", "trials"]], width="stretch", hide_index=True)
-            elif not sponsors.empty and find_num_col(sponsors):
-                sp_col = find_col(sponsors, ["name", "sponsor"])
-                v_col = find_num_col(sponsors)
-                df_s = sponsors.sort_values(v_col, ascending=False).reset_index(drop=True)
-                df_s["Rank"] = df_s.index + 1
-                df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
-                hits = df_s[df_s[sp_col].astype(str).str.contains(pattern, case=False, na=False)].head(10)
-                st.dataframe(hits[["Rank", sp_col, v_col, "Share %"]], width="stretch", hide_index=True)
-    else:
-        st.caption("Type a name above to check its rank, count, and share across countries, cities, and sponsors.")
-
-
-
-
