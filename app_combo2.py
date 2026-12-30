@@ -222,7 +222,7 @@ with tab_overview:
                 y="yoy_pct",
                 color="yoy_pct",
                 color_continuous_scale="RdYlGn",
-                labels={y_col: "Year", "yoy_pct": "YoY Change (%)"},
+                labels={y_col: "Year", "yoy_pct": "Growth (%)"},
                 template="plotly_dark",
             )
             fig_yoy.update_traces(
@@ -782,6 +782,7 @@ with tab_summary:
             xaxis=dict(automargin=True),
         )
         st.plotly_chart(fig_cmp, width="stretch")
+
 
 
 
