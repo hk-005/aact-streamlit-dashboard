@@ -622,10 +622,15 @@ with tab_summary:
         )
         max_y = cmp_df["Studies"].max() * 1.18
         fig_cmp.update_traces(cliponaxis=False)
+        max_y = cmp_df["Studies"].max() * 1.22
+        fig_cmp.update_traces(cliponaxis=False)
         fig_cmp.update_layout(
             showlegend=False,
-            height=340,
-            margin=dict(l=20, r=20, t=35, b=10),
+            height=380,
+            margin=dict(l=40, r=20, t=45, b=20),
+            yaxis=dict(range=[0, max_y], title="Studies", automargin=True),
+            xaxis=dict(automargin=True),
+        ),
             yaxis=dict(range=[0, max_y], title="Studies"),
         )
         st.plotly_chart(fig_cmp, width="stretch")
@@ -638,7 +643,7 @@ with tab_summary:
 
     if query.strip():
         terms = [t.strip() for t in query.split(",") if t.strip()]
-        pattern = "|".join([re.escape(t) for t in terms])
+        pattern = "|".join([rf"\b{re.escape(t)}\b" for t in terms])
         s1, s2, s3 = st.columns(3)
 
         with s1:
@@ -675,4 +680,5 @@ with tab_summary:
                 st.dataframe(hits[["Rank", sp_col, v_col, "Share %"]], width="stretch", hide_index=True)
     else:
         st.caption("Type a name above to check its rank, count, and share across countries, cities, and sponsors.")
+
 
