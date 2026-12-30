@@ -113,6 +113,8 @@ phase_agency = load_csv("phase_agency.csv")
 countries = load_csv("countries_summary.csv")
 cities = load_csv("top_cities.csv")
 sponsors = load_csv("top_sponsors.csv")
+cities_by_country = load_csv("data_summary/cities_by_country.csv")
+sponsors_by_country = load_csv("data_summary/sponsors_by_country.csv")
 
 # --- Sidebar Filters ---
 st.sidebar.header("Dashboard Filters")
@@ -655,7 +657,14 @@ with tab_summary:
 
         with s2:
             st.markdown("**Cities (Trial Sites)**")
-            if not cities.empty and find_num_col(cities):
+            if not cities_by_country.empty:
+                hits = cities_by_country[
+                    cities_by_country["country"].astype(str).str.contains(pattern, case=False, na=False)
+                    | cities_by_country["city"].astype(str).str.contains(pattern, case=False, na=False)
+                ].sort_values("sites", ascending=False).head(10).reset_index(drop=True)
+                hits["Rank"] = hits.index + 1
+                st.dataframe(hits[["Rank", "city", "sites"]], width="stretch", hide_index=True)
+            elif not cities.empty and find_num_col(cities):
                 ct_col = find_col(cities, ["city", "name"])
                 v_col = find_num_col(cities)
                 df_s = cities.sort_values(v_col, ascending=False).reset_index(drop=True)
@@ -666,7 +675,14 @@ with tab_summary:
 
         with s3:
             st.markdown("**Sponsors (Trials)**")
-            if not sponsors.empty and find_num_col(sponsors):
+            if not sponsors_by_country.empty:
+                hits = sponsors_by_country[
+                    sponsors_by_country["country"].astype(str).str.contains(pattern, case=False, na=False)
+                    | sponsors_by_country["sponsor"].astype(str).str.contains(pattern, case=False, na=False)
+                ].sort_values("trials", ascending=False).head(10).reset_index(drop=True)
+                hits["Rank"] = hits.index + 1
+                st.dataframe(hits[["Rank", "sponsor", "trials"]], width="stretch", hide_index=True)
+            elif not sponsors.empty and find_num_col(sponsors):
                 sp_col = find_col(sponsors, ["name", "sponsor"])
                 v_col = find_num_col(sponsors)
                 df_s = sponsors.sort_values(v_col, ascending=False).reset_index(drop=True)
@@ -676,6 +692,7 @@ with tab_summary:
                 st.dataframe(hits[["Rank", sp_col, v_col, "Share %"]], width="stretch", hide_index=True)
     else:
         st.caption("Type a name above to check its rank, count, and share across countries, cities, and sponsors.")
+
 
 
 

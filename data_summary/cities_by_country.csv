@@ -1,0 +1,5685 @@
+country,city,sites
+United States,New York,35331
+South Korea,Seoul,30896
+United States,Houston,28726
+United States,Boston,27745
+China,Beijing,24340
+Spain,Madrid,23540
+United States,Chicago,23203
+France,Paris,22849
+United States,Los Angeles,21947
+United States,Philadelphia,20834
+United Kingdom,London,20797
+Spain,Barcelona,20724
+China,Shanghai,18967
+United States,Miami,17439
+United States,St Louis,17213
+United States,Dallas,17155
+Canada,Toronto,16955
+United States,Baltimore,16458
+United States,Atlanta,15956
+Germany,Berlin,15326
+United States,Seattle,15012
+United States,Columbus,14755
+United States,Rochester,14381
+Italy,Milan,14139
+United States,San Antonio,14050
+United States,Cincinnati,13371
+United States,Cleveland,13261
+Canada,Montreal,13200
+China,Guangzhou,13081
+United States,Pittsburgh,12875
+United States,Nashville,12649
+United States,Portland,12635
+United States,Las Vegas,11707
+Taiwan,Taipei,11606
+Turkey (Türkiye),Istanbul,11548
+United States,San Francisco,11351
+United States,San Diego,10862
+United States,Birmingham,10595
+United States,Tampa,10543
+United States,Indianapolis,10521
+Russia,Moscow,10471
+United States,Kansas City,10004
+Brazil,São Paulo,9984
+United States,Salt Lake City,9725
+Russia,Saint Petersburg,9631
+Poland,Warsaw,9580
+United States,Phoenix,9562
+United States,Durham,9485
+United States,Minneapolis,9474
+United States,Denver,9442
+United States,Washington D.C.,8970
+United States,Jacksonville,8940
+Czechia,Prague,8929
+United States,Ann Arbor,8770
+United States,Omaha,8692
+United States,Detroit,8506
+United States,Aurora,8500
+Hungary,Budapest,8444
+China,Hangzhou,8384
+Spain,Valencia,8260
+United States,Orlando,8138
+United States,Austin,7916
+Belgium,Brussels,7888
+Turkey (Türkiye),Ankara,7859
+United States,Oklahoma City,7770
+United States,Charleston,7699
+Italy,Roma,7670
+Germany,Hamburg,7601
+United States,Springfield,7594
+Egypt,Cairo,7547
+United States,Richmond,7506
+France,Lyon,7344
+France,Marseille,7120
+Greece,Athens,7017
+Austria,Vienna,6938
+Bulgaria,Sofia,6922
+France,Toulouse,6910
+United States,Bethesda,6840
+United States,Sacramento,6833
+United States,Greenville,6818
+United States,Winston-Salem,6785
+China,Wuhan,6674
+United States,Milwaukee,6658
+United States,Charlotte,6654
+Argentina,Buenos Aires,6561
+Canada,Vancouver,6474
+China,Nanjing,6464
+France,Lille,6250
+Singapore,Singapore,6073
+Netherlands,Amsterdam,6035
+France,Montpellier,5886
+Spain,Seville,5830
+Belgium,Leuven,5710
+Japan,Tokyo,5629
+France,Bordeaux,5547
+Romania,Bucharest,5531
+China,Chengdu,5353
+Canada,Edmonton,5302
+France,Nantes,5253
+Poland,Krakow,5198
+Italy,Naples,5125
+Sweden,Stockholm,5117
+Italy,Rome,5115
+United Kingdom,Manchester,5103
+Canada,Calgary,5083
+Brazil,Porto Alegre,5055
+China,Tianjin,5054
+France,Strasbourg,5040
+Canada,London,4944
+Canada,Hamilton,4882
+China,Changsha,4839
+Japan,Osaka,4837
+Australia,Melbourne,4795
+Chile,Santiago,4748
+Denmark,Copenhagen,4737
+Germany,München,4733
+Canada,Ottawa,4721
+Hong Kong,Hong Kong,4700
+Canada,Québec,4625
+Belgium,Ghent,4607
+Germany,Dresden,4463
+France,Nice,4396
+Thailand,Bangkok,4354
+Germany,Leipzig,4301
+Taiwan,Taichung,4279
+Germany,Essen,4249
+Italy,Bologna,4229
+Switzerland,Zurich,4117
+China,Zhengzhou,4100
+Israel,Jerusalem,4073
+Israel,Haifa,4008
+Germany,Hanover,4002
+Mexico,Mexico City,3996
+China,Jinan,3987
+Japan,Fukuoka,3986
+Poland,Wroclaw,3966
+France,Rennes,3941
+Netherlands,Rotterdam,3929
+Poland,Lodz,3862
+China,Chongqing,3821
+Poland,Poznan,3693
+Germany,Heidelberg,3680
+Germany,Cologne,3607
+France,Dijon,3554
+United Kingdom,Glasgow,3526
+France,Clermont-Ferrand,3515
+Norway,Oslo,3496
+Taiwan,Kaohsiung City,3461
+Ukraine,Kyiv,3451
+Greece,Thessaloniki,3404
+Portugal,Lisbon,3375
+China,Xi'an,3364
+Spain,Málaga,3353
+Israel,Tel Aviv,3299
+United Kingdom,Birmingham,3292
+China,Shenyang,3270
+France,Caen,3244
+Georgia,Tbilisi,3189
+Ireland,Dublin,3157
+Czechia,Brno,3148
+Poland,Gdansk,3130
+France,Rouen,3103
+Canada,Winnipeg,3078
+France,Angers,3065
+France,Grenoble,3063
+China,Changchun,3060
+Serbia,Belgrade,3051
+France,Villejuif,3046
+Italy,Florence,3018
+Puerto Rico,San Juan,3014
+Germany,Mainz,3009
+Netherlands,Nijmegen,3009
+Germany,Munich,2999
+Germany,Münster,2981
+Poland,Lublin,2981
+Turkey (Türkiye),Izmir,2975
+Canada,Halifax,2955
+South Korea,Daegu,2905
+Netherlands,Groningen,2873
+Belgium,Liège,2859
+Switzerland,Bern,2847
+Sweden,Gothenburg,2838
+Germany,Tübingen,2824
+France,Brest,2810
+Japan,Sapporo,2807
+Brazil,Rio de Janeiro,2764
+China,Fuzhou,2762
+South Africa,Cape Town,2751
+Japan,Nagoya,2749
+Switzerland,Basel,2732
+Germany,Frankfurt,2706
+Peru,Lima,2701
+South Korea,Busan,2684
+China,Hefei,2678
+Poland,Katowice,2637
+United Kingdom,Oxford,2624
+Italy,Pavia,2623
+France,Créteil,2619
+France,Tours,2613
+Australia,Adelaide,2604
+Australia,Sydney,2604
+China,Nanchang,2582
+Finland,Helsinki,2578
+Pakistan,Lahore,2575
+United Kingdom,Leeds,2573
+United Kingdom,Cambridge,2569
+Poland,Bialystok,2553
+Italy,Torino,2547
+Italy,Padova,2546
+Israel,Petah Tikva,2537
+Mexico,Guadalajara,2530
+Taiwan,Tainan,2524
+Argentina,Córdoba,2493
+India,New Delhi,2467
+United Kingdom,Nottingham,2460
+Germany,Düsseldorf,2431
+Japan,Yokohama,2414
+Austria,Graz,2398
+Germany,Ulm,2396
+Poland,Bydgoszcz,2391
+Denmark,Aarhus,2384
+United Kingdom,Liverpool,2375
+Mexico,Monterrey,2365
+Spain,Pamplona,2364
+Hungary,Debrecen,2358
+Italy,Genova,2358
+Netherlands,Utrecht,2355
+Israel,Ramat Gan,2345
+France,Besançon,2340
+Germany,Bonn,2336
+Germany,Freiburg im Breisgau,2335
+Netherlands,Maastricht,2328
+Germany,Frankfurt am Main,2317
+Slovakia,Bratislava,2304
+Portugal,Porto,2303
+France,Poitiers,2295
+Egypt,Asyut,2293
+Argentina,Rosario,2284
+France,Amiens,2281
+Italy,Pisa,2277
+Ukraine,Kharkiv,2173
+Germany,Kiel,2171
+Spain,Zaragoza,2146
+France,Reims,2130
+France,Vandœuvre-lès-Nancy,2123
+China,Shenzhen,2103
+Spain,Badalona,2099
+France,Limoges,2091
+United Kingdom,Sheffield,2079
+Croatia,Zagreb,2076
+Germany,Mannheim,2057
+Japan,Kyoto,2057
+Italy,Brescia,2050
+Italy,Palermo,2028
+United Kingdom,Edinburgh,2017
+Spain,A Coruña,2014
+France,Pierre-Bénite,2009
+France,Nîmes,1992
+South Africa,Johannesburg,1989
+Malaysia,Kuala Lumpur,1979
+China,Suzhou,1973
+South Korea,Incheon,1970
+New Zealand,Auckland,1957
+Spain,Santiago de Compostela,1952
+Germany,Erlangen,1946
+India,Bangalore,1943
+United Kingdom,Newcastle upon Tyne,1936
+Bulgaria,Plovdiv,1928
+Switzerland,Lausanne,1928
+China,Harbin,1922
+India,Pune,1918
+Taiwan,Taoyuan,1913
+Latvia,Riga,1909
+India,Mumbai,1908
+Germany,Würzburg,1904
+Romania,Cluj-Napoca,1904
+Sweden,Uppsala,1897
+Belgium,Edegem,1894
+France,Bron,1886
+South Korea,Seongnam-si,1884
+Belgium,Antwerp,1880
+Austria,Linz,1873
+United Kingdom,Southampton,1865
+Canada,Sherbrooke,1857
+France,Pessac,1839
+Switzerland,Geneva,1823
+Sweden,Lund,1822
+Netherlands,Leiden,1817
+United Kingdom,Bristol,1814
+Spain,Córdoba,1803
+Denmark,Odense,1799
+China,Shijiazhuang,1795
+India,Hyderabad,1792
+Austria,Innsbruck,1769
+Italy,Catania,1760
+South Africa,Pretoria,1750
+Italy,Bari,1740
+France,Nancy,1732
+Spain,L'Hospitalet de Llobregat,1701
+Spain,Santander,1700
+Japan,Chiba,1697
+Germany,Lübeck,1695
+France,Saint-Etienne,1673
+Germany,Bochum,1671
+Colombia,Bogotá,1668
+Russia,Novosibirsk,1664
+Germany,Halle,1663
+Spain,Granada,1654
+Finland,Turku,1652
+United Kingdom,Leicester,1646
+Spain,Salamanca,1634
+Brazil,Curitiba,1629
+Czechia,Hradec Králové,1624
+Italy,Rozzano,1615
+China,Taiyuan,1613
+Denmark,Aalborg,1612
+South Korea,Suwon,1604
+Italy,Verona,1599
+United Kingdom,Cardiff,1599
+Estonia,Tallinn,1589
+Japan,Hiroshima,1571
+Australia,Westmead,1558
+Australia,Parkville,1558
+Australia,Perth,1554
+Australia,Nedlands,1547
+Czechia,Olomouc,1539
+Brazil,Belo Horizonte,1533
+Canada,Kingston,1531
+Japan,Okayama,1508
+Spain,Alicante,1504
+Italy,Modena,1500
+Germany,Jena,1497
+Japan,Sendai,1494
+China,Nanning,1494
+Finland,Tampere,1491
+Hungary,Szeged,1479
+Canada,Saskatoon,1474
+Germany,Magdeburg,1472
+Italy,Bergamo,1468
+Japan,Kumamoto,1463
+Spain,Palma de Mallorca,1438
+Romania,Timișoara,1435
+Germany,Aachen,1434
+Australia,Brisbane,1426
+Lithuania,Vilnius,1424
+China,Wenzhou,1420
+Germany,Regensburg,1418
+China,Kunming,1417
+Hungary,Pécs,1415
+South Africa,Durban,1409
+Egypt,Giza,1407
+Germany,Stuttgart,1404
+Spain,Murcia,1401
+Egypt,Al Mansurah,1386
+Argentina,CABA,1385
+Pakistan,Karachi,1368
+Germany,Göttingen,1360
+United Kingdom,Sutton,1359
+Lithuania,Kaunas,1343
+Norway,Bergen,1340
+Turkey (Türkiye),Adana,1335
+Saudi Arabia,Riyadh,1334
+Australia,Clayton,1332
+Poland,Szczecin,1332
+Argentina,San Miguel de Tucumán,1321
+Russia,Yaroslavl,1319
+Czechia,Ostrava,1316
+India,Ahmedabad,1310
+Russia,Kazan',1309
+Japan,Kobe,1308
+Brazil,Salvador,1307
+Denmark,Herlev,1301
+Israel,Kfar Saba,1296
+France,Saint-Herblain,1293
+China,Qingdao,1268
+Spain,Oviedo,1266
+Ukraine,Lviv,1265
+Sweden,Malmö,1263
+Norway,Trondheim,1242
+Ukraine,Vinnytsia,1242
+Egypt,Alexandria,1241
+South Korea,Daejeon,1235
+New Zealand,Christchurch,1233
+Austria,Salzburg,1229
+Japan,Kanagawa,1221
+Colombia,Medellín,1220
+Italy,Monza,1220
+United Kingdom,Belfast,1200
+Australia,Camperdown,1200
+Switzerland,Sankt Gallen,1196
+France,Le Mans,1191
+Italy,Ancona,1186
+Brazil,Campinas,1173
+Portugal,Coimbra,1170
+China,Xiamen,1157
+Canada,St. John's,1151
+Germany,Marburg,1148
+Slovenia,Ljubljana,1141
+South Korea,Gyeonggi-do,1138
+Turkey (Türkiye),Antalya,1136
+Egypt,Tanta,1136
+Italy,Perugia,1135
+Israel,Beersheba,1128
+India,Chennai,1127
+Sweden,Linköping,1127
+Canada,Victoria,1127
+Taiwan,New Taipei City,1123
+Romania,Iași,1123
+South Korea,Goyang-si,1119
+Netherlands,Eindhoven,1118
+Belgium,Bruges,1116
+Spain,Sabadell,1114
+France,Le Kremlin-Bicêtre,1113
+Italy,Siena,1103
+United Kingdom,Plymouth,1093
+Egypt,Sohag,1091
+Japan,Kagoshima,1091
+Italy,Udine,1088
+Australia,Heidelberg,1086
+Bulgaria,Pleven,1083
+India,Kolkata,1081
+Germany,Rostock,1072
+Italy,Parma,1069
+Slovakia,Košice,1069
+Ukraine,Kiev,1057
+Germany,Nuremberg,1053
+Japan,Saitama,1049
+Canada,Mississauga,1043
+South Korea,Gwangju,1043
+Vietnam,Ho Chi Minh City,1039
+Japan,Hokkaido,1038
+China,Xuzhou,1029
+Germany,Augsburg,1027
+Japan,Shinjuku-ku,1026
+Turkey (Türkiye),Konya,1022
+Russia,Yekaterinburg,1019
+Russia,Nizhny Novgorod,1019
+Italy,Reggio Emilia,1017
+Bulgaria,Varna,1017
+Spain,Valladolid,1013
+Japan,Shizuoka,1012
+Spain,Girona,1005
+Australia,Woolloongabba,1003
+Iran,Tehran,1001
+Australia,South Brisbane,995
+Denmark,Hvidovre,995
+Australia,Herston,988
+France,La Roche-sur-Yon,987
+China,Hong Kong,986
+China,Lanzhou,985
+Japan,Niigata,979
+Romania,Craiova,978
+China,Ningbo,976
+Spain,Majadahonda,975
+Russia,Saratov,968
+Finland,Oulu,964
+Philippines,Manila,953
+Ukraine,Odesa,943
+Italy,Messina,941
+Pakistan,Islamabad,940
+Russia,Samara,939
+Japan,Aichi,933
+India,Jaipur,921
+China,Dalian,919
+France,Orléans,919
+Belgium,Genk,918
+Australia,Darlinghurst,918
+Philippines,Quezon City,917
+France,Avignon,915
+Finland,Kuopio,914
+Israel,Tel HaShomer,914
+India,Nagpur,914
+Sweden,Umeå,913
+Netherlands,The Hague,911
+Germany,Wiesbaden,909
+Belgium,Hasselt,907
+Spain,Vigo,906
+Thailand,Chiang Mai,906
+Germany,Dortmund,899
+Estonia,Tartu,899
+Germany,Giessen,897
+Ukraine,Ivano-Frankivsk,895
+Turkey (Türkiye),Samsun,891
+Lebanon,Beirut,891
+Poland,Olsztyn,886
+China,Xi’an,882
+Poland,Rzeszów,882
+Italy,Meldola,880
+Italy,Novara,879
+Canada,Kelowna,877
+Ukraine,Zaporizhzhya,877
+China,Ürümqi,875
+Australia,Randwick,873
+United Kingdom,Aberdeen,868
+Brazil,Fortaleza,862
+United Kingdom,Dundee,861
+Poland,Torun,854
+Italy,Turin,853
+Greece,Larissa,851
+France,Bobigny,849
+Belgium,Aalst,848
+Brazil,Ribeirão Preto,848
+Belgium,Roeselare,845
+Italy,Cagliari,845
+Netherlands,Nieuwegein,843
+Sweden,Örebro,841
+France,Suresnes,839
+Turkey (Türkiye),Kayseri,832
+Russia,Chelyabinsk,831
+Argentina,Mar del Plata,830
+Mexico,México,830
+United Kingdom,Exeter,827
+Netherlands,Breda,827
+Colombia,Barranquilla,826
+Greece,Pátrai,824
+Canada,Surrey,822
+Indonesia,Jakarta,821
+Turkey (Türkiye),Bursa,816
+Spain,Bilbao,811
+Germany,Chemnitz,811
+Japan,Hyōgo,807
+Bulgaria,Rousse,801
+Romania,Brasov,800
+France,Saint-Priest-en-Jarez,797
+Japan,Nagasaki,797
+Argentina,Mendoza,794
+France,Clichy,791
+Netherlands,Zwolle,791
+China,Wuxi,790
+Australia,Box Hill,790
+Hungary,Nyíregyháza,787
+Poland,Gdynia,787
+Russia,Kemerovo,786
+Spain,Las Palmas de Gran Canaria,785
+Guatemala,Guatemala City,784
+Bangladesh,Dhaka,780
+Brazil,Goiânia,777
+Canada,Brampton,776
+Vietnam,Hanoi,776
+Italy,Catanzaro,774
+Hong Kong,Shatin,773
+Canada,Windsor,770
+Australia,Fitzroy,767
+Brazil,São José do Rio Preto,767
+Israel,Rehovot,766
+Brazil,Brasília,766
+Australia,St Leonards,765
+Ukraine,Dnipro,765
+Russia,Tomsk,762
+Belgium,Kortrijk,761
+France,Toulon,760
+Czechia,Pilsen,756
+China,Luoyang,754
+Japan,Kashiwa,753
+Turkey (Türkiye),Kocaeli,751
+Turkey (Türkiye),Mersin,749
+Netherlands,Arnhem,749
+Spain,Lleida,745
+Uganda,Kampala,739
+Japan,Matsuyama,738
+Ireland,Cork,738
+Germany,Kassel,738
+Hungary,Miskolc,738
+France,La Tronche,737
+Japan,Kanazawa,735
+Australia,Kogarah,733
+Brazil,Santo André,733
+South Africa,Bloemfontein,731
+Germany,Greifswald,727
+South Korea,Seongnam,726
+Pakistan,Rawalpindi,725
+Canada,Regina,724
+Japan,Chuo-ku,724
+Taiwan,Changhua,724
+Colombia,Cali,723
+Brazil,Recife,723
+Greece,Heraklion,718
+United Kingdom,Norwich,717
+Italy,Ferrara,716
+United Kingdom,Coventry,716
+Turkey (Türkiye),Gaziantep,716
+Czechia,Pardubice,709
+Japan,Gifu,708
+Thailand,Khon Kaen,708
+Japan,Suita,707
+Mexico,Chihuahua City,706
+Hungary,Győr,704
+Germany,Homburg,704
+Israel,Afula,702
+Germany,Karlsruhe,701
+Germany,Oldenburg,697
+Israel,Holon,697
+Argentina,Santa Fe,695
+Belgium,Charleroi,695
+Romania,Târgu Mureş,690
+Italy,Genoa,686
+Denmark,Vejle,681
+South Korea,Bucheon-si,677
+Japan,Bunkyo-ku,676
+Mexico,Mérida,676
+Canada,Newmarket,675
+China,Guiyang,674
+France,Bayonne,673
+Argentina,La Plata,672
+United Kingdom,Salford,668
+Belgium,Yvoir,668
+Canada,Greenfield Park,668
+Russia,Rostov-on-Don,667
+Australia,Liverpool,663
+Brazil,Barretos,660
+United Kingdom,Hull,658
+New Zealand,Hamilton,658
+Denmark,Aarhus N,654
+Italy,Orbassano,652
+Argentina,Capital Federal,650
+Italy,Ravenna,648
+Canada,Greater Sudbury,646
+Canada,Waterloo,644
+Puerto Rico,Ponce,643
+South Korea,Jeonju,643
+Ukraine,Dnipropetrovsk,641
+Hungary,Székesfehérvár,639
+Denmark,Roskilde,638
+Serbia,Kragujevac,636
+United Kingdom,Bath,635
+Japan,Hamamatsu,634
+Russia,Smolensk,631
+Germany,Bielefeld,628
+Canada,Barrie,628
+United Kingdom,Brighton,626
+Japan,Fukushima,625
+Russia,Ufa,624
+China,Haikou,623
+Germany,Bremen,622
+Italy,Varese,621
+Spain,Terrassa,619
+Ukraine,Donetsk,619
+Spain,Donostia / San Sebastian,618
+Spain,Barakaldo,618
+Australia,Bedford Park,617
+India,Chandigarh,615
+Italy,Trieste,615
+Spain,Elche,613
+Turkey (Türkiye),Malatya,612
+Canada,Trois-Rivières,612
+Netherlands,Tilburg,610
+Jordan,Amman,609
+Turkey (Türkiye),Erzurum,607
+Canada,Oshawa,605
+Hungary,Gyula,605
+Germany,Wuppertal,604
+Australia,Murdoch,603
+United Kingdom,Guildford,603
+Mexico,San Luis Potosí City,603
+India,Lucknow,602
+Russia,Omsk,602
+Japan,Kitakyushu,600
+Denmark,Hellerup,600
+Germany,Herne,598
+Serbia,Niš,594
+Greece,Ioannina,594
+Germany,Erfurt,593
+Israel,Ashkelon,591
+United Kingdom,Newcastle,586
+Russia,Krasnodar,582
+China,Yinchuan,577
+Russia,Barnaul,573
+Chile,Temuco,571
+Canada,Laval,571
+Italy,Aviano,570
+Bulgaria,Stara Zagora,570
+South Korea,Wŏnju,569
+Switzerland,Lugano,565
+Canada,Moncton,565
+Chile,Viña del Mar,565
+France,Metz,563
+United Kingdom,Reading,561
+Denmark,Glostrup Municipality,560
+Poland,Kielce,559
+Italy,San Giovanni Rotondo,558
+Netherlands,'s-Hertogenbosch,558
+Belgium,Namur,557
+Australia,East Melbourne,557
+Norway,Tromsø,556
+Mexico,Aguascalientes,556
+Switzerland,Lucerne,553
+Spain,Jaén,553
+Russia,Ryazan,552
+Norway,Stavanger,551
+Slovakia,Banská Bystrica,550
+Japan,Kawasaki,549
+Hungary,Kaposvár,546
+Netherlands,Enschede,545
+United Kingdom,Swansea,542
+Romania,Oradea,541
+Ukraine,Uzhhorod,539
+China,Nantong,537
+United Kingdom,Bournemouth,537
+China,Yangzhou,537
+China,Bengbu,536
+United Kingdom,Wolverhampton,536
+Belgium,Bonheiden,535
+Spain,Santa Cruz de Tenerife,534
+Japan,Ibaraki,531
+Japan,Ōita,529
+Australia,Hobart,525
+Denmark,Odense C,525
+United Kingdom,Middlesbrough,523
+Spain,Toledo,522
+Australia,Southport,521
+Russia,Arkhangelsk,521
+Ireland,Galway,521
+Belgium,Wilrijk,521
+Moldova,Chisinau,521
+Canada,Markham,518
+United Kingdom,Bradford,518
+Hungary,Kecskemét,518
+India,Nashik,517
+France,Mulhouse,516
+Poland,Elblag,515
+Argentina,Caba,513
+Switzerland,Aarau,513
+Panama,Panama City,512
+Italy,Chieti,511
+Japan,Chūōku,510
+China,Taizhou,509
+Spain,Pozuelo de Alarcón,508
+Japan,Wakayama,508
+Italy,Foggia,505
+Japan,Toyama,505
+Slovakia,Nitra,505
+France,Clamart,504
+Brazil,Natal,503
+Netherlands,Leeuwarden,503
+New Zealand,Wellington,501
+United Kingdom,Blackpool,501
+Serbia,Novi Sad,501
+Israel,Nahariya,500
+Japan,Yamagata,499
+Russia,Krasnoyarsk,498
+Netherlands,Heerlen,497
+South Korea,Cheongju-si,497
+Israel,Hadera,497
+Spain,Cáceres,496
+Hungary,Zalaegerszeg,495
+Japan,Kurume,495
+Spain,Lugo,493
+Australia,Wollongong,492
+Slovakia,Prešov,490
+Spain,Alcorcón,489
+Spain,Cadiz,489
+Canada,Saint John,488
+Australia,Geelong,488
+Taiwan,Taoyuan City,488
+Canada,Oakville,488
+South Korea,Ulsan,487
+France,Perpignan,487
+Australia,Frankston,486
+China,Linyi,486
+Italy,Sassari,485
+China,Hohhot,484
+China,Changzhou,484
+Italy,Alessandria,483
+Switzerland,Bellinzona,483
+Australia,Concord,483
+Saudi Arabia,Jeddah,481
+Hungary,Szolnok,479
+United Kingdom,Truro,476
+India,Delhi,474
+Argentina,Ciudad Autonoma Buenos Aires,470
+Egypt,Zagazig,469
+Czechia,Zlín,468
+Portugal,Braga,467
+Lithuania,Klaipėda,466
+United Kingdom,Harrow,465
+Canada,Chicoutimi,465
+United Kingdom,Derby,463
+Spain,Burgos,462
+Belgium,Jette,462
+United Kingdom,Stoke-on-Trent,461
+United Kingdom,Portsmouth,461
+Italy,Rimini,460
+Israel,Tsrifin,459
+Poland,Zabrze,458
+Japan,Miyazaki,456
+Spain,León,455
+Japan,Nagano,453
+United Kingdom,Northwood,453
+South Korea,Pusan,452
+Canada,Kitchener,451
+Japan,tabashi City,450
+Belarus,Minsk,450
+Turkey (Türkiye),Denizli,448
+Tunisia,Tunis,447
+South Korea,Yangsan,445
+Denmark,Hillerød,445
+Turkey (Türkiye),Edirne,444
+Czechia,Ústí nad Labem,444
+Italy,Vicenza,442
+Japan,Saga,438
+Canada,Burlington,436
+Ukraine,Poltava,436
+Hungary,Szombathely,434
+China,Baotou,434
+Italy,Lecce,432
+Japan,Bunkyō City,429
+Spain,Almería,429
+Italy,Terni,427
+Japan,Miyagi,425
+Japan,Maebashi,424
+India,Surat,422
+Netherlands,Alkmaar,422
+Spain,Pontevedra,421
+Japan,Tokushima,420
+India,Kochi,419
+South Africa,Port Elizabeth,419
+Italy,Piacenza,419
+Malaysia,Kuching,418
+Italy,Candiolo,418
+Spain,Badajoz,418
+Romania,Constanța,417
+Denmark,Esbjerg,416
+Austria,Wels,415
+Greece,Alexandroupoli,413
+Hungary,Veszprém,413
+Canada,Peterborough,412
+Egypt,Minya,412
+Russia,Perm,412
+Spain,Vitoria-Gasteiz,411
+Japan,Sakai,411
+Croatia,Rijeka,409
+China,Foshan,407
+Turkey (Türkiye),Eskişehir,403
+United Kingdom,Preston,401
+Canada,Sainte-Foy,399
+Slovakia,Martin,399
+Turkey (Türkiye),Trabzon,399
+Spain,San Cristóbal de La Laguna,398
+Ukraine,Chernivtsi,398
+Spain,Castellon,397
+Spain,Tarragona,397
+Canada,Sarnia,395
+China,Shantou,394
+Thailand,Muang,394
+Mexico,Zapopan,392
+Indonesia,Jakarta Pusat,392
+Netherlands,Amersfoort,391
+United Arab Emirates,Abu Dhabi,390
+Kenya,Nairobi,388
+Taiwan,Chiayi City,388
+Thailand,Hat Yai,387
+Mexico,León,387
+Canada,Scarborough,387
+Mexico,Durango,386
+Australia,Malvern,385
+Argentina,Ciudad de Buenos Aires,384
+Australia,Waratah,382
+Croatia,Split,379
+Spain,El Palmar,379
+Israel,Safed,379
+Switzerland,Chur,376
+Argentina,Quilmes,375
+Netherlands,Dordrecht,375
+Croatia,Osijek,375
+Canada,Thunder Bay,374
+Poland,Tarnów,373
+New Zealand,Grafton,373
+Mexico,Culiacán,371
+India,Coimbatore,370
+Denmark,Frederiksberg,369
+Romania,Sibiu,366
+Brazil,Florianópolis,366
+Poland,Opole,366
+Zambia,Lusaka,365
+Belgium,Sint-Niklaas,365
+Czechia,České Budějovice,365
+Australia,Chermside,364
+Mexico,Cuernavaca,362
+India,Ludhiana,361
+Spain,Jerez de la Frontera,359
+Malaysia,George Town,358
+Finland,Jyväskylä,356
+Poland,Sopot,356
+Russia,Stavropol,356
+Poland,Gliwice,354
+Denmark,Herning,354
+Slovakia,Žilina,353
+Brazil,Vitória,352
+Russia,Volgograd,349
+Portugal,Vila Nova de Gaia,348
+Brazil,Botucatu,347
+Mexico,Veracruz,346
+Turkey (Türkiye),Aydin,346
+Pakistan,Peshawar,345
+Czechia,Uherské Hradiště,345
+Bulgaria,Burgas,345
+Switzerland,Winterthur,345
+Austria,Sankt Pölten,344
+Russia,Voronezh,343
+Canada,North York,343
+Brazil,Passo Fundo,342
+Ukraine,Ternopil,341
+Portugal,Almada,339
+Bulgaria,Veliko Tarnovo,338
+Argentina,Ciudad Autonoma de Buenos Aire,337
+Kenya,Kisumu,336
+Latvia,Daugavpils,334
+India,Mangalore,330
+Egypt,Banhā,329
+Sweden,Solna,329
+New Zealand,Dunedin,328
+Denmark,Køge,328
+New Zealand,Tauranga,328
+Hungary,Balatonfüred,324
+Argentina,Ciudad Autonoma de Buenos Aires,323
+Hungary,Szekszárd,323
+Czechia,Liberec,321
+South Africa,Somerset West,320
+Russia,Tyumen,320
+Denmark,Viborg,317
+Thailand,Songkhla,315
+Australia,Garran,315
+India,Vellore,315
+South Korea,Goyang,314
+Hong Kong,Kowloon,312
+Turkey (Türkiye),Van,310
+Turkey (Türkiye),Diyarbakır,309
+Taiwan,Hualien City,308
+Russia,Petrozavodsk,306
+Brazil,Ijuí,305
+Iraq,Baghdad,305
+Russia,Pyatigorsk,305
+Mexico,Oaxaca City,305
+Sweden,Helsingborg,304
+Philippines,Cebu City,303
+Colombia,Bucaramanga,302
+United Kingdom,York,301
+India,Vadodara,300
+Sweden,Huddinge,299
+Puerto Rico,Bayamón,299
+Serbia,Kamenitz,299
+Australia,Blacktown,299
+Costa Rica,San José,298
+Sweden,Jönköping,298
+Denmark,Aarhus C,297
+Brazil,Jaú,296
+India,Visakhapatnam,294
+Australia,Gosford,294
+Poland,Chorzów,293
+Canada,Gatineau,293
+Belgium,Anderlecht,293
+India,Bengaluru,292
+Austria,Klagenfurt,291
+Turkey (Türkiye),Kahramanmaraş,291
+Russia,Irkutsk,290
+Norway,Lørenskog,289
+Turkey (Türkiye),Sakarya,289
+Canada,Guelph,288
+Dominican Republic,Santo Domingo,287
+Argentina,Salta,287
+Canada,Lévis,286
+United Kingdom,Maidstone,286
+India,Madurai,286
+United Arab Emirates,Dubai,285
+United Kingdom,Metropolitan Borough of Wirral,284
+Netherlands,Apeldoorn,283
+Romania,Ploieşti,283
+Netherlands,Delft,282
+United Kingdom,Taunton,281
+Egypt,Banī Suwayf,281
+Canada,Richmond Hill,280
+Canada,Pointe-Claire,280
+Romania,Baia Mare,280
+Canada,Cambridge,279
+India,Bhubaneswar,278
+Argentina,Corrientes,277
+Turkey (Türkiye),Kütahya,277
+Colombia,Bogota,276
+Turkey (Türkiye),Elâzığ,276
+Belgium,Mons,275
+Qatar,Doha,275
+Canada,Ajax,274
+Hungary,Békéscsaba,274
+Finland,Pori,274
+Slovakia,Bardejov,273
+Australia,Auchenflower,273
+Belgium,Brasschaat,273
+Netherlands,Venlo,272
+Philippines,Iloilo City,272
+Netherlands,Ede,271
+South Africa,Soweto,271
+Ukraine,Lutsk,271
+South Korea,Chuncheon,270
+North Macedonia,Skopje,270
+Turkey (Türkiye),Bolu,270
+Netherlands,Gouda,269
+Australia,Newcastle,269
+Belgium,La Louvière,269
+Sweden,Västerås,268
+India,Belagavi,267
+Russia,Orenburg,266
+United Kingdom,Torquay,266
+Poland,Częstochowa,265
+Netherlands,Deventer,265
+Denmark,København Ø,264
+Australia,Woodville South,264
+Slovakia,Trnava,263
+Taiwan,Hsinchu,263
+Malaysia,Johor Bahru,262
+Australia,Woodville,262
+Russia,Ivanovo,260
+Portugal,Guimarães,258
+Czechia,Teplice,255
+Netherlands,Hoofddorp,255
+United Kingdom,Cottingham,255
+Australia,Fremantle,255
+Hungary,Törökbálint,255
+Netherlands,Veldhoven,254
+Belgium,Merksem,253
+Australia,Subiaco,253
+Ireland,Limerick,252
+Mexico,Morelia,252
+Egypt,Kafr ash Shaykh,252
+Puerto Rico,Caguas,251
+Turkey (Türkiye),Sivas,251
+Finland,Espoo,250
+Austria,Feldkirch,250
+Denmark,Næstved,250
+Belgium,Mechelen,249
+Belgium,Ottignies,249
+Slovenia,Maribor,249
+Greece,Piraeus,249
+Syria,Damascus,248
+Switzerland,Baden,248
+Norway,Ålesund,248
+Norway,Drammen,248
+Sweden,Falun,247
+Czechia,Jihlava,247
+Denmark,Kolding,247
+Bosnia and Herzegovina,Sarajevo,246
+Australia,Kingswood,245
+Jordan,Irbid,244
+Philippines,Davao City,244
+Denmark,Gentofte Municipality,243
+Malaysia,Kota Bharu,243
+Switzerland,Fribourg,241
+Brazil,Juiz de Fora,241
+Hungary,Kistarcsa,240
+Russia,Kirov,240
+Greece,Chaïdári,240
+Nepal,Kathmandu,240
+Georgia,Batumi,238
+Latvia,Liepāja,238
+India,Rohtak,237
+Australia,North Adelaide,237
+Mexico,Puebla City,236
+Chile,Providencia,236
+Mexico,Tijuana,236
+Hungary,Eger,236
+Ukraine,Cherkasy,236
+Netherlands,Almelo,236
+Slovakia,Rimavská Sobota,235
+Sweden,Karlstad,235
+Norway,Kristiansand,234
+Peru,Arequipa,234
+Poland,Otwock,234
+Finland,Seinäjoki,233
+South Korea,Anyang-si,233
+Brazil,Belém,232
+Netherlands,Almere Stad,231
+Poland,Zamość,231
+Portugal,Amadora,231
+Russia,Izhevsk,231
+Argentina,San Juan,230
+Australia,Carlton,229
+Hungary,Gyöngyös,228
+India,Varanasi,228
+Australia,Elizabeth Vale,227
+Russia,Obninsk,226
+Australia,Birtinya,226
+Portugal,Aveiro,225
+Ukraine,Sumy,224
+Mexico,Querétaro,224
+South Korea,Hwasun,224
+India,Mysore,223
+Slovakia,Nové Zámky,223
+Belgium,Turnhout,223
+Poland,Oświęcim,222
+Slovakia,Lučenec,221
+Norway,Tønsberg,220
+Puerto Rico,Rio Piedras,220
+Thailand,Bangkoknoi,220
+Slovakia,Trenčín,220
+Brazil,Blumenau,219
+Taiwan,Keelung,219
+Australia,Kurralta Park,218
+Philippines,Makati City,217
+Argentina,Ciudad Autónoma de Buenos Aires,217
+Australia,Macquarie Park,217
+Hungary,Tatabánya,216
+Zimbabwe,Harare,216
+Bulgaria,Haskovo,216
+South Korea,Cheonan,216
+Argentina,Bahía Blanca,216
+Russia,Kursk,215
+Hungary,Baja,215
+Denmark,Silkeborg,214
+Romania,Galati,213
+India,Secunderabad,213
+Netherlands,Hoorn,213
+Brazil,Sorocaba,213
+Brazil,Joinville,212
+Poland,Bytom,212
+Chile,Concepción,212
+Australia,Prahran,212
+Armenia,Yerevan,212
+India,Indore,211
+Malaysia,Kota Kinabalu,210
+Iceland,Reykjavik,210
+Poland,Siedlce,209
+Bosnia and Herzegovina,Banja Luka,209
+Indonesia,Bandung,209
+South Korea,Jinju,208
+Sweden,Mölndal,207
+Russia,Penza,206
+Bulgaria,Sliven,206
+Netherlands,Hilversum,206
+Sweden,Skövde,205
+Malaysia,Kuantan,205
+Brazil,Londrina,204
+Sweden,Sundsvall,204
+Denmark,Svendborg,204
+Ukraine,Simferopol,204
+Denmark,Holbæk,203
+Finland,Lahti,202
+Sweden,Luleå,202
+Belgium,Haine-Saint-Paul,201
+Russia,Ulyanovsk,201
+South Africa,Worcester,201
+South Africa,George,200
+Slovakia,Poprad,200
+Venezuela,Caracas,200
+Ukraine,Kherson,199
+Egypt,Al Fayyum,199
+Malawi,Lilongwe,198
+South Korea,Anyang,198
+Czechia,Kladno,198
+Poland,Skierniewice,198
+South Korea,Guri-si,197
+Turkey (Türkiye),Rize,197
+Czechia,Ostrava-Poruba,197
+South Korea,Uijeongbu-si,197
+Kazakhstan,Almaty,197
+Bulgaria,Blagoevgrad,197
+Ukraine,Zhytomyr,196
+Netherlands,Harderwijk,195
+Turkey (Türkiye),Afyonkarahisar,195
+Turkey (Türkiye),Zonguldak,195
+Brazil,Uberlândia,195
+Mali,Bamako,195
+Philippines,Pasig,194
+Sweden,Borås,194
+Egypt,Ismailia,194
+Bulgaria,Vratsa,193
+Cyprus,Nicosia,193
+Chile,Talca,192
+Colombia,Montería,192
+Chile,Valdivia,192
+Poland,Tychy,192
+South Korea,Ansan,191
+South Africa,Benoni,191
+Iran,Isfahan,191
+Malaysia,Cheras,190
+India,Trivandrum,190
+Puerto Rico,Manati,189
+Turkey (Türkiye),Tokat Province,189
+Malawi,Blantyre,188
+Malaysia,Ipoh,188
+Romania,Suceava,187
+Malaysia,Petaling Jaya,187
+Netherlands,Haarlem,187
+Kuwait,Kuwait City,187
+Ukraine,Vinnitsa,186
+Tanzania,Dar es Salaam,186
+Egypt,Aswān,186
+Belgium,Ostend,185
+Czechia,Nový Jičín,184
+Poland,Grodzisk Mazowiecki,184
+Tunisia,Monastir,184
+Mexico,Distrito Federal,183
+Netherlands,Sneek,183
+Turkey (Türkiye),Manisa,182
+Egypt,Shibīn al Kawm,182
+Israel,Netanya,182
+Portugal,Matosinhos Municipality,182
+Saudi Arabia,Dammam,182
+Denmark,Holstebro,181
+Czechia,Slaný,180
+Poland,Bielsko-Biala,180
+Colombia,Floridablanca,179
+India,Kanpur,179
+Bulgaria,Pazardzhik,179
+Denmark,Slagelse,178
+Czechia,Tábor,176
+Netherlands,Wageningen,174
+Denmark,Randers,173
+Slovakia,Levice,173
+Turkey (Türkiye),Kırşehir,172
+India,Chhatrapati Sambhajinagar,172
+Romania,Bacau,172
+Poland,Sosnowiec,172
+Sweden,Gävle,171
+Kazakhstan,Astana,171
+Argentina,Pilar,170
+Norway,Hamar,170
+Switzerland,Liestal,170
+Sweden,Halmstad,170
+Puerto Rico,Santurce,169
+Norway,Bodø,169
+Turkey (Türkiye),Isparta,169
+Hungary,Balassagyarmat,168
+Malaysia,Putrajaya,168
+Czechia,Jindřichův Hradec,167
+Netherlands,Sittard,167
+Argentina,La Rioja,167
+Iran,Shiraz,166
+Sweden,Norrköping,166
+Bulgaria,Gabrovo,166
+Turkey (Türkiye),Sanliurfa,165
+Greece,Marousi,165
+Brazil,Caxias do Sul,164
+Israel,Be’er Ya‘aqov,164
+Belgium,Dendermonde,164
+Russia,Sochi,164
+Thailand,Bangkok Noi,164
+Ireland,Waterford,164
+Sweden,Eskilstuna,164
+Denmark,København NV,163
+Hungary,Komárom,163
+Poland,Nowa Sól,162
+Uganda,Mbarara,161
+Hungary,Mosonmagyaróvár,161
+Brazil,São Bernardo do Campo,161
+South Africa,Bellville,160
+Turkey (Türkiye),Bornova,160
+Turkey (Türkiye),Balıkesir,160
+Slovakia,Svidník,159
+Poland,Ostrowiec Świętokrzyski,158
+Lithuania,Šiauliai,158
+Ecuador,Quito,158
+Bulgaria,Sevlievo,158
+Czechia,Náchod,157
+Russia,Vladimir,157
+Turkey (Türkiye),Karabük,157
+Pakistan,Faisalābad,157
+Belarus,Vitebsk,156
+Thailand,Pathum Thani,156
+Thailand,Ratchathewi,155
+Austria,Wiener Neustadt,155
+Slovakia,Piešťany,154
+Pakistan,Faisalabad,154
+Israel,Ashdod,154
+Malaysia,Pulau Pinang,154
+Indonesia,Yogyakarta,153
+Belgium,Woluwe-Saint-Lambert,153
+Netherlands,Helmond,152
+Indonesia,Surabaya,152
+Algeria,Algiers,152
+Hungary,Szentes,151
+South Africa,Parktown,151
+Romania,Piteşti,150
+Czechia,Ostrava - Poruba,150
+Mexico,Mexicali,150
+Israel,Nazareth,150
+Argentina,Viedma,150
+South Africa,Paarl,150
+Denmark,Copenhagen NV,150
+Poland,Lubin,149
+Turkey (Türkiye),Muğla,149
+South Korea,Ansan-si,149
+Poland,Puławy,148
+Egypt,Qina,148
+Peru,San Isidro,148
+Norway,Lillehammer,148
+Denmark,Horsens,147
+Turkey (Türkiye),Tekirdağ,147
+Finland,Vantaa,147
+Norway,Skien,146
+South Korea,Ilsan,146
+Colombia,Pereira,146
+Uruguay,Montevideo,146
+Malaysia,Kajang,145
+Luxembourg,Luxembourg,145
+Switzerland,Sion,144
+Portugal,Loures,144
+Oman,Muscat,143
+Argentina,Ramos Mejía,143
+Brazil,Itajaí,143
+Sweden,Vaxjo,143
+South Africa,Centurion,143
+Tunisia,Sousse,143
+India,Gūrgaon,143
+Brazil,São José dos Campos,142
+Brazil,Pelotas,142
+Switzerland,Olten,142
+Poland,Radom,142
+Turkey (Türkiye),Kirikkale,142
+Ukraine,Chernihiv,141
+Netherlands,Zutphen,141
+India,Vijayawada,141
+Poland,Koszalin,141
+Belgium,Gilly,140
+Rwanda,Kigali,140
+Russia,Tula,139
+Sweden,Kalmar,139
+Russia,Tver',139
+South Korea,Changwon,138
+Georgia,Kutaisi,138
+Brazil,Marília,138
+Netherlands,Goes,138
+Kenya,Eldoret,137
+Ethiopia,Addis Ababa,137
+Peru,Callao,136
+Finland,Joensuu,136
+Mexico,Tlalpan,136
+Netherlands,Hengelo,136
+Israel,Zrifin,135
+Russia,Kaluga,135
+Turkey (Türkiye),Karaman,135
+Malaysia,Alor Star,134
+Chile,Valparaíso,134
+Botswana,Gaborone,134
+Hungary,Sopron,134
+South Korea,Jeju City,134
+Pakistan,Multan,134
+Sweden,Kristianstad,133
+Portugal,Setúbal,133
+Finland,Kokkola,133
+Sweden,Uddevalla,132
+Russia,Saransk,132
+Netherlands,Roosendaal,131
+Côte d’Ivoire,Abidjan,131
+Belgium,Bruxelles - Brussel,131
+Poland,Ruda Śląska,130
+New Zealand,Palmerston North,130
+Indonesia,Makassar,130
+Romania,Arad,130
+South Korea,Iksan,130
+Ecuador,Guayaquil,129
+Ghana,Accra,129
+Austria,Leoben,129
+Poland,Grudziądz,129
+Russia,Lipetsk,129
+Turkey (Türkiye),Çorum,128
+Turkey (Türkiye),İzmit,128
+Latvia,Valmiera,128
+New Zealand,Rotorua,128
+Poland,Słupsk,128
+Sri Lanka,Colombo,128
+Hungary,Esztergom,127
+Bulgaria,Dupnitsa,127
+Switzerland,Thun,127
+Poland,Brzozów,127
+Ukraine,Kryvyi Rih,127
+Portugal,Santa Maria da Feira,127
+Brazil,Manaus,126
+Chile,Osorno,126
+South Africa,Parow,126
+Martinique,Fort-de-France,126
+Estonia,Pärnu,126
+Burkina Faso,Ouagadougou,125
+Mexico,Torreón,125
+Malaysia,Kubang Kerian,125
+Cameroon,Yaoundé,125
+Malaysia,Seremban,125
+Poland,Chrzanów,125
+Poland,Mysłowice,124
+Norway,Fredrikstad,124
+Hungary,Nagykanizsa,124
+India,Hyderabaad,124
+India,Gurgaon,124
+Mexico,Toluca,124
+Thailand,Pathum Wan,124
+Portugal,Leiria,124
+Turkey (Türkiye),Yenimahalle,124
+Turkey (Türkiye),Ordu,123
+Belgium,Verviers,123
+Turkey (Türkiye),Hatay,122
+Puerto Rico,Carolina,122
+Argentina,San Juan Bautista,122
+Czechia,Karlovy Vary,121
+Netherlands,Doetinchem,121
+Norway,Haugesund,121
+Slovakia,Spišská Nová Ves,120
+Nigeria,Ibadan,120
+Brazil,Aracaju,120
+Bulgaria,Lovech,120
+Malaysia,Kuala Selangor,119
+Ukraine,Luhansk,119
+Mexico,Pachuca,119
+Netherlands,Leiderdorp,119
+Taiwan,Taipei City,118
+Morocco,Rabat,118
+Greece,Trikala,118
+Bulgaria,Montana,117
+Thailand,Nonthaburi,117
+Sweden,Karlskrona,117
+India,Guwahati,117
+Turkey (Türkiye),Merkez,117
+India,Bikaner,116
+Taiwan,Douliu,116
+Portugal,Carnaxide,116
+Portugal,Faro,116
+Senegal,Dakar,116
+Netherlands,Beverwijk,116
+Democratic Republic of the Congo,Kinshasa,115
+Netherlands,Hoogeveen,115
+Denmark,Ballerup Municipality,115
+India,Guntur,115
+Poland,Nadarzyn,115
+Hungary,Deszk,115
+Romania,Satu Mare,114
+Poland,Konin,114
+Finland,Jarvenpaa,114
+India,Noida,114
+India,Navi Mumbai,114
+Denmark,Aabenraa,114
+Denmark,Hjørring,114
+Norway,Levanger,114
+South Africa,Kempton Park,113
+Philippines,Cebu,113
+Turkey (Türkiye),Çankaya,113
+Puerto Rico,Guaynabo,113
+Brazil,Votuporanga,113
+Malaysia,Ampang,113
+India,Thiruvananthapuram,113
+Philippines,City of Muntinlupa,113
+Czechia,Příbram,112
+Sweden,Östersund,112
+Slovakia,Rožňava,112
+Belgium,Tournai,111
+Mexico,Querétaro City,111
+Poland,Skorzewo,111
+Nigeria,Lagos,111
+Serbia,Niška Banja,111
+Netherlands,Sittard-Geleen,110
+India,Kozhikode,110
+South Africa,Pietermaritzburg,110
+Croatia,Varaždin,110
+Vietnam,Hà Nội,110
+Poland,Staszów,110
+Belarus,Homyel,109
+New Zealand,Takapuna,109
+Denmark,Sønderborg,109
+Saudi Arabia,Mecca,109
+Argentina,Berazategui,109
+Israel,Tiberias,109
+Malaysia,Batu Caves,108
+Chile,Antofagasta,108
+Czechia,Znojmo,108
+Iran,Mashhad,108
+Romania,Brăila,107
+India,Thane,106
+Belgium,Tienen,106
+India,Manipal,106
+Brazil,Santa Maria,106
+South Africa,Klerksdorp,106
+South Africa,Stellenbosch,106
+Tunisia,Sfax,106
+Mozambique,Maputo,105
+Colombia,Chía,105
+Peru,Trujillo,105
+Netherlands,Zoetermeer,105
+Argentina,Río Cuarto,105
+Bulgaria,Kozloduy,104
+Slovakia,Dolný Kubín,104
+Brazil,João Pessoa,104
+Nigeria,Abuja,104
+Czechia,Brandýs nad Labem,104
+Monaco,Monaco,103
+Austria,Krems,103
+Cambodia,Phnom Penh,103
+Argentina,San Isidro,103
+Russia,Belgorod,102
+Czechia,Kutná Hora,102
+Turkey (Türkiye),Niğde,102
+South Africa,Midrand,102
+Ukraine,Kropyvnytskyi,102
+Brazil,Campina Grande do Sul,101
+Netherlands,Roermond,101
+Czechia,Beroun,101
+Portugal,Vila Real,101
+Czechia,Rychnov nad Kněžnou,100
+Slovenia,Celje,100
+Cyprus,Famagusta,100
+India,Patna,100
+Belgium,Diepenbeek,99
+Brazil,São Carlos,99
+Slovakia,Trebišov,99
+Hungary,Hatvan,98
+Austria,Steyr,98
+Ukraine,Zaporizhia,98
+Hong Kong,Tuenmen,98
+South Africa,Panorama,98
+Uzbekistan,Tashkent,98
+Paraguay,Asunción,97
+Switzerland,Nottwil,97
+South Korea,Hwasun-gun,97
+Argentina,Godoy Cruz,97
+Colombia,Manizales,97
+Bulgaria,Shumen,97
+India,Dehradun,96
+Croatia,Zadar,96
+Tanzania,Moshi,96
+Russia,Vladivostok,96
+Brazil,Campo Grande,96
+Thailand,Chiang Rai,96
+Czechia,Trutnov,96
+South Korea,Gangneung,96
+South Korea,Jeollanam-do,96
+New Zealand,Nelson,95
+Hungary,Orosháza,95
+Egypt,Damietta,95
+Indonesia,Denpasar,95
+Slovenia,Golnik,95
+Mexico,Tlalnepantla,95
+Indonesia,Semarang,94
+Malaysia,Sungai Buloh,94
+Brazil,Valinhos,94
+South Africa,Krugersdorp,93
+Bosnia and Herzegovina,Mostar,93
+Hungary,Gödöllő,93
+Hungary,Vác,93
+Sweden,Trollhättan,93
+Norway,Elverum,93
+Hong Kong,"Shatin, New Territories",92
+Bulgaria,Dimitrovgrad,92
+Taiwan,Taoyuan County,92
+Ghana,Kumasi,92
+Thailand,Chon Buri,92
+Pakistan,Sialkot,92
+United Arab Emirates,Sharjah city,91
+Czechia,Strakonice,91
+Belgium,Arlon,91
+Tanzania,Mbeya,91
+Malaysia,Malacca,91
+South Africa,Middelburg,91
+Finland,Vaasa,91
+South Korea,Gyeonggido,91
+Hong Kong,Pokfulam,91
+Norway,Arendal,91
+South Korea,Junggu,90
+New Zealand,Newtown,90
+Chile,La Serena,90
+Argentina,Pergamino,90
+Peru,Piura,90
+Bulgaria,Smolyan,90
+Morocco,Casablanca,90
+Serbia,Zrenjanin,90
+Philippines,Lipa City,90
+Romania,Deva,90
+Romania,Targoviste,90
+Mexico,Cuauhtémoc,90
+Bulgaria,Pernik,89
+Russia,Murmansk,89
+Czechia,Chomutov,89
+Czechia,Hlučín,88
+Mexico,San Pedro Garza García,88
+Sweden,Danderyd,88
+Norway,Sandvika,88
+Taiwan,Linkou District,88
+Belgium,Huy,88
+Brazil,Maringá,87
+Malaysia,Serdang,87
+Colombia,Armenia,87
+Belgium,Ieper,87
+Czechia,Havířov,87
+Latvia,Jelgava,87
+Mexico,Hermosillo,86
+Russia,Kaliningrad,86
+Bosnia and Herzegovina,Tuzla,86
+India,Rajkot,85
+Honduras,Tegucigalpa,85
+Hungary,Kalocsa,85
+Colombia,Cartagena,85
+Indonesia,Medan,85
+Israel,Hod HaSharon,85
+Portugal,Viana do Castelo,85
+Puerto Rico,Arecibo,84
+Czechia,Benešov,84
+Switzerland,Frauenfeld,84
+Israel,Rishon LeZiyyon,84
+South Korea,Hwaseong-si,84
+Belgium,Overpelt,84
+Guadeloupe,Pointe-à-Pitre,84
+Mexico,Saltillo,83
+Czechia,Kolín,83
+Brazil,Teresina,83
+Saudi Arabia,Khobar,83
+Taiwan,Banqiao District,83
+Israel,Beer Yaakov,83
+Chile,Talcahuano,83
+United Arab Emirates,Al Ain City,83
+Ukraine,Cherkassy,83
+Vietnam,Can Tho,83
+Mexico,Xalapa,82
+Belgium,Libramont,82
+Czechia,Hodonín,82
+Brazil,Santos,82
+Denmark,Hørsholm,82
+Bulgaria,Yambol,82
+Finland,Hyvinkää,81
+Brazil,Presidente Prudente,81
+Egypt,Dokki,81
+Russia,Moskva,81
+Bulgaria,Panagyurishte,81
+Slovakia,Malacky,81
+Philippines,San Juan City,80
+Philippines,Marikina City,80
+Bulgaria,Kazanlak,80
+South Africa,Sandton,80
+Colombia,Valledupar,80
+Czechia,Litoměřice,80
+Croatia,Karlovac,80
+Brazil,Niterói,80
+Burkina Faso,Bobo-Dioulasso,79
+Czechia,Kroměříž,79
+Argentina,Zárate,79
+Hong Kong,New Territories,79
+Czechia,Mladá Boleslav,79
+Thailand,Maung,79
+Norway,Gjøvik,79
+Croatia,Slavonski Brod,78
+Tanzania,Mwanza,78
+Czechia,Hořovice,78
+South Africa,Lenasia,78
+Philippines,Quezon,78
+Belarus,Grodno,78
+Argentina,Lanus,78
+Brazil,São Luís,77
+Philippines,Dasmariñas,77
+Sweden,Varberg,77
+Belgium,Duffel,77
+Jamaica,Kingston,77
+Iraq,Erbil,76
+Hungary,Mátraháza,76
+Norway,Grålum,76
+Finland,Mikkeli,76
+Nigeria,Kano,76
+Hungary,Farkasgyepű,75
+South Africa,Gauteng,75
+Russia,Syktyvkar,75
+Albania,Tirana,75
+Belgium,Diegem,75
+Ukraine,Khmelnytskyi,75
+Bulgaria,Dobrich,75
+Slovakia,Bojnice,74
+Argentina,San Luis,74
+El Salvador,San Salvador,74
+Bulgaria,Vidin,74
+Taiwan,Taipei County,74
+Chile,Quillota,74
+Latvia,Ventspils,73
+Czechia,Havlíčkův Brod,73
+South Africa,Tygerberg,73
+Portugal,Viseu,73
+Portugal,Evora,73
+United Arab Emirates,Ajman,73
+Slovakia,Michalovce,73
+Gabon,Lambaréné,73
+Czechia,Svitavy,72
+Czechia,Choceň,72
+Bulgaria,Kardzhali,72
+Slovakia,Liptovský Mikuláš,72
+Slovakia,Ružomberok,72
+Slovakia,Považská Bystrica,72
+Argentina,San Fernando,72
+Vietnam,Haiphong,72
+Sweden,Bromma,72
+Denmark,Copenhagen Ø,72
+Portugal,Covilha,71
+Argentina,Paraná,71
+Argentina,Vicente López,71
+Czechia,Rokycany,71
+Argentina,Ciudad Autónoma de Buenos Aire,71
+Argentina,San Nicolás,71
+Colombia,Zipaquirá,71
+Uganda,Entebbe,70
+Peru,Cusco,70
+Malaysia,Kelantan,70
+Thailand,Phitsanulok,70
+Israel,Petach Tikvah,70
+Lithuania,Alytus,70
+Hungary,Hódmezővásárhely,70
+Belgium,Sint-Truiden,69
+Czechia,Krnov,69
+Argentina,Florida,69
+Switzerland,Biel,69
+Denmark,Århus C,69
+Philippines,Las Piñas,69
+South Korea,Yongin-si,69
+Malaysia,Lembah Pantai,69
+Malaysia,Subang Jaya,69
+Argentina,Morón,68
+New Zealand,Hastings,68
+Lithuania,Panevezys,68
+Slovakia,Nové Mesto nad Váhom,68
+Denmark,Gistrup,68
+Lebanon,Tripoli,68
+Hungary,Százhalombatta,68
+Hungary,Siófok,68
+Argentina,Santa Rosa,68
+Slovakia,Zvolen,68
+Norway,Sarpsborg,68
+Switzerland,Bruderholz,68
+Haiti,Port-au-Prince,68
+Argentina,Santiago del Estero,67
+Philippines,Makati,67
+Latvia,Ogre,67
+Romania,Buzău,67
+Guinea-Bissau,Bissau,67
+New Zealand,Otahuhu,67
+Peru,Bellavista,67
+Argentina,San Salvador de Jujuy,67
+Czechia,Třebíč,67
+Greece,Lamia,67
+Greece,Rio,67
+Belgium,Gozée,67
+Finland,Kotka,67
+Portugal,Ponte de Lima,67
+Pakistan,Bahawalpur,66
+South Korea,Gangwon-do,66
+Malaysia,Taiping,65
+South Korea,Kwangju,65
+Taiwan,Kaohsiung,65
+Austria,Vöcklabruck,65
+Czechia,Přerov,65
+Lebanon,Saida,65
+Peru,San Borja,64
+Hong Kong,Hung Hom,64
+Kenya,Siaya,64
+Reunion,Saint-Denis,64
+South Korea,Cheonan-si,64
+Egypt,Damanhūr,64
+Greece,Kifissia,64
+Argentina,Ciudad Autonoma de Bs As,63
+Ukraine,Mykolaiv,63
+Denmark,Nykøbing Falster,63
+Slovenia,Izola,63
+Croatia,Krapinske Toplice,63
+Austria,Rankweil,63
+Czechia,Broumov,63
+Czechia,Ústí nad Orlicí,63
+Belgium,Erpent,63
+Slovakia,Brezno,63
+Slovakia,Komárno,63
+Ukraine,Rivne,63
+Philippines,Mandaluyong,63
+South Korea,Deagu,62
+South Africa,East London,62
+Nepal,Dharān,62
+Slovakia,Dubnica nad Váhom,62
+Honduras,San Pedro Sula,62
+Austria,Feldbach,62
+South Korea,Soeul,62
+Bangladesh,Chittagong,62
+Malaysia,Kuala Terengganu,62
+Chile,Las Condes,62
+Saudi Arabia,Al Kharj,62
+Kenya,Kilifi,62
+Thailand,Khlong Luang,62
+Sweden,Skellefteå,62
+Switzerland,Locarno,61
+Mexico,Villahermosa,61
+Norway,Molde,61
+Slovakia,Humenné,61
+New Zealand,Papatoetoe,61
+Romania,Floreşti,61
+Austria,Villach,61
+Vietnam,Huế,61
+Thailand,Pathumwan,61
+Malaysia,Klang,60
+Bulgaria,Razgrad,60
+Malaysia,Miri,60
+Thailand,Nakhon Ratchasima,60
+Kyrgyzstan,Bishkek,60
+South Korea,"Seongnam-si, Gyeonggi-do",60
+Finland,Lappeenranta,60
+Switzerland,Münsterlingen,60
+Philippines,Pasay,60
+Austria,Braunau am Inn,60
+Hungary,Szigetvár,60
+Hong Kong,Chai Wan,60
+Peru,Iquitos,60
+Hungary,Edelény,59
+Portugal,Funchal,59
+Reunion,Saint-Pierre,59
+Greece,Chania,59
+Norway,Lorenskog,59
+Norway,Hønefoss,59
+Norway,Skedsmokorset,59
+Argentina,Coronel Suárez,59
+Croatia,Pula,59
+Mexico,Nuevo León,59
+Sudan,Khartoum,59
+Taiwan,Chang-hua,59
+Slovakia,Vranov nad Topľou,59
+Slovakia,Šahy,59
+Greece,Crete,58
+Hungary,Cegléd,58
+Denmark,Humlebæk,58
+Denmark,Frederikssund,58
+Malaysia,Sibu,58
+Chile,Rancagua,58
+Hungary,Szikszó,58
+Mexico,San Juan del Río,58
+Slovakia,Ľubochňa,58
+Belgium,Mol,58
+Belgium,Deurne,57
+Argentina,San Nicolás de los Arroyos,57
+Bulgaria,Lom,57
+Thailand,Dusit,57
+Denmark,Århus N,57
+Egypt,Assiut,57
+South Africa,Brits,57
+Slovakia,Topoľčany,57
+Serbia,Užice,57
+Indonesia,Depok,57
+Romania,Alba Iulia,57
+Kenya,Mombasa,57
+Portugal,Torres Vedras,57
+Mexico,Tampico,56
+South Africa,Umhlanga,56
+Finland,Hämeenlinna,56
+Israel,Bat Yam,56
+South Africa,Observatory,56
+Chile,Independencia,56
+Indonesia,Malang,56
+Peru,San Martín de Porres,56
+Philippines,Baguio City,56
+Hungary,Dunaújváros,56
+Chile,Recoleta,56
+Greece,Volos,56
+Malaysia,Shah Alam,56
+South Korea,Gyeongsangnam-do,55
+Mexico,San Nicolás de los Garza,55
+Zimbabwe,Chitungwiza,55
+Denmark,Skive,55
+Sweden,Motala,55
+French Guiana,Cayenne,55
+Latvia,Talsi,55
+South Africa,Mowbray,55
+Belgium,Montigny-le-Tilleul,55
+South Africa,eMkhomazi,55
+Norway,Førde,55
+Saudi Arabia,Buraidah,55
+South Africa,Roodepoort,55
+Slovakia,Moldava nad Bodvou,55
+Serbia,Kovin,54
+Mexico,Metepec,54
+Peru,San Miguel,54
+Iran,Tabriz,54
+Bulgaria,Targovishte,54
+South Africa,Alberton,54
+Switzerland,Neuchâtel,54
+South Africa,Kraaifontein,54
+Greece,Kavala,54
+South Africa,Welkom,54
+South Korea,Songpa-gu,54
+Slovakia,Prievidza,53
+Hungary,Makó,53
+Thailand,Mae Sot,53
+Algeria,Oran,53
+Mexico,Ciudad Madero,53
+Ireland,Sligo,53
+Taiwan,Yilan,53
+Peru,Lima Cercado,53
+Serbia and Montenegro,Belgrade,52
+Lebanon,El Achrafiyé,52
+Norway,Nordbyhagen,52
+Portugal,Porto Salvo,52
+Egypt,Gamasa,52
+Romania,Lasi,52
+Sweden,Hässleholm,52
+Kenya,Kericho,52
+South Africa,eManzimtoti,51
+Sweden,Vällingby,51
+Serbia,Novi Kneževac,51
+Taiwan,Changhua County,51
+South Korea,Namdong-gu,51
+Greece,Kallithea,51
+Philippines,City of Taguig,51
+Argentina,C.a.b.a.,51
+South Africa,Boksburg,51
+Lesotho,Butha-Buthe,51
+Yemen,Sanaa,51
+Egypt,Al Ḩayy Ath Thāmin,51
+Romania,Râmnicu Vâlcea,51
+Ukraine,Mykolayiv,51
+Argentina,San Martín,51
+Thailand,Salaya,50
+Peru,Jesus Maria,50
+Hungary,Salgótarján,50
+South Korea,Gwangmyeong,50
+Norway,Moss,50
+Denmark,Arhus C,50
+Chile,Port Montt,50
+Chile,Vitacura,50
+Denmark,København S,50
+Sweden,Eksjö,50
+Sweden,Alingsås,50
+Thailand,Lampang,49
+Vietnam,Da Nang,49
+Peru,Miraflores,49
+Austria,Kufstein,49
+Mongolia,Ulaanbaatar,49
+Mexico,Cuautitlán Izcalli,49
+Estonia,Kohtla-Järve,49
+Switzerland,Solothurn,48
+Bulgaria,Kyustendil,48
+Indonesia,Sleman,48
+Uganda,Masaka,48
+South Africa,Thabazimbi,48
+South Africa,Vereeniging,48
+Israel,Tzrifin,48
+Puerto Rico,Mayagüez,48
+Austria,Bregenz,48
+Israel,Raanana,48
+New Zealand,Lower Hutt,48
+Taiwan,Kaohsiung Niao Sung Dist,48
+Morocco,Marrakesh,48
+Portugal,Vila Franca de Xira,47
+Puerto Rico,Hato Rey,47
+Sweden,Lidköping,47
+Austria,Hall in Tirol,47
+Democratic Republic of the Congo,Kisantu,47
+Mexico,Acapulco de Juárez,47
+Denmark,Fredericia,47
+Serbia,Zemun,47
+Norway,Kongsvinger,47
+Greece,Haidari,47
+Colombia,Rionegro,46
+Puerto Rico,Dorado,46
+Sweden,Ängelholm,46
+South Africa,Rustenburg,46
+Denmark,Middelfart,46
+Denmark,Hilleroed,46
+Norway,Rud,46
+Malaysia,Perak,46
+Guatemala,Quetzaltenango,46
+Benin,Cotonou,46
+New Zealand,Timaru,46
+Mexico,Jalisco,46
+Argentina,Villa María,46
+Thailand,Ubon Ratchathani,46
+Saudi Arabia,Jizan,45
+Latvia,Sigulda,45
+Latvia,Rēzekne,45
+Greece,"Heraklion, Crete",45
+Bahrain,Manama,45
+South Africa,Claremont,45
+Pakistan,Gujranwala,45
+Pakistan,Quetta,45
+Pakistan,Multan Khurd,45
+Indonesia,Surakarta,45
+Portugal,Portimão,44
+Chile,Curicó,44
+Hong Kong,Tai Po,44
+South Africa,Soshanguve,44
+Slovenia,Murska Sobota,44
+Norway,Namsos,44
+Bolivia,Cochabamba,44
+Colombia,Ibague,44
+Tanzania,Bagamoyo,44
+Azerbaijan,Baku,44
+Ukraine,Smila,44
+Norway,Harstad,44
+Nigeria,Ile-Ife,43
+Ethiopia,Jimma,43
+Ghana,Kintampo,43
+Syria,Latakia,43
+Romania,Focşani,43
+Cameroon,Douala,43
+Laos,Vientiane,43
+Pakistan,Sargodha,43
+Mexico,"México, D.F.",43
+Iran,Qazvin,43
+Burma,Yangon,43
+Bulgaria,Novi Iskar,43
+Indonesia,Padang,43
+Malawi,Machinga,43
+Sweden,Södertälje,43
+Saudi Arabia,Madinah,43
+South Africa,Pinelands,42
+Kenya,Homa Bay,42
+South Africa,Chatsworth,42
+South Africa,Rondebosch,42
+Estonia,Paide,42
+Sweden,Värnamo,42
+Sweden,Kungälv,42
+Pakistan,Rahim Yar Khan,42
+Sierra Leone,Freetown,42
+Ukraine,Hlevakha,42
+Latvia,Kuldīga,42
+New Zealand,New Plymouth,41
+Slovakia,Dunajská Streda,41
+Slovakia,Púchov,41
+Austria,Zams,41
+Slovenia,Novo Mesto,41
+The Gambia,Banjul,41
+Switzerland,Meyrin,41
+Malaysia,Sarawak,41
+Malaysia,Seri Manjung,41
+Belarus,Brest,41
+Kazakhstan,Shymkent,41
+Bulgaria,Sofiya,41
+Romania,Campulung Muscel,41
+Mexico,Mazatlán,41
+Sweden,Västervik,41
+Slovakia,Sabinov,41
+Colombia,Bello,40
+Thailand,Mueang,40
+Ecuador,Cuenca,40
+Austria,Sankt Veit an der Glan,40
+Portugal,Santarém,40
+Bulgaria,Sandanski,40
+Slovenia,Koper,40
+Cyprus,Limassol,40
+Croatia,Dubrovnik,40
+Switzerland,Schlieren,40
+Philippines,Angeles City,40
+Mexico,Colima,40
+Cuba,Havana,40
+Greece,Serres,40
+Kenya,Migori,40
+Mexico,Acapulco,39
+Iceland,Kopavogur,39
+South Africa,Tembisa,39
+Philippines,Cavite,39
+Hungary,Érd,39
+Greece,Neo Faliro,39
+Thailand,Patumwan,39
+Sweden,Rättvik,39
+Belarus,Mogilev,39
+Sweden,Härnösand,39
+Switzerland,Stäfa,39
+Mexico,Huixquilucan,39
+Mexico,Benito Juárez,38
+Guinea,Conakry,38
+Tunisia,Aryanah,38
+Slovakia,Partizánske,38
+Kenya,Thika,38
+Ukraine,Zaporizhya,38
+Zambia,Ndola,38
+South Africa,Tongaat,38
+Nepal,Dhulikhel,38
+Bosnia and Herzegovina,Zenica,38
+Nepal,Bharatpur,38
+Latvia,Balvi,38
+Taiwan,Taoyuan Hsien,37
+Austria,Wein,37
+Venezuela,Valencia,37
+Sweden,Kungsbacka,37
+Uganda,Tororo,37
+Serbia,Zaječar,37
+Switzerland,Allschwil,37
+Switzerland,Binningen,37
+Hong Kong,Kwun Tong,37
+Norway,Gjettum,37
+Saudi Arabia,Ha'il,37
+Romania,Tg Mures,37
+Croatia,Čakovec,37
+Kazakhstan,Aktobe,37
+Peru,Santiago de Surco,37
+Finland,Kouvola,37
+Pakistan,Abbottābād,36
+Slovakia,Kežmarok,36
+Norway,Lysaker,36
+The Gambia,Fajara,36
+Portugal,Senhora da Hora,36
+Vietnam,Hochiminh,36
+Puerto Rico,Cidra,36
+Switzerland,Rheinfelden,36
+Greece,Heraklion Crete,36
+Saudi Arabia,Abhā,36
+Greece,Chalcis,36
+Israel,Herzliya,36
+Serbia,Belgrade (Beograd),36
+Malawi,Zomba,36
+Slovakia,Námestovo,36
+Malaysia,Selangor Darul Ehsan,35
+Mozambique,Manhiça,35
+Switzerland,Arzo,35
+Slovakia,Krompachy,35
+Slovakia,Štúrovo,35
+Slovakia,Liptovský Hrádok,35
+Portugal,Guarda,35
+Serbia,Pančevo,35
+Serbia,Valjevo,35
+Taiwan,Kaoshiung,35
+Taiwan,Dawan,35
+Algeria,Constantine,35
+Colombia,Pasto,35
+Sweden,Nyköping,35
+Ireland,Wilton,35
+Peru,Surquillo,35
+Greece,Rhodes,34
+Nepal,Lumbini,34
+Lebanon,Hazmiyeh,34
+Iraq,Karbala,34
+Greece,Kalamata,34
+Pakistan,Abbottabad,34
+Austria,Tulln,34
+Saudi Arabia,Ta'if,34
+Indonesia,Palembang,34
+Mexico,Estado de México,34
+Portugal,Ponta Delgada,34
+Bulgaria,Gorna Oryahovitsa,34
+Greece,Nikaia,34
+Indonesia,Tangerang,33
+Ghana,Tamale,33
+Greece,Thessalonikis,33
+Greece,Komotini,33
+Mexico,"Zapopan, Jalisco",33
+Finland,HUS,33
+Finland,Rovaniemi,33
+Pakistan,Chak Eighty-seven -Twelve Left,33
+Estonia,Võru,33
+Ukraine,Kharkiv Region,33
+Saudi Arabia,Western Region,33
+Iraq,Sulaymaniyah,33
+Kosovo,Pristina,33
+Romania,Bragadiru,33
+Romania,Ovidiu,33
+Taiwan,Yunlin,33
+Portugal,Penafiel,32
+Greece,Cholargós,32
+Hong Kong,Kowloon Tong,32
+Portugal,Cascais,32
+Nigeria,Enugu,32
+Slovakia,Galanta,32
+Slovakia,Skalica,32
+Colombia,Piedecuesta,32
+Kazakhstan,Karaganda,32
+Guam,Tamuning,32
+Latvia,Jēkabpils,32
+Nepal,Bānke,32
+Switzerland,Mendrisio,32
+Ethiopia,Gonder,32
+Thailand,Udon Thani,32
+Taiwan,Pingtung City,32
+New Zealand,Whangarei,32
+Greece,Voula,32
+Bulgaria,Troyan Municipality,31
+Peru,Ica,31
+Bulgaria,Byala,31
+Romania,Sector 2,31
+Peru,Chiclayo,31
+Bulgaria,Silistra,31
+Israel,Yeruham,31
+Bangladesh,Sylhet,31
+Estonia,Viljandi,31
+Portugal,Maia,31
+Switzerland,Valens,31
+Chile,Punta Arenas,31
+Switzerland,La Chaux-de-Fonds,31
+Serbia,Leskovac,31
+Serbia,Vršac,31
+Switzerland,Genolier,31
+Iran,Ahvāz,30
+Iran,Sari,30
+Burkina Faso,Nanoro,30
+Venezuela,Maracaibo,30
+Israel,Kefar Sava,30
+Taiwan,Kaohsiung County,30
+Slovenia,Slovenj Gradec,30
+Romania,Florești,30
+Syria,Aleppo,30
+Norway,Kongsberg,30
+Egypt,New Cairo,30
+Hong Kong,Lai Chi Kok,30
+Greece,Palaió Fáliro,30
+Greece,Nea Kifissia,30
+Greece,Corfu,30
+Ireland,Beaumont,30
+Puerto Rico,Trujillo Alto,30
+Pakistan,Chak One Hundred Seventy-five Nine Left,30
+Latvia,Tukums,30
+Liberia,Monrovia,30
+Nigeria,Abakaliki,30
+Ethiopia,Arba Minch,29
+Norway,Larvik,29
+Serbia,Subotica,29
+Ethiopia,Bahir Dar,29
+Israel,Beer Yaacov,29
+Austria,Dornbirn,29
+Finland,Rauma,29
+Pakistan,Hyderābād,29
+Madagascar,Antananarivo,29
+Taiwan,Kaohsiung Hsien,29
+Dominican Republic,Santiago de los Caballeros,29
+Taiwan,Guishan,29
+Eswatini,Swaziland,29
+Greece,Rio Patras,29
+Ukraine,Kremenchuk,29
+Tunisia,Nabeul,29
+Finland,Kerava,29
+Thailand,Chanthaburi,29
+Hong Kong,Hksar,28
+Hong Kong,Pok Fu Lam,28
+Philippines,Bacolod City,28
+Philippines,San Fernando City,28
+Sri Lanka,Ragama,28
+Austria,Oberpullendorf,28
+Bulgaria,Samokov,28
+Greece,Chios,28
+Malaysia,Kota Samarahan,28
+Thailand,Nakhon Pathom,28
+Greece,Elefsina,28
+Ireland,Belfast,28
+Malaysia,Seberang Jaya,28
+Malaysia,Muar town,28
+Colombia,Villavicencio,28
+Belize,Belize City,28
+Serbia,Sremska Mitrovica,28
+Uganda,Jinja,28
+Uganda,Lira,28
+Austria,Mödling,28
+Croatia,Opatija,28
+Tunisia,La Marsa,28
+Norway,Lierskogen,28
+Egypt,Helwan,28
+Egypt,Maadi,28
+Norway,Kristiansund,27
+Sri Lanka,Kandy,27
+Palestinian Territories,Gaza,27
+Tanzania,Morogoro,27
+Chile,Puerto Varas,27
+Burkina Faso,Nouna,27
+Romania,Tg. Mures,27
+Croatia,Bjelovar,27
+Greece,Tripoli,27
+Pakistan,Kasur,27
+Uganda,Mbale,27
+Portugal,Beja,26
+Portugal,S. Mamede Do Coronado,26
+Austria,Amstetten,26
+Tunisia,Manouba,26
+Romania,Otopeni,26
+Puerto Rico,Vega Baja,26
+Greece,Arta,26
+Malawi,Balaka,26
+Greece,Katerini,26
+Greece,Nea Ionia,26
+Chile,Puente Alto,26
+Lithuania,Utena,26
+Iran,Yazd,26
+Ireland,Drogheda,26
+Ireland,Tallaght,26
+Israel,Giv‘atayim,26
+Norway,Bekkestua,26
+Nigeria,Gwagwalada,26
+Mozambique,Beira,26
+Kenya,Kakamega,26
+Ukraine,Vinnitsya,26
+Iran,Zahedan,26
+Egypt,Suez,26
+Palestinian Territories,Nablus,25
+Tanzania,Tanga,25
+Ukraine,Kirovohrad,25
+Saudi Arabia,Khamis Mushait,25
+Egypt,El Fayoum Qesm,25
+Pakistan,Dera Ghazi Khan,25
+Pakistan,Sahiwal,25
+Vietnam,Hochiminh City,25
+Bulgaria,Gotse Delchev,25
+Lesotho,Maseru,25
+Austria,Grieskirchen,25
+Austria,Hallein,25
+Niger,Niamey,25
+Latvia,Jūrmala,25
+Latvia,Adazi,25
+Norway,Nesoddtangen,25
+Switzerland,Biel/Bienne,25
+Puerto Rico,Toa Baja,25
+Puerto Rico,Guayama,25
+Ireland,Letterkenny,25
+Chile,Victoria,25
+Croatia,Sisak,25
+Slovenia,Jesenice,25
+Israel,Poria – Neve Oved,25
+Taiwan,Dalin,25
+Taiwan,"Taipei, Taiwan",25
+Portugal,Alcabideche,24
+Bulgaria,Petrich,24
+Finland,Lohja,24
+Eswatini,Mbabane,24
+Tunisia,Mahdia,24
+Malaysia,"Kota Bharu, Kelantan",24
+Norway,Kløfta,24
+Greece,Heraklio,24
+New Zealand,Upper Hutt,24
+Ethiopia,Awasa,24
+Mauritius,Quatre Bornes,24
+Malta,Msida,24
+Israel,Beersheva,24
+Iraq,Najaf,24
+Macau,Macao,24
+Madagascar,Mananjary,24
+Pakistan,Mansehra,24
+Thailand,Phayao,24
+Luxembourg,Esch-sur-Alzette,23
+Peru,La Victoria,23
+Israel,Ariel,23
+Algeria,Blida,23
+Greece,Glyfada,23
+Greece,Heraklion - Crete,23
+Israel,Sakhnin,23
+Romania,Hunedoara,23
+Philippines,Bulacan,23
+Hong Kong,Central,23
+Philippines,Caloocan,23
+Taiwan,Zhubei,23
+Indonesia,Sukoharjo,23
+Egypt,Port Said,23
+Slovenia,Kranj,23
+Ghana,Navrongo,23
+Lesotho,Mokhotlong,23
+Chile,Puente Alto - Santiago,23
+Nepal,Lalitpur,23
+Malawi,Mangochi,23
+Norway,Tynset,23
+Norway,Lillestrøm,23
+Iran,Rasht,23
+Iran,Bandar Abbas,23
+Austria,Eisenstadt,23
+Austria,Wolfsberg,23
+Switzerland,Villars-sur-Glâne,23
+Colombia,Bogota DC,22
+Philippines,Batangas,22
+Bulgaria,Radnevo,22
+Austria,Baden,22
+Vietnam,Thái Bình,22
+Thailand,Rajathevee,22
+Chile,San Miguel,22
+Saudi Arabia,Tabuk,22
+Norway,Paradis,22
+Austria,Stockerau,22
+Norway,Jessheim,22
+Colombia,Antioquia,22
+Bulgaria,Cherven Bryag,22
+Montenegro,Podgorica,22
+Algeria,Sétif,22
+Botswana,Molepolole,22
+Nigeria,Kaduna,22
+Greece,Karditsa,22
+Greece,Drama,21
+North Macedonia,Bitola,21
+Sri Lanka,Galle,21
+Georgia,Rustavi,21
+Hong Kong,Causeway Bay,21
+Portugal,Barreiro,21
+Latvia,Strenči,21
+Serbia,Sombor,21
+Norway,Nesttun,21
+Iran,Kerman,21
+Philippines,Lipa,21
+The Bahamas,Nassau,21
+Switzerland,Zollikerberg,21
+Nigeria,Zaria,21
+Algeria,Annaba,21
+Ireland,Elm Park,21
+Ireland,Ballinasloe,21
+Eswatini,Manzini,21
+Croatia,Šibenik,20
+Romania,Caracal,20
+Pakistan,Khanewal,20
+Romania,Reşiţa,20
+Cuba,La Habana,20
+Ukraine,Dniepropetrovsk,20
+Gabon,Libreville,20
+Philippines,Metro Manila,20
+Ukraine,Chernivtsy,20
+Malaysia,Kampung Baharu Nilai,20
+Iraq,Hillah,20
+Puerto Rico,Humacao,20
+Guadeloupe,Les Abymes,20
+Egypt,El-Sheikh Zayed City,20
+Norway,Moelv,20
+Norway,Sandnes,20
+Taiwan,Multiple Locations,20
+Latvia,Limbaži,20
+Taiwan,Yongkang District,20
+Bulgaria,Botevgrad,20
+Serbia,Gornja Toponica,20
+Romania,Zalău,20
+Switzerland,Reinach,20
+Switzerland,Morges,20
+Switzerland,Luzerne,20
+Uganda,Gulu,20
+Greece,Goudi,19
+Austria,Oberwart,19
+Lebanon,Byblos,19
+Austria,Neunkirchen,19
+Portugal,Angra do Heroísmo,19
+Morocco,Fes,19
+Iraq,Basra,19
+Chile,Coquimbo,19
+Greece,Peristeri,19
+Greece,Véroia,19
+Pakistan,Sheikhupura,19
+Nigeria,Ilorin,19
+Puerto Rico,Rio Grande,19
+Thailand,Ubonratchathani,19
+Philippines,Ermita,19
+Egypt,Damanhur,19
+Afghanistan,Kabul,19
+Croatia,Virovitica,19
+Hong Kong,Wan Chai,19
+Hong Kong,Hong Kong SAR,19
+Malaysia,Kepala Batas,19
+Barbados,Bridgetown,19
+Colombia,Bogota D.C.,19
+Bolivia,La Paz,19
+Romania,Botoșani,19
+Ukraine,Chernivtsі,19
+United Arab Emirates,Ras al-Khaimah,19
+Taiwan,Tainan County,19
+Taiwan,Niaosong Township,18
+Malaysia,Kangar,18
+Philippines,Bacolod,18
+Austria,Mistelbach,18
+Thailand,Khonkaen,18
+Ireland,Tullamore,18
+Lithuania,Šilutė,18
+Belarus,Lesnoy,18
+Ethiopia,Mek'ele,18
+Switzerland,Schaffhausen,18
+Austria,Thalheim bei Wels,18
+Romania,Galați,18
+Vietnam,Hồ Chí Minh,18
+Chile,San Bernardo,18
+Lebanon,El Chouf,18
+Iraq,Nasiriyah,18
+Nepal,Taulihawā,18
+Taiwan,Zhongzheng Dist.,18
+Malaysia,Sungai Petani,18
+Nigeria,Ikeja,18
+Tunisia,Mégrine,18
+Portugal,Torres Novas,18
+New Zealand,Epsom,18
+New Zealand,"Grafton, Auckland",18
+Peru,Pueblo Libre,17
+Algeria,Tizi Ouzou,17
+Panama,David,17
+Taiwan,Niao Sung Hsiang,17
+Israel,Petah Tikvah,17
+Israel,Bnei Brak,17
+Israel,Petach Tiqva,17
+Tanzania,Zanzibar,17
+Serbia,Kruševac,17
+Finland,OYS,17
+Hong Kong,Kwai Chung,17
+Kazakhstan,Semey,17
+Taiwan,Nantou City,17
+Portugal,Castelo Branco,17
+Egypt,Marsá Maţrūḩ,17
+Romania,Codlea,17
+Croatia,Zabok,17
+Fiji,Suva,17
+Bulgaria,Velingrad,17
+Malaysia,Kuala Pahang,17
+Kenya,Msambweni,17
+Ukraine,Oleksandrivka,17
+Philippines,Muntinlupa,17
+Indonesia,Central Jakarta,17
+Portugal,Creixomil,17
+Thailand,Ratchaburi,17
+Thailand,Samut Sakhon,17
+Bangladesh,Chāndpur,17
+Ireland,Mullingar,17
+Costa Rica,Cartago,17
+Egypt,Kafrelsheikh,17
+Bosnia and Herzegovina,Bihać,17
+Nepal,Kavre,17
+Finland,Jakobstad,17
+Lithuania,Kėdainiai,17
+New Zealand,Havelock North,17
+Malaysia,Sabak Bernam,17
+Ukraine,Khmelnitskiy,17
+Finland,Kajaani,17
+Tanzania,Shinyanga,17
+Taiwan,Neihu Taipei,17
+Romania,Calarasi,16
+Slovenia,Bratislava,16
+Vietnam,Vinh,16
+Singapore,Kent Ridge,16
+Serbia,Šabac,16
+Ethiopia,Harar,16
+Saudi Arabia,Al Madīnah,16
+Egypt,BeniSuef,16
+Egypt,Al Jīzah,16
+Sri Lanka,Nugegoda,16
+Venezuela,Barquisimeto,16
+Switzerland,Nyon,16
+Switzerland,Delémont,16
+Switzerland,Wetzikon,16
+Ireland,Crumlin,16
+Taiwan,Many Locations,16
+Taiwan,Yung Kang City,16
+Taiwan,Kuei Shan Hsiang,16
+Colombia,Cundinamarca,16
+Colombia,Soledad,16
+Tanzania,Ifakara,16
+Romania,Baloteşti,16
+Thailand,Klong Luang,16
+Portugal,Oeiras,16
+Portugal,Figueira da Foz Municipality,16
+Portugal,"Senhora Da Hora, Matosinhos",16
+Portugal,Portalegre,16
+Lebanon,Sidon,16
+Uganda,Kabale,16
+Uganda,Wakiso,16
+Philippines,Cagayan de Oro,16
+Peru,Surco,16
+Panama,La Chorrera,16
+Austria,Ried,16
+Palestinian Territories,Ramallah,16
+Austria,Saint Stefan,16
+Austria,Guessing,16
+Austria,Many Locations,16
+Pakistan,Dhok Gujra,16
+Austria,Multiple Locations,16
+New Zealand,Remuera,16
+New Zealand,Wellington South,16
+North Macedonia,Shtip,16
+Nepal,Pokhara,16
+Burundi,Bujumbura,15
+Austria,Ried im Innkreis,15
+Iran,Tehrān,15
+Tunisia,Ben Arous,15
+Saudi Arabia,Many Locations,15
+Switzerland,Wald,15
+Malaysia,Sarawak Miri,15
+Hong Kong,Sheung Shui,15
+Hong Kong,Hong Kong Island,15
+Hong Kong,Mong Kok,15
+Colombia,Yopal,15
+Colombia,Cúcuta,15
+Taiwan,Tapei,15
+Togo,Lomé,15
+Pakistan,Gujrat,15
+Austria,Senftenberg,15
+Pakistan,Mardan,15
+Slovenia,Nova Gorica,15
+Indonesia,Manado,15
+Costa Rica,Heredia,15
+Slovenia,Sempeter pri Gorici,15
+Switzerland,Brig,15
+Vietnam,Viet Tri,15
+Thailand,Lopburi,15
+Thailand,Ongkharak,15
+Thailand,Nai Muang,15
+Chile,Lo Barnechea,15
+Croatia,Koprivnica,15
+Switzerland,Landquart,15
+Slovenia,Kosice,15
+New Zealand,Milford,15
+Ethiopia,Dessie,14
+New Caledonia,Noumea,14
+Tajikistan,Dushanbe,14
+Austria,Vienna (Wien),14
+Austria,Bludenz,14
+New Zealand,Takapuna Auckland,14
+Slovenia,Ptuj,14
+Mozambique,Nampula,14
+Chile,Chile,14
+Sri Lanka,Jaffna,14
+Peru,Jesús María,14
+Malaysia,Perai,14
+Malaysia,Melaka Tengah,14
+Puerto Rico,Santa Isabel,14
+Romania,Bistriţa,14
+Nepal,Biratnagar,14
+Philippines,Tarlac City,14
+Ukraine,Khmelnytsky,14
+Uganda,Kalisizo,14
+Zambia,Choma,14
+Indonesia,Bantul,14
+Tanzania,Chake Chake,14
+Pakistan,Matiari,14
+Belarus,Lyasny,14
+Mauritius,Phoenix,14
+Pakistan,Jāmshoro,14
+Bulgaria,Lukovit,14
+Colombia,Neiva,14
+Malaysia,Bandar Tun Razak,14
+Austria,Schwaz,14
+Israel,Ness Ziona,14
+Israel,Ofakim,14
+Syria,Hama,14
+Latvia,Krāslava,14
+Democratic Republic of the Congo,Kimpese,14
+Democratic Republic of the Congo,Bukavu,14
+Taiwan,Miaoli,14
+Trinidad and Tobago,Saint Augustine,14
+Georgia,Marneuli,14
+Egypt,Luxor,14
+Nigeria,Jos,14
+Kenya,Kiambu,14
+Egypt,Beheira,14
+Egypt,Egypt,14
+Saudi Arabia,Najran,14
+Puerto Rico,Yabucoa,14
+Nigeria,Yaba,14
+Romania,Piatra Neamţ,13
+Egypt,Shebin El-Kom,13
+Saudi Arabia,Sakakah,13
+Nicaragua,León,13
+Chile,La Florida,13
+Finland,Hus,13
+Ireland,Gorey,13
+Thailand,Changwat Sara Buri,13
+Thailand,Muang District,13
+Romania,Mangalia,13
+Chile,Ñuñoa,13
+Lebanon,Baabda,13
+Cambodia,Siem Reap,13
+Portugal,Tomar,13
+Latvia,Baldone,13
+Puerto Rico,Aibonito,13
+Puerto Rico,San German,13
+Kenya,Busia,13
+Libya,Tripoli,13
+Peru,Puno,13
+Ukraine,Vinnitsia,13
+Iraq,Duhok,13
+Taiwan,Niaosong,13
+Georgia,Telavi,13
+Cameroon,Bafoussam,13
+Estonia,Talinn,13
+Estonia,Rakvere,13
+Saudi Arabia,Al Ahsa,13
+Egypt,Cairo Governorate,13
+Austria,Gänserndorf,13
+Philippines,Cavite City,13
+Colombia,Multiple Locations,13
+Taiwan,Kweishan,13
+Bulgaria,Tserova Koria,13
+Bangladesh,Rangpur City,13
+Philippines,Laguna,13
+Colombia,Envigado,13
+Egypt,Multiple Locations,13
+Malaysia,Seri Kembangan,13
+Ireland,"Tallaght, Dublin",13
+Slovenia,Kamnik,13
+Ukraine,Yalta,13
+Saudi Arabia,Dhahran,13
+Romania,Onești,13
+Israel,Petach Tiqwa,13
+Kenya,Bondo,12
+Ukraine,Kirovograd,12
+Mali,Nara,12
+Romania,Comuna Floresti,12
+Hong Kong,Wong Tai Sin,12
+Colombia,Guarne,12
+Israel,Many Locations,12
+Israel,Kiryat Shmona,12
+Israel,Sefad,12
+Zimbabwe,Bulawayo,12
+Kazakhstan,Many Locations,12
+Colombia,San Gil,12
+Colombia,Many Locations,12
+Colombia,Medellin-Antioquia,12
+Israel,Lod,12
+Croatia,Vinkovci,12
+Nigeria,Kwali,12
+Nigeria,Abeokuta,12
+Nigeria,Owo,12
+Nigeria,Calabar,12
+Kenya,Machakos,12
+Kenya,Mbita,12
+Kenya,Ahero,12
+Kenya,Rongo,12
+Slovenia,Many Locations,12
+Slovenia,Topolšica,12
+Cameroon,Bamenda,12
+Chile,Peñalolén,12
+Ireland,Mallow,12
+Ireland,Kilkenny,12
+Thailand,Klongluang,12
+Thailand,Si Sa Ket,12
+Thailand,Lak Si,12
+Thailand,Tak,12
+Republic of the Congo,Kinshasa,12
+Puerto Rico,Aguadilla,12
+Georgia,Zugdidi,12
+Taiwan,Taitung,12
+Cyprus,Kyrenia,12
+Portugal,Bragança,12
+Portugal,Barcelos,12
+Rwanda,Huye,12
+Finland,Porvoo,12
+Finland,Kemi,12
+Finland,Riihimäki,12
+Lebanon,Hamra,12
+Lebanon,Many Locations,12
+Finland,Salo,12
+Singapore,Many Locations,12
+Serbia,Čačak,12
+Ghana,Agogo,12
+Jordan,Zarqa,12
+Indonesia,Timika,12
+Pakistan,Swāt,12
+Indonesia,Bogor,12
+Indonesia,Banda Aceh,12
+Dominican Republic,La Romana,12
+Tanzania,Dodoma,12
+Palestinian Territories,Bethlehem,12
+Malta,Floriana,12
+Palestinian Territories,East Jerusalem,12
+Palestinian Territories,Hebron,12
+Philippines,Silang,12
+Romania,Romania,12
+Bolivia,Santa Cruz de la Sierra,12
+Egypt,Shebin Elkom,12
+Egypt,Sadat,12
+Egypt,Dakahlia,12
+Egypt,Menoufia,12
+Estonia,Saku,12
+Antigua and Barbuda,St John's,12
+Colombia,Florida Blanca,11
+Luxembourg,Strassen,11
+Thailand,Nakhon Si Thammarat,11
+Papua New Guinea,Madang,11
+Belarus,Babruysk,11
+Ukraine,Khodosovka,11
+New Zealand,Paraparaumu,11
+Indonesia,Bekasi,11
+Indonesia,Many Locations,11
+Ukraine,Stepanovka,11
+Egypt,Menoufiya,11
+Egypt,Badr,11
+Thailand,Thailand,11
+Pakistan,Jhang,11
+Egypt,Al Minyā,11
+Costa Rica,San Pedro,11
+New Zealand,New Lynn,11
+Jordan,Many Locations,11
+Zambia,Livingstone,11
+Guadeloupe,Basse-Terre,11
+Portugal,Many Locations,11
+Morocco,Salé,11
+Thailand,Banphaeo,11
+Cambodia,Battambang,11
+Thailand,Amphoe Mueang,11
+Thailand,Phayathai,11
+Reunion,Saint-Paul,11
+Vietnam,Thai Nguyen,11
+Croatia,Grad Zagreb,11
+Bangladesh,Cox’s Bāzār,11
+New Zealand,Christchurch Central,11
+Croatia,Vukovar,11
+Peru,Chorrillos,11
+Nigeria,Maiduguri,11
+Colombia,Santa Marta,11
+Chile,Reñaca,11
+Nepal,Pyūthān,11
+Kuwait,Safat,11
+Iran,Gorgan,11
+Côte d’Ivoire,Bouaké,11
+Sri Lanka,Kurunegala,11
+Nicaragua,Managua,11
+Bahrain,Al Muharraq,11
+Israel,Beer-Yaakov,11
+Central African Republic,Bangui,11
+Colombia,Santander,11
+Serbia and Montenegro,Novi Sad,11
+New Zealand,"Newtown, Wellington",11
+Hong Kong,"Shatin, N.T.",11
+Serbia,Smederevo,11
+Cyprus,Stróvolos,11
+Algeria,Sidi Bel Abbes,11
+Bulgaria,Tsarev Brod,11
+Bangladesh,Rajshahi,11
+United Arab Emirates,Many Locations,11
+Philippines,Tacloban City,11
+Philippines,Paranaque City,11
+Slovenia,Multiple Locations,10
+Chile,Iquique,10
+Ghana,Legon,10
+Ghana,Cape Coast,10
+Mozambique,Dondo,10
+Lesotho,Berea,10
+Colombia,Aguazul,10
+Ecuador,Portoviejo,10
+Cameroon,Buea,10
+Philippines,Dagupan,10
+Croatia,Požega,10
+Finland,Heinola,10
+Finland,Ekenäs,10
+Hong Kong,Wong Chuk Hang,10
+Philippines,Alabang,10
+Zimbabwe,Beitbridge,10
+Nigeria,Makurdi,10
+Philippines,Many Locations,10
+Colombia,Santiago de Cali,10
+Colombia,Bogota D.C,10
+Philippines,Laoag,10
+Ecuador,Samborondón,10
+Hong Kong,Kowloon Bay,10
+Iraq,Mosul,10
+Serbia and Montenegro,Nis,10
+Philippines,Pampanga,10
+Israel,Kiryat Bialik,10
+New Zealand,Greenlane,10
+Iraq,Ramadi,10
+Suriname,Paramaribo,10
+Colombia,"Bogota, D.C.",10
+New Zealand,Papamoa,10
+Dominican Republic,San Cristobal,10
+Slovenia,Litija,10
+Tanzania,Sengerema,10
+New Zealand,"Takapuna, Auckland",10
+Pakistan,Malakand,10
+Pakistan,Many Locations,10
+Nigeria,Bwari,10
+Liechtenstein,Schaan,10
+Peru,La Libertad,10
+Uganda,Fort Portal,10
+French Guiana,Saint-Laurent-du-Maroni,10
+Bosnia and Herzegovina,Foca,10
+New Zealand,Waikanae,10
+United Arab Emirates,Umm Al Quwain City,10
+New Zealand,Ebdentown,10
+Iran,Kermanshah,10
+Zimbabwe,Mberengwa,10
+Cambodia,Pailin,10
+Lithuania,Palanga,10
+Saudi Arabia,Eastern Region,10
+Egypt,Many Locations,10
+Cambodia,Takeo,10
+Puerto Rico,Aguas Buenas,10
+Egypt,Heliopolis,10
+Tanzania,Arusha,10
+Tanzania,Iringa,10
+Saudi Arabia,Al Majma'ah,10
+Iceland,Akureyri,10
+North Macedonia,Tetovo,10
+Croatia,Ivanić-Grad,10
+Nepal,Rolpa,10
+Slovenia,Ankaran,10
+Colombia,Baranquilla,10
+Peru,San Juán de Miraflores,10
+Democratic Republic of the Congo,Goma,10
+Bolivia,Tarija,10
+Peru,Cercado,10
+Saudi Arabia,Riyāḑ,9
+Kenya,Kombewa,9
+North Macedonia,Struga,9
+Trinidad and Tobago,Port of Spain,9
+Morocco,Oujda,9
+Uzbekistan,Samarkand,9
+Ghana,Hohoe,9
+Peru,Concepción,9
+Nigeria,Abaji,9
+Croatia,Many Locations,9
+Latvia,R?ga,9
+New Zealand,Pukekohe,9
+New Zealand,Birkenhead,9
+New Zealand,Hamilton West,9
+New Zealand,Newtown Wellington NZ,9
+Peru,Chancay,9
+Costa Rica,Escazú,9
+Rwanda,Butare,9
+Costa Rica,Santa Ana,9
+Lebanon,Jounieh,9
+Nigeria,Sokoto,9
+Faroe Islands,Tórshavn,9
+Iran,Karaj,9
+Colombia,Espinal,9
+Serbia,New Belgrade,9
+Serbia,Kamenica,9
+Serbia,Knez-Selo,9
+Burkina Faso,Banfora,9
+Kazakhstan,Oskemen,9
+Bangladesh,Comilla,9
+Honduras,Roatán,9
+Honduras,Santa Rosa de Copán,9
+Senegal,Saint-Louis,9
+Colombia,Colombia,9
+Hong Kong,Sham Shui Po,9
+Indonesia,Pekanbaru,9
+Hong Kong,Tseung Kwan O,9
+Hong Kong,Sai Ying Pun,9
+Hong Kong,Aberdeen,9
+Botswana,Francistown,9
+Pakistan,Chakwal,9
+Hong Kong,Sheung Wan,9
+Uganda,Rakai,9
+Pakistan,Muzaffargarh,9
+Pakistan,Nowshera,9
+Pakistan,Daska,9
+Pakistan,Mānsehra,9
+Saudi Arabia,Multiple Locations,9
+Nigeria,Kuje,9
+Nigeria,Sagamu,9
+Bosnia and Herzegovina,Gradiska,9
+Bosnia and Herzegovina,Many Locations,9
+Zambia,Luanshya,9
+Zambia,Nchelenge,9
+Panama,Chiriquí,9
+Philippines,Puerto Princesa City,9
+Philippines,Tagbilaran City,9
+Bolivia,Santa Cruz,9
+Ethiopia,Dire Dawa,9
+Kuwait,Hawalli,9
+Ireland,Tralee,9
+Andorra,Les Escaldes,9
+Mozambique,Chokwé,9
+Mozambique,Nhamatanda,9
+Cameroon,Limbe,9
+Puerto Rico,Cayey,9
+Slovenia,Velenje,9
+Chile,Providencia / Santiago,9
+Chile,Los Ángeles,9
+Philippines,"Dasmariñas, Cavite",8
+Philippines,Manadaluyong City,8
+Latvia,Bauska,8
+Kenya,Nakuru,8
+Malawi,Liwonde,8
+Indonesia,Bali,8
+Namibia,Windhoek,8
+Georgia,Gori,8
+Nigeria,Idi-Araba,8
+Nigeria,Ogbomoso,8
+Paraguay,Coronel Oviedo,8
+Zambia,Kalomo,8
+Hong Kong,Yau Ma Tei,8
+Saudi Arabia,Jubail,8
+Saudi Arabia,Al-Ahsa,8
+Hong Kong,Jordan,8
+Lesotho,Teyateyaneng,8
+Senegal,Guédiawaye,8
+Estonia,Viljandimaa,8
+Vietnam,Bình Phước,8
+The Gambia,Basse Santa Su,8
+Kazakhstan,Taraz,8
+Tunisia,El Kef,8
+Zambia,Chingola,8
+Sri Lanka,Negombo,8
+Sri Lanka,Anuradhapura,8
+Nigeria,Ondo,8
+Cuba,Vedado,8
+Iran,Urmia,8
+Costa Rica,Liberia,8
+Slovenia,Sežana,8
+Costa Rica,Alajuela,8
+Slovenia,Brežice,8
+Zambia,Chirundu,8
+Peru,El Agustino,8
+Chile,Arica,8
+Algeria,Batna City,8
+Peru,Cuzco,8
+Peru,Lima Lima,8
+New Zealand,Otago,8
+New Zealand,Mount Cook,8
+Greenland,Nuuk,8
+Finland,Harjavalta,8
+New Zealand,Grafton / Auckland,8
+Kenya,Kitale,8
+Pakistan,Sukkur,8
+New Zealand,Silverdale,8
+Pakistan,Mirpur,8
+El Salvador,Santa Tecla,8
+Lithuania,Jonava,8
+Nigeria,Umuahia,8
+Jamaica,Mona,8
+Jordan,Ar Ramtha,8
+Palestinian Territories,Jenin,8
+New Zealand,Newton,8
+Bosnia and Herzegovina,Tešanj,8
+Cameroon,Dschang,8
+New Zealand,"Otahuhu, Auckland",8
+Uganda,Mukono,8
+Nigeria,Ilela,8
+Tajikistan,Khujand,8
+New Zealand,North Shore,8
+Nepal,Bhaktapur,8
+Nepal,Birgunj,8
+Philippines,Tondo,8
+Philippines,Valenzuela,8
+Colombia,Popayán,7
+Chile,Providencia Santiago,7
+Chile,"Providencia, Santiago de Chile",7
+Chile,Region Metropolitana,7
+Chile,Araucania,7
+Chile,Conchalí,7
+Colombia,Acacías,7
+Costa Rica,Guadalupe,7
+Tanzania,Pemba,7
+Tanzania,Muheza,7
+Tanzania,Kaliua,7
+Nigeria,Benin City,7
+Croatia,Petrinja,7
+Nigeria,Gombe,7
+Kenya,Kisii,7
+Kenya,Meru,7
+Ireland,Dooradoyle,7
+Ireland,Co. Wexford,7
+Ireland,Castlebar,7
+Kuwait,Many Locations,7
+Kuwait,Al Ahmadi,7
+Republic of the Congo,Brazzaville,7
+Puerto Rico,Las Piedras,7
+Puerto Rico,Coto Laurel,7
+Puerto Rico,Fajardo,7
+Puerto Rico,Levittown,7
+Vietnam,Thanh Sơn,7
+Iraq,Kirkuk,7
+Afghanistan,Jalalabad,7
+Cyprus,Égkomi,7
+Cyprus,Lefka,7
+Latvia,Madona,7
+Nepal,Dāng,7
+Democratic Republic of the Congo,Masi-Manimba,7
+Iran,Ardabil,7
+Iran,Birjand,7
+Tunisia,Bab Saadoun,7
+Tunisia,Montfleury,7
+Tunisia,Tunisia,7
+Vietnam,Hà Nam,7
+Venezuela,Many Locations,7
+Lesotho,Mafeteng,7
+Indonesia,Sumedang,7
+Indonesia,Klaten,7
+Uganda,Gombe,7
+Uganda,Kabwohe,7
+Uganda,Hoima,7
+Lithuania,Tauragė,7
+Uganda,Kitgum,7
+Uganda,Ntungamo,7
+Sri Lanka,Kalubowila,7
+Sri Lanka,Peradeniya,7
+Sri Lanka,Dehiwala,7
+Peru,Huacho,7
+Peru,Lince,7
+Peru,San Juan de Miraflores,7
+Peru,"La Victoria, Lima",7
+Ethiopia,Adama,7
+Ethiopia,Debre Berhan,7
+Benin,Allada,7
+Benin,Abomey-Calavi,7
+United Arab Emirates,Fujairah,7
+Hong Kong,Many Locations,7
+Hong Kong,Happy Valley,7
+Hong Kong,Kowloon City,7
+Hong Kong,Ho Man Tin,7
+Hong Kong,Tsuen Wan,7
+Bangladesh,Mymensingh,7
+Bahrain,Many Locations,7
+Papua New Guinea,Goroka,7
+Malta,Valletta,7
+Pakistan,"Lahore, Punjab",7
+Pakistan,Toba Tek Singh,7
+Pakistan,Chakdara,7
+Pakistan,Dadu,7
+Pakistan,Muzaffarabad,7
+Pakistan,Swat,7
+Saudi Arabia,Al Qaţīf,7
+Saudi Arabia,Ar Rass,7
+Serbia,Vojvodina,7
+Serbia and Montenegro,Sremska Kamenica,7
+Serbia and Montenegro,Kragujevac,7
+Serbia and Montenegro,Niska Banja,7
+Sierra Leone,Pujehun,7
+Singapore,Novena,7
+Niger,Mirriah,7
+Singapore,Multiple Locations,7
+New Zealand,Grafton Auckland,7
+New Zealand,Waikato,7
+New Zealand,Nawton,7
+Guatemala,Tecpán Guatemala,7
+Finland,Kuusankoski,7
+Finland,Many Locations,7
+Zimbabwe,Marondera,7
+French Polynesia,Papeete,7
+Mozambique,Inhambane,7
+Mozambique,Chimoio,7
+North Macedonia,Many Locations,7
+Slovenia,Ormoz,7
+Slovenia,Sevnica,7
+Slovenia,Banská Bystrica,7
+Slovenia,Kočevje,7
+Slovenia,Trbovlje,7
+Colombia,Atlántico,7
+Colombia,Girardot,7
+Pakistan,Dera Ismāīl Khān,6
+American Samoa,Pago Pago,6
+Togo,Dapaong,6
+Tanzania,Njombe,6
+Bolivia,Sucre,6
+Tanzania,Haydom,6
+Colombia,Bogotá D.C.,6
+Nigeria,Uyo,6
+Luxembourg,Multiple Locations,6
+Syria,Homs,6
+Papua New Guinea,Londolovit,6
+Zimbabwe,Zaka,6
+French Polynesia,Pirae,6
+Nigeria,Akure,6
+Vietnam,Qui Nhon,6
+Vietnam,Nha Trang,6
+Vietnam,Nam Định,6
+Vietnam,Ninh Bình,6
+Niger,Maradi,6
+Niger,Madarounfa,6
+Lesotho,Hlotse,6
+Vietnam,Bien Hoa,6
+Vietnam,Ca Mau,6
+Vietnam,Hòa Bình,6
+Puerto Rico,Orocovis,6
+Puerto Rico,Las Lomas,6
+Vietnam,Rach Gia,6
+Slovenia,Zilina,6
+Iran,Sanandaj,6
+Uganda,Nakaseke,6
+Jamaica,Montego Bay,6
+Paraguay,San Lorenzo,6
+Sudan,Doka,6
+Lithuania,Ukmerge,6
+Ecuador,Atahualpa,6
+Mayotte,Mamoudzou,6
+Chile,Pudahuel,6
+Uganda,Iganga,6
+Nepal,Maharajgunj,6
+Martinique,Le Lamentin,6
+Slovenia,Dunajská Streda,6
+Kuwait,As Sālimīyah,6
+Kuwait,Al Farwaniyah,6
+Cameroon,Obala,6
+Venezuela,Puerto Ordaz and San Felix,6
+Guatemala,Multiple Cities,6
+Ireland,Manorhamilton,6
+Ireland,Wexford,6
+Ireland,Enniscorthy,6
+Guatemala,Antigua Guatemala,6
+Nigeria,Port Harcourt,6
+Iran,Zanjan,6
+Iran,Hamadan,6
+Venezuela,Porlamar,6
+Kenya,Bungoma,6
+Kenya,Bomet,6
+Burkina Faso,Houndé,6
+Dominican Republic,"Santo Domingo, Distrito Nacional",6
+Democratic Republic of the Congo,Boende,6
+Moldova,Many Locations,6
+Democratic Republic of the Congo,Rethy,6
+Democratic Republic of the Congo,Mbuji-Mayi,6
+Albania,Durrës,6
+Costa Rica,Desamparados,6
+Finland,Hanko,6
+North Macedonia,Strumica,6
+North Macedonia,Prilep,6
+Chile,San Ramón,6
+Saint Kitts and Nevis,Basseterre,6
+Uganda,Luwero,6
+Rwanda,Rwinkwavu,6
+Chile,San Antonio,6
+Rwanda,Butaro,6
+Rwanda,Kamonyi,6
+Bangladesh,Gaibandha,6
+Cambodia,Anlong Veaeng,6
+Bangladesh,Bāndarban,6
+Bangladesh,Jamalpur,6
+Bangladesh,Matlab,6
+Cambodia,Kampong Cham,6
+Cambodia,Pursat,6
+Angola,Luanda,6
+Hong Kong,"Tuen Mun, New Territories",6
+Hong Kong,"Shatin, NT",6
+United Arab Emirates,Multiple Locations,6
+Latvia,Cēsis,6
+Benin,Natitingou,6
+Finland,Kangasala,6
+Nepal,Nepalgunj,6
+Dominican Republic,Santo Domingo Oeste,6
+Finland,Raisio,6
+Ethiopia,Felege Neway,6
+Cyprus,Larnaca,6
+Ethiopia,Hosa’ina,6
+Oman,Khoudh,6
+Oman,Sohar,6
+Peru,Breña,6
+Peru,Juliaca,6
+Peru,Multiple Cities,6
+Serbia,Ćuprija,6
+Finland,Jämsä,6
+Mali,Kalifabougou,6
+Finland,Savonlinna,6
+Finland,Varkaus,6
+Serbia,Nova Sad,6
+Nigeria,Oghara,6
+Pakistan,"Karachi, Sindh",6
+Indonesia,Jakarta Timur,6
+Indonesia,Banjarmasin,6
+Malawi,Salima,6
+Algeria,Tipasa,6
+Indonesia,Jayapura,6
+Ireland,County Limerick,5
+Ireland,James Street,5
+Ireland,Mayo,5
+Kenya,Makindu,5
+Kenya,Suba,5
+Ireland,New Ross,5
+Ireland,Rathgar,5
+Ireland,Abbotstown,5
+Ireland,Birr,5
+Ireland,Co. Cork,5
+Ireland,Carlow,5
+Ireland,Donegal,5
+North Macedonia,Ohrid,5
+North Macedonia,Veles,5
+Ireland,"Wilton, Cork",5
+Uzbekistan,Andijan,5
+Croatia,Lovran,5
+Tanzania,Kongwa,5
+Nigeria,Surulere,5
+Nigeria,Mbalano,5
+Bangladesh,Dinajpur,5
+Belarus,Hrodna,5
+United Arab Emirates,Alain,5
+Hong Kong,Yuen Long,5
+Benin,Porto-Novo,5
+Benin,Parakou,5
+Hong Kong,Sai Kung,5
+Hong Kong,Tsim Sha Tsui,5
+Ethiopia,Butajīra,5
+Estonia,Haapsalu,5
+Nepal,Ki̇̄rtipur,5
+Peru,San Juan de Lurigancho,5
+Peru,Cayma,5
+Mali,Torodo,5
+Mali,Sotouba,5
+Ethiopia,Bishoftu,5
+Peru,Barranco,5
+Peru,Lambayeque,5
+Nigeria,Dutse,5
+Estonia,Haabneeme,5
+Estonia,Viljandi County,5
+Estonia,Mustamäe,5
+Ecuador,Manta,5
+Nepal,Nuwakot,5
+Luxembourg,Niedercorn,5
+Nigeria,Irrua,5
+Panama,Punta Pacifica Panama City Panama,5
+Nepal,Bardiya,5
+Sudan,Kassala,5
+Bosnia and Herzegovina,Prijedor,5
+Bosnia and Herzegovina,Trebinje,5
+Bosnia and Herzegovina,Bijeljina,5
+Uganda,Mityana,5
+Uganda,Kasese,5
+Uganda,Arua,5
+Malta,Birkirkara,5
+Uganda,Mayuge,5
+Uganda,Bushenyi,5
+Tanzania,Korogwe,5
+Tanzania,Sanya Juu,5
+Chile,Multiple Cities,5
+Chile,Quinta Normal,5
+Lithuania,Klaipedos,5
+Lithuania,Vilnius Lt,5
+Dominican Republic,Salvaleón de Higüey,5
+Dominican Republic,Santo Domingo Este,5
+Nepal,Rukum East,5
+Brunei,Bandar Seri Begawan,5
+Indonesia,Solo,5
+Indonesia,Mataram,5
+Indonesia,Badung,5
+Indonesia,Multiple Locations,5
+Indonesia,Purwokerto,5
+Ghana,Dodowa,5
+Lesotho,Mohale's Hoek,5
+Saudi Arabia,Al Mubarraz,5
+Saudi Arabia,Arar,5
+Indonesia,Batang,5
+Indonesia,Bandar Lampung,5
+Venezuela,Mérida,5
+Venezuela,Barcelona,5
+Senegal,Niakhar,5
+Vietnam,Phú Thọ,5
+Tunisia,Sahloul,5
+Côte d’Ivoire,Azaguié,5
+Guinea,Dubréka,5
+Serbia,Kraljevo,5
+Serbia,Kladovo,5
+Serbia,Gornji Matejevac,5
+Tunisia,Bizerte,5
+Tunisia,Bab Sâadoun Tunis,5
+Côte d’Ivoire,Taabo,5
+Serbia and Montenegro,Zemun,5
+Sierra Leone,Bo,5
+Democratic Republic of the Congo,Kenge,5
+Sierra Leone,Makeni,5
+Democratic Republic of the Congo,Lubumbashi,5
+Kazakhstan,Multiple Locations,5
+Kazakhstan,Pavlodar,5
+Ghana,Ho,5
+Democratic Republic of the Congo,Bagata,5
+Jordan,Jerash,5
+Ghana,Tema,5
+Singapore,Bukit Merah,5
+Lebanon,Multiple Locations,5
+Lebanon,Lebanon - Beirut,5
+Lebanon,Nabatieh,5
+Lebanon,Zghartā,5
+Guatemala,Guatemala Ciudad,5
+Guatemala,Nivel Guatemala,5
+Costa Rica,Uruca,5
+Iran,Qom,5
+Iran,Arak,5
+Iran,Bojnourd,5
+Costa Rica,Costa Rica,5
+Rwanda,Nyamasheke,5
+Cyprus,Mórfou,5
+Oman,Seeb,5
+Cambodia,Kampong Thom,5
+Finland,Ylitornio,5
+Zimbabwe,Goromonzi,5
+Vietnam,Mỹ Tho,5
+Finland,Imatra,5
+Guadeloupe,Saint-Claude,5
+Vietnam,Đông Nãi,5
+Vietnam,Many Locations,5
+Morocco,Berkane,5
+Finland,Nurmijärvi,5
+Finland,HUS Helsinki,5
+Finland,Kellokoski,5
+Iraq,Baqubah,5
+Laos,Kasy District,5
+French Guiana,Kourou,5
+Laos,Savannakhet,5
+Georgia,Zestaponi,5
+Zimbabwe,Milton Park,5
+Slovenia,Domžale,5
+Slovenia,Rogaška Slatina,5
+Puerto Rico,Yauco,5
+Puerto Rico,Anasco,5
+Slovenia,Bled,5
+Slovenia,Žalec,5
+Slovenia,Ravne na Koroskem,5
+Puerto Rico,Canovanas,5
+Puerto Rico,Ponce Pr,5
+Qatar,Many Locations,5
+Reunion,Sainte-Clotilde,5
+Ghana,Nsawam,5
+Mozambique,Manica,5
+Mozambique,Mopeia,5
+Slovenia,Grosuplje,5
+Cameroon,Garoua,5
+Vietnam,Yên Bái,5
+Tanzania,Geita,4
+Albania,Elbasan,4
+Albania,Shkoder,4
+Algeria,Laghouat,4
+Algeria,Bordj Bou Arreridj,4
+Algeria,Multiple Locations,4
+Armenia,Gyumri,4
+Bahrain,Bahrain,4
+Bangladesh,Barishal,4
+Bangladesh,Tangail,4
+Bangladesh,Bogura,4
+Bangladesh,Kishoreganj,4
+Bhutan,Phuentsholing,4
+Bhutan,Geylegphug,4
+Bolivia,Jorochito,4
+Bolivia,Palos Blancos,4
+Bosnia and Herzegovina,Doboj,4
+Botswana,Palapye,4
+Botswana,Mochudi,4
+Brunei,Brunei,4
+Burkina Faso,Karangasso-Vigué,4
+Burkina Faso,Boromo,4
+Burkina Faso,Sabou,4
+Burma,Mandalay,4
+Cambodia,Kampong Speu,4
+Cambodia,Kampong Chhnang,4
+Cambodia,Batheay,4
+Cambodia,Stung Treng,4
+Cambodia,Kratie,4
+Cameroon,Bafia,4
+Chile,Chillan,4
+Chile,Santaigo,4
+Croatia,Crikvenica,4
+Croatia,Dubrava,4
+Croatia,Krapina,4
+Croatia,Samobor,4
+Croatia,Senj,4
+Croatia,HRV,4
+Croatia,Popovača,4
+Democratic Republic of the Congo,Tunda,4
+Democratic Republic of the Congo,Bandundu Province,4
+Ecuador,Esmeraldas,4
+Ecuador,Ambato,4
+Estonia,Tatari,4
+Estonia,Narva,4
+Eswatini,Siteki,4
+Ethiopia,Ābderafī,4
+Ethiopia,Debre Tabor,4
+Ethiopia,Āsela,4
+Ethiopia,Ādama,4
+Ethiopia,Lode Hitosa,4
+Georgia,Gurjaani,4
+Ghana,Koforidua,4
+Grenada,Saint George's,4
+Guatemala,Chimaltenango,4
+Guatemala,Salcajá,4
+Guatemala,Ciudad,4
+Guinea-Bissau,Apartado 861,4
+Guyana,Georgetown,4
+Haiti,Cap-Haïtien,4
+Haiti,Bicentenaire,4
+Honduras,Comayagua,4
+Honduras,Cortés,4
+Hong Kong,High West,4
+Hong Kong,North Point,4
+Hong Kong,Multiple Locations,4
+Hong Kong,Tin Shui Wai,4
+Indonesia,Kupang,4
+Indonesia,Bangli,4
+Indonesia,Demak,4
+Indonesia,East Jakarta,4
+Indonesia,Pontianak,4
+Indonesia,Jember,4
+Indonesia,Mimika,4
+Indonesia,Maumere,4
+Indonesia,Brebes,4
+Iran,Semnan,4
+Ireland,Cavan,4
+Ireland,Blackpool,4
+Ireland,Blanchardstown,4
+Ireland,Carrigtohill,4
+Ireland,Multiple Locations,4
+Ireland,Co Galway,4
+Ireland,Tipperary,4
+Jersey,Saint Helier,4
+Jordan,Karak,4
+Jordan,Salt,4
+Jordan,Jordan,4
+Kazakhstan,Kyzylorda,4
+Kazakhstan,Turkestan,4
+Kazakhstan,Oral,4
+Kazakhstan,Kostanay,4
+Kenya,Malindi,4
+Kenya,Nanyuki,4
+Kenya,Nyatike,4
+Kenya,Nyeri,4
+Kenya,Kwale,4
+Kenya,Ambira,4
+Kenya,Burnt Forest,4
+Kenya,Kijabe,4
+Kenya,Kisian,4
+Kuwait,Ash Shuwaykh,4
+Laos,Luang Prabang,4
+Latvia,Multiple Locations,4
+Latvia,Saldus,4
+Latvia,Preiļi,4
+Lebanon,Lebanon,4
+Lebanon,Metn,4
+Lebanon,Ajaltoun,4
+Liberia,Kakata,4
+Lithuania,Many Locations,4
+Macau,Taipa,4
+Madagascar,Toamasina,4
+Malawi,Mchinji,4
+Malawi,Chikwawa,4
+Malawi,Phalombe,4
+Malawi,Chilumba,4
+Malawi,Ntcheu,4
+Malawi,Mzuzu,4
+Malawi,Mulanje,4
+Mali,Wolossébougou,4
+Mali,Faladié,4
+Mali,Sikasso,4
+Mauritius,Port Louis,4
+Mauritius,Réduit,4
+Moldova,Chishinau,4
+Montenegro,Nikšić,4
+Mozambique,Magude,4
+Mozambique,Bela Vista,4
+Mozambique,Búzi,4
+Mozambique,Quelimane,4
+Nepal,Tānsen,4
+Nepal,Hariaun,4
+Nepal,Mahārājgañj,4
+Nepal,Butwal,4
+Nepal,Dhangadi,4
+Nigeria,Shagari,4
+Nigeria,Ikwo,4
+Nigeria,Yenagoa,4
+Oman,Many Locations,4
+Palestinian Territories,Abū Dīs,4
+Panama,Zona,4
+Panama,Cuidad de Panama,4
+Papua New Guinea,Port Moresby,4
+Papua New Guinea,Kokopo,4
+Peru,Santa Beatriz,4
+Peru,La Molina,4
+Puerto Rico,Cabo Rojo,4
+Puerto Rico,Loiza,4
+Puerto Rico,Barrio Sabana,4
+Puerto Rico,Salinas,4
+Puerto Rico,Villa Fontana,4
+Republic of the Congo,Bukavu,4
+Reunion,Réunion,4
+Rwanda,Ruhengeri,4
+Saudi Arabia,Yanbu,4
+Senegal,Ziguinchor,4
+Senegal,Mbour,4
+Senegal,Thiès,4
+Serbia,Novisad,4
+Serbia,Vrbas,4
+Serbia,Vranje,4
+Serbia,Bor,4
+Serbia,Sremska,4
+Serbia,Pristina,4
+Sierra Leone,Kambia,4
+Singapore,Outram Road,4
+Slovenia,Nitra,4
+Slovenia,Lu?enec,4
+Slovenia,Brezno,4
+Slovenia,Begunje na Gorenjskem,4
+Slovenia,Bardejov,4
+Slovenia,Cerknica,4
+Slovenia,Zvolen,4
+Slovenia,Zagorje,4
+Slovenia,Vrhnika,4
+Slovenia,Trnava,4
+Slovenia,Tren?ín,4
+Slovenia,Trebnje,4
+South Sudan,Juba,4
+Sudan,Omdurman,4
+Sudan,Wad Medani,4
+Tanzania,Rufiji,4
+The Gambia,Keneba,4
+The Gambia,Farafenni,4
+Trinidad and Tobago,San Fernando,4
+Tunisia,Kairouan,4
+Tunisia,Boulifa,4
+Uganda,Kawempe,4
+Uganda,Lyantonde,4
+Uganda,Moroto,4
+Uganda,Kayunga,4
+Uganda,Kiryandongo,4
+Uganda,Isingiro,4
+Uganda,Kanungu,4
+Uganda,Amudat,4
+Uganda,Kalangala,4
+United Arab Emirates,Abu Dhabhi,4
+United Arab Emirates,Al Ain Abu Dhabi,4
+United Arab Emirates,SEHA,4
+United Arab Emirates,Al Jurf,4
+Uzbekistan,Nukus,4
+Uzbekistan,Bukhara,4
+Venezuela,Cumaná,4
+Venezuela,Miranda,4
+Vietnam,Long An,4
+Vietnam,Bac Ninh,4
+Vietnam,Vĩnh Long,4
+Vietnam,Vĩnh Phúc,4
+Vietnam,Long Xuyen,4
+Vietnam,Dong Thập,4
+Vietnam,Thanh Hóa,4
+Vietnam,Quang Ninh,4
+Virgin Islands,Charlotte Amalie,4
+Zambia,Chipata,4
+Zambia,Mazabuka,4
+Zimbabwe,Masvingo,4
+Zimbabwe,Gutu,4
+Zimbabwe,Mutare,4
+Zimbabwe,Belgravia,4
+Sudan,Gedaref,3
+Sudan,Kassāb,3
+Cameroon,Mbalmayo,3
+Cameroon,Mfou,3
+Bosnia and Herzegovina,Pale,3
+Reunion,Saint-Philippe,3
+Bosnia and Herzegovina,Siroki Brijeg,3
+Reunion,Saint-Benoît,3
+Bosnia and Herzegovina,Travnik,3
+Estonia,Keila,3
+Estonia,Multiple Locations,3
+Estonia,Kohtal-Jdrve,3
+Serbia,Dedinje,3
+Tanzania,Kahama,3
+Serbia,Loznica,3
+Serbia,Požarevac,3
+Serbia,"Belgrade, Serbia and Montenegro",3
+Serbia,Toponica,3
+Mozambique,Ribáuè,3
+Tanzania,Kivunge,3
+Iran,Īlām,3
+Burma,Thabeikkyin,3
+Paraguay,Itauguá,3
+Iran,Many Locations,3
+Kuwait,Al Jahra,3
+Kuwait,Multiple Locations,3
+Latvia,Daugavplis,3
+Rwanda,Nyabihu,3
+Malawi,Dedza,3
+Uruguay,Maldonado,3
+Uruguay,Paysandú,3
+Uruguay,Uruguay,3
+Afghanistan,Kunduz,3
+Malawi,Neno,3
+Bhutan,Thimphu,3
+Honduras,Municipio Del Distrito Central,3
+Honduras,Comayagüela,3
+Holy See,Vatican City,3
+Afghanistan,Maymana,3
+Dominican Republic,Puerto Plata,3
+Dominican Republic,Punta Cana,3
+Afghanistan,Herat,3
+Serbia and Montenegro,Beograd,3
+Djibouti,Djibouti,3
+Rwanda,Nyagatare,3
+Kenya,Nyando,3
+Kenya,Kimumu,3
+Kenya,Yala,3
+Kenya,Ziwa,3
+Kenya,Butere,3
+Kenya,Makueni,3
+Kenya,Kikuyu,3
+Kenya,Kerugoya,3
+Kenya,Maseno,3
+Uzbekistan,Fergana,3
+Rwanda,Kamembe,3
+Kenya,Embu,3
+Kenya,Ukwala,3
+Sierra Leone,Gbondapi,3
+Sierra Leone,Potoru,3
+Sierra Leone,Zimmi,3
+Sierra Leone,Bandajuma,3
+Vanuatu,Port Vila,3
+Vanuatu,Luganville,3
+Sierra Leone,Kenema,3
+Sierra Leone,Port Loko,3
+Senegal,Kedougou,3
+Senegal,Tambacounda,3
+Senegal,Cape Town,3
+Rwanda,Ngoma,3
+Ethiopia,Chencha,3
+Ethiopia,Gode,3
+Ethiopia,Goba,3
+Ethiopia,Sekota,3
+Ethiopia,Sodo,3
+Venezuela,Distrito Capital,3
+Venezuela,Maturín,3
+Venezuela,Punto Fijo,3
+Venezuela,San Cristóbal,3
+Venezuela,Maracay,3
+Ethiopia,Teltelē,3
+El Salvador,El Salvador,3
+Indonesia,Sidoarjo,3
+Rwanda,Mibilizi,3
+Qatar,Al Rayyan,3
+Mauritius,Vacoas,3
+Mali,Bandiagara,3
+Mali,Donéguébougou,3
+Rwanda,Karambi,3
+Rwanda,Gihundwe,3
+Democratic Republic of the Congo,Beni,3
+Democratic Republic of the Congo,Kole,3
+Democratic Republic of the Congo,Maluku,3
+Democratic Republic of the Congo,Kapolowe,3
+Democratic Republic of the Congo,Butembo,3
+Democratic Republic of the Congo,Bunia,3
+Democratic Republic of the Congo,Kazumba,3
+Democratic Republic of the Congo,Katanda,3
+Democratic Republic of the Congo,Mbandaka,3
+Paraguay,Ciudad del Este,3
+Somalia,Mogadishu,3
+Somalia,Hargeisa,3
+Burkina Faso,Zorgo,3
+Kenya,Kapsabet,3
+Kenya,Madiany,3
+Burkina Faso,Burkina Faso,3
+Tanzania,Kibaha,3
+Tanzania,Stone Town,3
+Liberia,Paynesville,3
+Laos,Champasak,3
+United Arab Emirates,Dubai Healthcare City,3
+Tanzania,Kisesa,3
+Mozambique,Montepuez,3
+Peru,Castilla,3
+Peru,Huaral,3
+Peru,La Perla,3
+Peru,Santa Clara,3
+Lebanon,Bsalîm,3
+Madagascar,Ambanja,3
+Guatemala,San Lucas Tolimán,3
+Guatemala,Escuintla,3
+Morocco,Kenitra,3
+Hong Kong,Jordon,3
+Republic of the Congo,Goma,3
+Republic of the Congo,Sibiti,3
+Hong Kong,"Shatin, Nt",3
+Algeria,Tlemcen,3
+Algeria,M'Sila,3
+Malawi,Karonga,3
+Martinique,La Trinité,3
+Malta,Gozo,3
+Morocco,Agadir,3
+Mauritius,Moka,3
+Cuba,Pinar del Río,3
+Puerto Rico,Río Piedras,3
+Puerto Rico,Rio Pieoras,3
+Puerto Rico,Santruce,3
+Guatemala,Coatepeque,3
+Guatemala,Zacapa,3
+Zimbabwe,Mutoko,3
+Kyrgyzstan,"Aksay Plateau, Naryn, Kyrgyzstan",3
+Latvia,Stopinu Region,3
+Albania,Many Locations,3
+Botswana,Bontleng,3
+Botswana,Ramotswa,3
+Botswana,Multiple Locations,3
+Sri Lanka,Batticaloa,3
+Sri Lanka,Gampaha,3
+Sri Lanka,Puttalam,3
+Botswana,Lobatse,3
+Puerto Rico,Juana Diaz,3
+Croatia,Zagreb (Agram),3
+Vietnam,Hồ Chí Minh,3
+Vietnam,Pleiku,3
+Vietnam,Hung Yen,3
+Vietnam,Buon Ma Thuot,3
+Vietnam,Bắc Giang,3
+Vietnam,Vĩnh Yên,3
+Vietnam,Bến Lức,3
+Puerto Rico,Juncos,3
+The Gambia,Sukuta,3
+Tunisia,Mannouba,3
+Honduras,Copán,3
+Tunisia,Menzel Bourguiba,3
+Croatia,Čepin,3
+Saudi Arabia,Qurayyat,3
+Croatia,Stubičke Toplice,3
+Croatia,Gospić,3
+Yemen,Dhamar,3
+Belarus,Minsk District,3
+Panama,Marbella,3
+Saudi Arabia,Miná,3
+Latvia,Leipaja,3
+Haiti,Hinche,3
+Kazakhstan,Taldykorgan,3
+Kazakhstan,Kazakhstan,3
+Syria,Many Locations,3
+Guatemala,Guatemala,3
+Kazakhstan,Petropavl,3
+Kazakhstan,Gvardeyskiy,3
+Kazakhstan,Esik,3
+Papua New Guinea,Maprik,3
+Mozambique,Massinga,3
+Lebanon,Ed Daoura,3
+Panama,Juán Diaz,3
+Ghana,Berekum,3
+Ghana,Navrango,3
+Zambia,Mkushi,3
+Zambia,Kitwe,3
+Zambia,Monze,3
+Zambia,Samfya,3
+Ghana,Somanya,3
+Mozambique,Nacala,3
+Luxembourg,Ettelbruck,3
+Iran,Kāshān,3
+Niger,Zinder,3
+Guam,Hagåtña,3
+Saint Lucia,Castries,3
+Singapore,Outram Park,3
+Singapore,Bukit Timah,3
+Singapore,SGP,3
+Singapore,Tan Tock Seng,3
+Lebanon,Tyre,3
+Costa Rica,Curridabat,3
+Samoa,Apia,3
+Iraq,Wāsiţ,3
+Federal Republic of Yugoslavia,Belgrade,3
+Lebanon,Amman,3
+Iran,Gonābād,3
+Iran,Fasa,3
+Uganda,Makerere,3
+Uganda,Ishaka,3
+Uganda,Itojo,3
+Uganda,Ibanda,3
+Uganda,Bugoye,3
+Nepal,Sarlahi,3
+Nepal,Surkhet,3
+Nepal,Sanfebagar-10,3
+Nepal,Sanfebagar,3
+Nepal,Bhadrapur,3
+Nepal,Dhankuta,3
+Nepal,Bhimeshwor,3
+Nepal,Kailāli̇̄,3
+Nepal,Jumla,3
+Nepal,Jomsom,3
+Nepal,Jhapa,3
+Nepal,Makwanpur,3
+Nepal,Kāski̇̄,3
+Nepal,Siddharthanagar,3
+Bangladesh,Farīdpur,3
+Bangladesh,Kushtia,3
+Bangladesh,Trishal,3
+Côte d’Ivoire,Agboville,3
+Bangladesh,Savar Upazila,3
+Bangladesh,Mohakhali,3
+Bangladesh,Munshiganj,3
+Uganda,Kitagata,3
+Nigeria,Katsina,3
+Nigeria,Ituku-Ozalla,3
+Nigeria,Sapele,3
+Nigeria,Eku,3
+Nigeria,Tarauni,3
+Nigeria,Birnin Kudu,3
+Nigeria,Kiyawa,3
+Uganda,Buikwe,3
+Lithuania,Vilinus,3
+Uganda,Kazo,3
+Uganda,Mulago,3
+Morocco,Meknes,3
+Morocco,Many Locations,3
+Uganda,Mubende,3
+Uganda,Kyenjojo,3
+Libya,Many Locations,3
+Iran,Babol,3
+Ireland,Blackrock,3
+Ireland,"Cork,Ireland",3
+Ireland,Mount Merrion,3
+North Macedonia,Gostivar,3
+Indonesia,Banyumas,3
+Saudi Arabia,Sharurah,3
+Bahrain,Riffa,3
+Ireland,Bray,3
+Iraq,Samawah,3
+Saudi Arabia,Riyadh/MENA,3
+Saudi Arabia,Hasa,3
+Saudi Arabia,Al-Hasa,3
+Northern Mariana Islands,Saipan,3
+Azerbaijan,Ganja,3
+Iraq,Samarra,3
+Iraq,Amarah,3
+Iraq,Al Qādisīyah,3
+Cameroon,Mutengene,3
+Armenia,Abovyan,3
+Estonia,Kohta-Järve,3
+Estonia,Many Locations,3
+Estonia,Jämejala,3
+Belarus,Republic of Belarus,2
+Haiti,Pétionville,2
+Haiti,Mirebalais,2
+Bangladesh,Dinājpur,2
+Bangladesh,Habiganj,2
+Bangladesh,Lāma,2
+Bangladesh,Jessore,2
+Bangladesh,Khulna,2
+Bangladesh,Ukhiya,2
+Bangladesh,Khulshi,2
+Bangladesh,Kurigrām,2
+Bangladesh,Teknāf,2
+Bangladesh,Sunāmganj,2
+Bangladesh,Sirajganj,2
+Bangladesh,Lākshām,2
+Bangladesh,Dinajpur Sadar,2
+Bangladesh,Bhaluka,2
+Bangladesh,Rangpur,2
+Bangladesh,Rāmu,2
+Bangladesh,Rājbāri,2
+Bangladesh,Patuakhali,2
+Bangladesh,Parbatipur,2
+Bangladesh,Pābna,2
+Bangladesh,Noākhāli,2
+Bangladesh,Nilphamari,2
+Bangladesh,Narayanganj,2
+Bangladesh,Gopālganj,2
+Lithuania,Kulautuva,2
+Lithuania,Brentwood,2
+Malawi,Naphimba,2
+Malawi,Namitete,2
+Malawi,Namasalima,2
+Malawi,Mzimba Road,2
+Malawi,Muloza,2
+Malawi,Mlambe,2
+Malawi,Mitondo,2
+Malawi,Milonde,2
+Malawi,Mbiza,2
+Malawi,Makhwira,2
+Malawi,Limela,2
+Guinea,Nzérékoré,2
+Guinea,Maferinyah,2
+Guinea,Forécariah,2
+Armenia,Vanadzor,2
+Kuwait,Bayān,2
+Kuwait,Al Qādisīyah,2
+Kuwait,Al Jabriya,2
+Sudan,New Halfa,2
+Kuwait,Janūb as Surrah,2
+Malawi,Kasungu,2
+Andorra,Andorra la Vella,2
+Reunion,Saint-Joseph,2
+Reunion,Le Tampon,2
+Malawi,Chiradzulu,2
+Malawi,Chipolonga,2
+Mozambique,Namaacha,2
+Serbia,Zvezdara,2
+Serbia,Novi Pazar,2
+Serbia,Pantelej-Nis,2
+Serbia,Paraćin,2
+Serbia,Pirot,2
+Malawi,Chikonde,2
+Malawi,"Bangwe, Blantyre",2
+Malawi,Dwangwa,2
+Uruguay,Many Locations,2
+Dominican Republic,Santo Domingo de Guzman,2
+Dominican Republic,San Francisco de Macorís,2
+Dominican Republic,Distrito Nacional,2
+Dominican Republic,Consuelo,2
+Dominican Republic,Multiple Cities,2
+Dominica,Roseau,2
+Serbia and Montenegro,Podgorica,2
+Uzbekistan,Urgench,2
+Democratic Republic of the Congo,Rutshuru,2
+Democratic Republic of the Congo,Mosango,2
+Democratic Republic of the Congo,Kwamouth,2
+Democratic Republic of the Congo,Kisangani,2
+Democratic Republic of the Congo,Kinsasa,2
+Democratic Republic of the Congo,Kamituga,2
+Democratic Republic of the Congo,Kabondo,2
+Democratic Republic of the Congo,Isangi,2
+Democratic Republic of the Congo,Nkara,2
+Venezuela,La Guaira,2
+Venezuela,Barinas,2
+Venezuela,Carabobo,2
+Venezuela,Puerto Cabello,2
+Venezuela,Ciudad Bolívar,2
+Venezuela,Estado Carabobo,2
+Venezuela,Venezuela,2
+Venezuela,Maracaibo Estado Zulia,2
+Venezuela,Anzoátegui,2
+Venezuela,San Diego,2
+Sierra Leone,Taninahun,2
+Sierra Leone,Jendema,2
+Sierra Leone,Blama Massaquoi,2
+Sierra Leone,Bendu,2
+Cyprus,Paphos,2
+Liberia,Tubmanburg,2
+Liberia,Voinjama,2
+Morocco,Youssoufia,2
+Martinique,Martinique,2
+Lesotho,Seboche,2
+Lesotho,Thaba-Tseka,2
+Algeria,Tiaret,2
+Algeria,Ouargla,2
+Algeria,Mascara,2
+Algeria,El Oued,2
+Algeria,Adrar,2
+Algeria,Béjaïa,2
+Algeria,Algeries,2
+Algeria,Aïn Taya,2
+Algeria,Boumerdas,2
+Cuba,Ciudad Habana,2
+Cuba,Santiago de Cuba,2
+Cuba,Plaza de la Revolución,2
+Croatia,Daruvar,2
+Croatia,Multiple Locations,2
+Croatia,Duga Resa,2
+Croatia,Novi Marof,2
+Albania,Lushnje,2
+Albania,Korçë,2
+Albania,Fier,2
+Albania,Vlorë,2
+Croatia,Umag,2
+Croatia,Kutina,2
+Croatia,Solin,2
+Croatia,Strossmayerova 17,2
+Croatia,Knin,2
+Croatia,Klenovnik,2
+Croatia,Biograd na Moru,2
+Croatia,Đakovo,2
+Vietnam,Hi Chi Minh,2
+Vietnam,Đống Đa,2
+Vietnam,Bắc Mê,2
+Vietnam,Quang Trí,2
+Vietnam,Hải Dương,2
+Virgin Islands,Christiansted,2
+Yemen,Aden,2
+Kazakhstan,Semipalatinsk,2
+Kazakhstan,Kokshetau,2
+Kazakhstan,Aktau,2
+Syria,Idlib,2
+Papua New Guinea,Alexishafen,2
+Papua New Guinea,Kavieng,2
+Panama,Pueblo Nuevo,2
+Panama,Clayton,2
+Zambia,Chikankata,2
+Panama,Coclé,2
+Panama,Colón,2
+Niger,Madaoua,2
+Nicaragua,Matagalpa,2
+Jordan,Multiple Locations,2
+Singapore,"Outram Road, Singapore",2
+New Caledonia,Dumbéa Sur Mer,2
+Côte d’Ivoire,Sassandra,2
+Netherlands Antilles,Willemstad,2
+Nepal,Bharatpur-10,2
+Nepal,Chitwan,2
+Nepal,Sunsari,2
+Nepal,Dang,2
+Nepal,Hetauda,2
+Nepal,Janakpur Dham,2
+Nepal,Manang,2
+Nepal,Rautahat,2
+Nepal,Nawalparasi,2
+Côte d’Ivoire,Treichville,2
+Côte d’Ivoire,Danané,2
+Côte d’Ivoire,Yopougon,2
+Singapore,Mistri Wing,2
+Zambia,Kawambwa,2
+Zambia,Mansa,2
+Singapore,Mount Elizabeth,2
+Niue,Alofi,2
+Niue,Auckland,2
+Jordan,Al Mafraq,2
+Jordan,Qīr Moāv,2
+Madagascar,Fianarantsoa,2
+Lebanon,Chouf,2
+Lebanon,Chtoura,2
+Lebanon,Aïn Ouzaïn,2
+North Macedonia,Kumanovo,2
+North Macedonia,Delcevo,2
+North Macedonia,Kočani,2
+Lebanon,Jdeïdé,2
+Lebanon,Bir Hassan,2
+Lebanon,El Metn,2
+Lebanon,El-Metn,2
+Lebanon,Ain Wazein,2
+Costa Rica,Tres Ríos,2
+Costa Rica,San Francisco de Dos Ríos,2
+Costa Rica,Pavas,2
+Costa Rica,Coyol,2
+Mozambique,Chibabava,2
+Mozambique,Catandica,2
+Mozambique,Ndlavela,2
+Costa Rica,Barrio Los Yoses,2
+Mozambique,Namacurra,2
+Costa Rica,Barrio Aranjuez,2
+Costa Rica,Moravia,2
+Lebanon,Mount Lebanon,2
+Madagascar,Toliara,2
+Madagascar,Mahajanga,2
+Madagascar,Antsirabe,2
+Guatemala,Clinica,2
+Guatemala,Chiquimula,2
+Guatemala,Guatelmala City,2
+Guatemala,San Lorenzo,2
+Guatemala,Retalhuleu,2
+Guatemala,Cuilapa,2
+Chad,Moïssala,2
+Chad,Ngouri,2
+Cayman Islands,George Town,2
+Latvia,Līvāni,2
+Latvia,Upeslejas,2
+Iraq,Kufa,2
+Tanzania,Sonjo,2
+Tanzania,Kilimanjaro Region,2
+Tanzania,Ikwiriri,2
+Tanzania,Dar Es Salaam,2
+Tanzania,Babati,2
+Tanzania,IDC Research Offices,2
+Tanzania,Kagera,2
+Tanzania,Kinondoni,2
+Tanzania,Handeni,2
+Tanzania,Manyara,2
+Tanzania,Mbulu,2
+Tanzania,Mjele,2
+Tanzania,Monduli,2
+Tanzania,Mtwara,2
+Tanzania,Muleba,2
+Guadeloupe,Petit-Bourg,2
+Guadeloupe,Petit-Canal,2
+Guadeloupe,Grand-Bourg,2
+Guadeloupe,Baie-Mahault,2
+Latvia,Many Locations,2
+Latvia,Talsu,2
+Grenada,Toulouse,2
+Latvia,Lielvārde,2
+Latvia,Latvia,2
+Latvia,Salaspils,2
+Latvia,Grobiņa,2
+Latvia,Daugovpils,2
+Greenland,Sisimiut,2
+Greenland,Maniitsoq,2
+Greenland,Ilulissat,2
+Latvia,Multiple Cities,2
+Latvia,Olaine,2
+Latvia,Dobele,2
+Iran,Zanjān,2
+Iran,Sabzawār,2
+Iran,Bandarabbas,2
+Cameroon,N'Gaoundéré,2
+Cameroon,Kumbo,2
+Cameroon,Edéa,2
+Cameroon,Djoungolo,2
+Cameroon,Okoa,2
+Cameroon,Akonolinga,2
+Cameroon,Tokonbéré,2
+Cameroon,Foumbot,2
+Cameroon,Sa'a,2
+Cameroon,Njombé,2
+Iran,Ābādān,2
+Iran,Gonbad,2
+Rwanda,Kanjongo,2
+Rwanda,Rwamagana,2
+Rwanda,Kibungo,2
+Ghana,Mankessim,2
+Ghana,Jimile,2
+Ghana,Sang,2
+Ghana,Agomanya,2
+Ghana,Akropong,2
+Ghana,Bofoyili,2
+Ghana,Tepa,2
+Ghana,Korle Bu,2
+Zimbabwe,Bubi,2
+The Gambia,Kanifing,2
+Ghana,Techiman,2
+Ghana,Nkawie,2
+Ghana,Mampong,2
+Rwanda,Macuba,2
+Rwanda,Kirehe,2
+Rwanda,Rusizi,2
+Rwanda,Bugarama,2
+Timor-Leste,Dili,2
+Cambodia,Banlung,2
+Cambodia,Siem Pang,2
+Togo,Kara,2
+Togo,Adakpamé,2
+Rwanda,Rubavu,2
+Rwanda,Nyamata,2
+Rwanda,Nyamagabe,2
+Rwanda,Kibuye,2
+Rwanda,Bushenge,2
+Moldova,Bălţi,2
+Moldova,Multiple Locations,2
+Afghanistan,Camp Leatherneck,2
+Afghanistan,Mazari Sharif,2
+Afghanistan,Bagrām,2
+Solomon Islands,Atoifi,2
+Cambodia,Preah Vihear,2
+Cambodia,Chbar Mon,2
+Zimbabwe,Bindura,2
+Trinidad and Tobago,Champs Fleurs,2
+Solomon Islands,Honiara,2
+Somalia,Burao,2
+Paraguay,Asuncion,2
+Moldova,Codru,2
+Mozambique,Moatize,2
+Mayotte,Chirongui,2
+Mozambique,Monapo,2
+Montenegro,Bijelo Polje,2
+Malta,Guardamangia,2
+Georgia,K'ut'aisi,2
+Georgia,Sarajishvili,2
+Georgia,Mtskheta,2
+Kyrgyzstan,Many Locations,2
+Zimbabwe,Bonda,2
+Zimbabwe,AIDS Research Unit P.O. Box A178,2
+Tunisia,Tunis Monfleury,2
+Tunisia,Hammam Sousse,2
+Mozambique,Manjacaze,2
+Mali,Kofoulaté,2
+Mali,Kati,2
+Luxembourg,Differdange,2
+Gabon,Mouila,2
+Luxembourg,Luxembourg-Kirchberg,2
+Mali,Koulikoro,2
+Mali,Bougouni,2
+Saint Vincent and the Grenadines,Kingstown,2
+San Marino,San Marino,2
+Mali,Bankoumana,2
+Ethiopia,Zeway,2
+Ethiopia,Worabe,2
+Ethiopia,Welenchiti,2
+Ethiopia,Nekemte,2
+Ethiopia,Mojo,2
+Ethiopia,Metehara,2
+Ethiopia,Līben,2
+Ethiopia,Kersa,2
+Ethiopia,Jinka,2
+Burma,Nay Pyi Taw,2
+Burma,Myitkyina,2
+Ethiopia,Irgalem,2
+Ethiopia,Humera,2
+Ethiopia,Hitosa,2
+Ethiopia,"Gondar, Region 3, Ethiopia",2
+Ethiopia,Abdurafi,2
+Ethiopia,Āmbo,2
+Ethiopia,Dara,2
+Ethiopia,Debre Markos,2
+Ethiopia,Boru,2
+Ethiopia,Fichē,2
+Mali,Ségou,2
+Mozambique,Vanduzi,2
+Burkina Faso,BoboDioulasso,2
+Burkina Faso,West Africa,2
+Burkina Faso,Siglé,2
+Burkina Faso,Fada N'gourma,2
+Oman,Nizwa,2
+Mozambique,Sussundenga,2
+Palestinian Territories,Tulkarm,2
+Mozambique,Meconta,2
+Morocco,Tangier,2
+Morocco,Safi,2
+Iceland,Various Cities,2
+Iceland,Garðabaer,2
+Iceland,Mosfellsbaer,2
+Eswatini,Matsapha,2
+Morocco,Fés,2
+Mauritius,Rose Belle,2
+Botswana,Mahalapye,2
+Botswana,Kopong,2
+Botswana,Thamaga,2
+Botswana,Gabarone,2
+Botswana,Serowe,2
+Honduras,San Pedro,2
+Honduras,Coxen Hole,2
+Puerto Rico,Cotto Laurel,2
+Estonia,Voru Maakond,2
+Estonia,Valga,2
+Estonia,Puusepa,2
+Estonia,Meegomäe,2
+Estonia,Kuressaare,2
+Estonia,Kesklinn,2
+Estonia,Jõhvi,2
+Estonia,Harjumaa,2
+Estonia,Harju,2
+Estonia,Multiple Cities,2
+Estonia,Vorumaa,2
+Zimbabwe,Bulilima,2
+Zimbabwe,Chegutu,2
+Zimbabwe,Gwanda,2
+Zimbabwe,Hobhouse,2
+Zimbabwe,Honde,2
+Zimbabwe,Insiza,2
+Zimbabwe,Matopos,2
+Zimbabwe,Nyanga,2
+Zimbabwe,Nyazura,2
+Uganda,Kakumiro,2
+Uganda,Mpigi,2
+South Sudan,Malakal,2
+Saudi Arabia,Al Bahah,2
+Saudi Arabia,S. Buraida,2
+Saudi Arabia,Safra-Al Midhnab,2
+Saudi Arabia,Al ‘Usaylah,2
+Bosnia and Herzegovina,Visoko,2
+Bosnia and Herzegovina,Gračanica,2
+Saudi Arabia,Saudi Arabia,2
+Saudi Arabia,AlKhaleej,2
+Equatorial Guinea,Malabo,2
+Saudi Arabia,Jouf,2
+Saudi Arabia,Ihsaa,2
+Saudi Arabia,Al Yāsamīn,2
+Bolivia,Guaqui,2
+Saudi Arabia,Al Bukairiyah,2
+Saudi Arabia,Hofouf,2
+Saudi Arabia,Al Kharjah,2
+Puerto Rico,Ciales,2
+Puerto Rico,San Juan Pr,2
+Kuwait,Sasat,2
+Kuwait,Hadiya,2
+Senegal,Kaolack,2
+Senegal,Touba,2
+El Salvador,Oviedo,2
+El Salvador,Santa Ana,2
+El Salvador,Ilopango,2
+El Salvador,Sonsonate,2
+El Salvador,San Miguel,2
+Senegal,Pikine,2
+Senegal,Saraya,2
+Benin,Pobé,2
+Benin,Abomey,2
+Benin,Lalo,2
+Benin,Ouidah,2
+Benin,Pobè,2
+Mauritania,Nouakchott,2
+Morocco,Settat,2
+Monaco,Monte Carlo,2
+Zimbabwe,Sakubva,2
+Zimbabwe,Seke North,2
+Zimbabwe,Tsholotsho,2
+Morocco,Khouribga,2
+United Arab Emirates,Hatta,2
+United Arab Emirates,University City,2
+United Arab Emirates,Mohammed Bin Zayed City,2
+United Arab Emirates,Ras Al Khaima,2
+Malawi,Nkhate,2
+Kuwait,Kuwait,2
+Kuwait,Dasman,2
+Lithuania,Multiple Locations,2
+Republic of the Congo,Bandundu,2
+Ecuador,Ibarra,2
+Ecuador,Ecuador,2
+Ecuador,Machala,2
+Republic of the Congo,Gemena,2
+Republic of the Congo,Gombé,2
+Republic of the Congo,Katanda,2
+Republic of the Congo,Mbuji Mayi,2
+Republic of the Congo,Lubumbashi,2
+Lithuania,Kaunas Region,2
+Lithuania,Vinius,2
+Lithuania,Santariskiu,2
+Lithuania,Ziegzdrai,2
+Haiti,Léogâne,2
+Haiti,Gressier,2
+Sri Lanka,Kelaniya,2
+Sri Lanka,Homagama,2
+Sri Lanka,Moratuwa,2
+Sri Lanka,Sri Jayewardenepura Kotte,2
+Sri Lanka,Kolonnawa,2
+Belarus,Minsk Region,2
+Belarus,Belarus’,2
+Sri Lanka,"Galle, Sri Lanka",1
+Sri Lanka,Jaffna/Vallikamam,1
+Sri Lanka,Karapitiya,1
+Sri Lanka,Kegalle,1
+Sri Lanka,Maharagama,1
+Sri Lanka,Maharashtra,1
+Sri Lanka,Many Locations,1
+Sri Lanka,Matara,1
+Sri Lanka,Monaragala,1
+Sri Lanka,Nivithigala,1
+Sri Lanka,Polonnaruwa,1
+Sri Lanka,Ratnapura,1
+Sri Lanka,Welisara,1
+Sri Lanka,Alawwa,1
+Dominican Republic,Constanza,1
+Dominican Republic,Santa Domingo,1
+Dominican Republic,San Juan de la Maguana,1
+Zimbabwe,Selbourne,1
+Zimbabwe,Hwange,1
+Sudan,Wad ALnaeem,1
+Sudan,Wad Madani,1
+Sudan,Al-Ubayyid,1
+Sudan,Atbara,1
+Sudan,Cinnar,1
+Sudan,Darfur,1
+Sudan,Gedarif,1
+Sudan,Port Sudan,1
+Sudan,Shandi,1
+Sudan,Tabarak Allah,1
+Sudan,Al Salamania,1
+Dominican Republic,Veron,1
+Dominican Republic,Cristo Rey,1
+Dominican Republic,Samaná,1
+Dominican Republic,Ens. Luperon,1
+Dominican Republic,Ensanche Naco/ Santo Domingo,1
+Dominican Republic,Puñal,1
+Dominican Republic,Gazcue Santo Domingo,1
+Dominican Republic,Peravia,1
+Dominican Republic,Guerra,1
+Dominican Republic,Monte Plata,1
+Dominican Republic,Mao,1
+Dominican Republic,Los Alcarrizos,1
+Dominican Republic,Herrera,1
+Dominican Republic,La Fe Santo Domingo,1
+Djibouti,Camp Lemonnier,1
+Democratic Republic of the Congo,Bukama,1
+Democratic Republic of the Congo,Mushie,1
+Democratic Republic of the Congo,Uvira,1
+Democratic Republic of the Congo,Mbuyi Maji,1
+Democratic Republic of the Congo,Bulungu,1
+Democratic Republic of the Congo,Bwamanda,1
+Democratic Republic of the Congo,Masisi,1
+Democratic Republic of the Congo,Gandajika,1
+Democratic Republic of the Congo,Mambasa,1
+Democratic Republic of the Congo,Gombe,1
+Democratic Republic of the Congo,Idiofa,1
+Democratic Republic of the Congo,Beni/Mangina,1
+Democratic Republic of the Congo,Kunda,1
+Democratic Republic of the Congo,Ipamu,1
+Democratic Republic of the Congo,Kalemie,1
+Democratic Republic of the Congo,Vanga,1
+Democratic Republic of the Congo,Kinshasa Gombe,1
+Democratic Republic of the Congo,Kalima,1
+Cyprus,"Gazimağusa (Famagusta, North Cyprus)",1
+Cyprus,Girne Kepuveia,1
+Cyprus,Güzelyurt (Morphou),1
+Cyprus,"Famagusta, North Cyprus Via Mersin 10, Turkey",1
+Cyprus,Ágios Athanásios,1
+Cyprus,Many Locations,1
+Curacao,Willemstad,1
+Cuba,Matanzas,1
+Cuba,Las Tunas,1
+Cuba,Contramaestre,1
+Cuba,Ciego de Ávila,1
+Cuba,Centro Habana,1
+Cuba,Camagüey,1
+Cuba,Bayamo,1
+Cuba,Versalles,1
+Cuba,San Antonio de los Baños,1
+Cuba,Provincia de Villa Clara,1
+Cuba,Nuevitas,1
+Cuba,Nueva Gerona,1
+Côte d’Ivoire,Daleu,1
+Côte d’Ivoire,Dakpadou,1
+Côte d’Ivoire,Dabou,1
+Côte d’Ivoire,Cities in Selected Districts,1
+Côte d’Ivoire,Boundiali,1
+Côte d’Ivoire,Bonon,1
+Syria,Ar-Raqqa,1
+Syria,Tartus,1
+Syria,Al-Hasakah,1
+Côte d’Ivoire,Bingerville,1
+Côte d’Ivoire,Agboville District,1
+Côte d’Ivoire,Kouan Houlé,1
+Côte d’Ivoire,Toupah/Ousrou,1
+Côte d’Ivoire,Toumodi,1
+Côte d’Ivoire,Taabo Cite,1
+Côte d’Ivoire,Sinfra,1
+Côte d’Ivoire,Séguéla,1
+Côte d’Ivoire,San-Pedro,1
+Côte d’Ivoire,Sahoua,1
+Côte d’Ivoire,Sago,1
+Côte d’Ivoire,Mahapleu,1
+Côte d’Ivoire,Agbobille,1
+Côte d’Ivoire,Divo,1
+Costa Rica,Los Yoses,1
+Costa Rica,Hojancha,1
+Costa Rica,La Union de Tres Rios,1
+Costa Rica,Barrio San Bosco,1
+Costa Rica,"San Vicente de Paul, Heredia",1
+Costa Rica,San Rafael Escazu,1
+Costa Rica,Bo. Aranjuez,1
+Costa Rica,San José Capital,1
+Costa Rica,Desamparados Centro,1
+Costa Rica,Alajuela Centro,1
+Costa Rica,San Francisco de Asís,1
+Costa Rica,San Antonio Guadalupe,1
+Costa Rica,Pinares de Curridabat,1
+Costa Rica,Santo Domingo,1
+Costa Rica,Paseo Colon,1
+Costa Rica,Multiple Locations,1
+Costa Rica,Hatillo Centro,1
+Costa Rica,Montes de Oca,1
+Costa Rica,"Los Yoses, San José",1
+Comoros,Anjouan,1
+Comoros,Gege,1
+Comoros,Moroni,1
+Comoros,Moutsamoudou,1
+Comoros,Mohéli,1
+Christmas Island,Hangzhou,1
+Tajikistan,Shahrinav,1
+Tajikistan,Varzob,1
+Tajikistan,Rŭdakí,1
+Tajikistan,Guliston,1
+Chad,Goz Beida,1
+Chad,Ndjanema,1
+Chad,N'Djamena,1
+Chad,Mongo,1
+Chad,Abéché,1
+Chad,Massakory,1
+Chad,Mao,1
+Chad,Komé,1
+Chad,Guangzhou,1
+Central African Republic,Sangha,1
+Central African Republic,Ngotto,1
+Central African Republic,Bimbo,1
+Central African Republic,Batangafo,1
+Cameroon,Bokito,1
+Cameroon,Biyem Assi,1
+Cameroon,Batchenga,1
+Cameroon,Bandjoun,1
+Cameroon,Balamba,1
+Cameroon,Baham,1
+Cameroon,Ayos,1
+Cameroon,Yoko,1
+Zimbabwe,Shangani,1
+Tanzania,Chato,1
+Tanzania,Chikuti,1
+Tanzania,Chirombora,1
+Tanzania,Chita,1
+Tanzania,Chukwani,1
+Cameroon,Abong Mbang,1
+Cameroon,Yaoundé I,1
+Cameroon,Tiko,1
+Cameroon,Soa and Mbankomo,1
+Cameroon,Pouma,1
+Cameroon,Poli,1
+Cameroon,Penja,1
+Cameroon,Olembé,1
+Cameroon,Okola,1
+Cameroon,Nkongsamba,1
+Cameroon,Nkolndongo,1
+Cameroon,Ndop,1
+Cameroon,Ndikiniméki,1
+Cameroon,Naga Eboko,1
+Cameroon,Mora,1
+Cameroon,Monatélé,1
+Cameroon,Mississauga,1
+Cameroon,Mifi,1
+Cameroon,Mbouda,1
+Cambodia,Svay Rieng,1
+Cambodia,Sam Lot District,1
+Cambodia,Rovieng Tboung,1
+Cambodia,Rattanakiri,1
+Cambodia,Ratankiri,1
+Cambodia,Ratanakiri Province,1
+Cambodia,Ratanakiri,1
+Cambodia,Chey Chum Neah,1
+Cambodia,Preah Vihear Province,1
+Cambodia,(Various Villages),1
+Cambodia,Phnum Kravanh,1
+Cambodia,Daun Keo,1
+Cambodia,Phnom Pehn,1
+Cambodia,Phenom Phen,1
+Cambodia,Kampot,1
+Cambodia,Oddar Meancheay Province,1
+Cambodia,Neak Loeung,1
+Cambodia,Tasanh,1
+Cambodia,Multiple Locations,1
+The Bahamas,Freeport,1
+Cambodia,Mesang District,1
+Cambodia,Sihanoukville,1
+Cambodia,"Chbar Mon, Kampong Speu",1
+The Gambia,Brikama,1
+The Gambia,Fajara KMC,1
+The Gambia,Heidelberg,1
+The Gambia,Bonn,1
+The Gambia,North Bank Region,1
+The Gambia,West Kiang,1
+The Gambia,"Basse, Upper River Region",1
+The Gambia,Bakau,1
+The Gambia,Kiang,1
+The Gambia,Ksmd,1
+Togo,Tokoin,1
+Togo,Abobo / LEBE,1
+Togo,Adamavo,1
+Togo,Ahépé,1
+Togo,Dagbati,1
+Togo,Dzrekpo /klologo,1
+Togo,Gbodjome / Kpogan Agbetiko,1
+Togo,Gbodjome /agbataloglo,1
+Togo,Kanyikope,1
+Togo,Kouvé,1
+Togo,Kpekpleme/ Kativou,1
+Togo,Mission TOVE / Apessito,1
+Togo,Moretan /assati,1
+Togo,Ségbé,1
+Togo,Sinkassé,1
+Togo,TADO /tado DOME,1
+Trinidad and Tobago,Maraval,1
+Trinidad and Tobago,Scarborough,1
+Cabo Verde,Praia,1
+Burundi,Muyinga,1
+Burundi,Makamba,1
+Burundi,Kayanza,1
+Burundi,Bururi,1
+Burma,Ann Town,1
+Burma,Maungdaw,1
+Burma,Luthaw,1
+Burma,Kachin,1
+Burma,Kāchen,1
+Burma,Hpa-An,1
+Burma,Taunggyi,1
+Burma,Sittwe,1
+Burma,Shwe Kyin,1
+Burma,Shan,1
+Burma,Rangoon,1
+Burma,Pyin Oo Lwin,1
+Burma,Prome,1
+Tunisia,Zaghouan,1
+Tunisia,Al Matlīn,1
+Tunisia,Ariana,1
+Tunisia,"Ariana, Tunis",1
+Tunisia,Bab Saâdoun Tunis,1
+Tunisia,BAB Saâdoun Tunis,1
+Tunisia,Bab Souika,1
+Tunisia,Bouficha,1
+Tunisia,El Mourouj,1
+Tunisia,Gabès,1
+Tunisia,Gafsa,1
+Tunisia,Jendouba,1
+Tunisia,Kairaouane,1
+Tunisia,LA Mannouba,1
+Tunisia,La Rabta,1
+Tunisia,Le Belvedere - Tunis,1
+Tunisia,Many Locations,1
+Tunisia,Messaadine,1
+Tunisia,Multiple Locations,1
+Tunisia,Mutuelleville,1
+Tunisia,Sidi Bouzid,1
+Tunisia,SIDI Daoud Tunis,1
+Tunisia,Sukrah,1
+Tunisia,Tunis Belvedere,1
+Tunisia,Tunis Jebbari,1
+Tunisia,Tunis6-TUNISIA,1
+Burma,Pathein,1
+Burma,Pan Ta Naw Township and Kyaungon Township,1
+Burma,Myawady,1
+Burkina Faso,Gaoua,1
+Burkina Faso,Fada,1
+Burkina Faso,Dori,1
+Burkina Faso,Diébougou,1
+Burkina Faso,Diapaga,1
+Burkina Faso,Dande/Ziniare,1
+Burkina Faso,Dédougou,1
+Burkina Faso,Yako,1
+Burkina Faso,Touziana,1
+Burkina Faso,Saponé,1
+Burkina Faso,PO BOX 02 Nouna,1
+Burkina Faso,Ouahigouya,1
+Burkina Faso,Bobo Diolasso,1
+Burkina Faso,Niangoloko,1
+Burkina Faso,Nazoanga,1
+Burkina Faso,Bousse,1
+Burkina Faso,Nanaro,1
+Burkina Faso,Kongoussi,1
+Burkina Faso,Kaya,1
+Burkina Faso,Comoé,1
+Burkina Faso,Gourcy,1
+Brunei,Kampung Jerudong,1
+Botswana,Tati Siding,1
+Botswana,Sefhare,1
+Botswana,Pitsane,1
+Botswana,Lephepe,1
+Botswana,Kanye,1
+Botswana,Habarone,1
+Botswana,Good Hope,1
+Botswana,"Gaborone,Ramotswa,Molepolole",1
+Botswana,"Gaborone, Mochudi, Molepolole and Lobatse",1
+Botswana,Gaborone and Francistown,1
+Botswana,Bontleng Gaborone,1
+Botswana,Francistown and Gaborone,1
+Botswana,Freiburg,1
+Botswana,Block 8,1
+Botswana,Tutume,1
+Botswana,Tonota,1
+Turkmenistan,Ashgabat,1
+Bosnia and Herzegovina,Istocno Sarajevo,1
+Bosnia and Herzegovina,Hadžići,1
+Bosnia and Herzegovina,Gradačac,1
+Bosnia and Herzegovina,Derventa,1
+Bosnia and Herzegovina,Trn,1
+Bosnia and Herzegovina,Teslic,1
+Bosnia and Herzegovina,Srpska,1
+Bosnia and Herzegovina,Srebrenik,1
+Bosnia and Herzegovina,Saravejo,1
+Bosnia and Herzegovina,Sarajevo B&H Federation,1
+Bosnia and Herzegovina,Novi Travnik,1
+Bosnia and Herzegovina,Multiple Locations,1
+Bosnia and Herzegovina,Brčko,1
+Bosnia and Herzegovina,Matuzići,1
+Bosnia and Herzegovina,Maglaj,1
+Bosnia and Herzegovina,Lukavica,1
+Bosnia and Herzegovina,Lukavac,1
+Bosnia and Herzegovina,Zvornik,1
+Bosnia and Herzegovina,Živinice,1
+Bosnia and Herzegovina,Žepče,1
+Bosnia and Herzegovina,Zavidovići,1
+Bosnia and Herzegovina,Zalužani,1
+Bosnia and Herzegovina,Vogošća,1
+Bosnia and Herzegovina,Višegrad,1
+Bosnia and Herzegovina,Tulza,1
+Bosnia and Herzegovina,Trnovac,1
+Bosnia and Herzegovina,Livno,1
+Bosnia and Herzegovina,Laktasi,1
+Bosnia and Herzegovina,Konjic,1
+Bosnia and Herzegovina,Kasindo,1
+Bosnia and Herzegovina,Kakanj,1
+"Bonaire, Saint Eustatius and Saba ",Kralendijk,1
+Bolivia,Tupiza,1
+Bolivia,Totora,1
+Bolivia,Punata,1
+Bolivia,Potosí,1
+Bolivia,El Alto,1
+Bolivia,Bolivia,1
+Bolivia,Aiquile,1
+Bolivia,Multiple Locations,1
+Bhutan,Mongar,1
+Bhutan,Sarpang,1
+Bhutan,Paro,1
+Bermuda,Paget,1
+Bermuda,Hamilton,1
+Benin,Entire Department of Oueme and Plateau,1
+Benin,Djougou,1
+Benin,Dassa-Zoume,1
+Benin,Cové,1
+Benin,Comè,1
+Benin,Comé,1
+Benin,Bopa,1
+Benin,Boko,1
+Benin,Bohicon,1
+Benin,Benin,1
+Benin,Bembèrèkè,1
+Benin,Avrankou,1
+Benin,Aplahoue,1
+Benin,Zagnanado,1
+Benin,Tanguiéta,1
+Benin,Sakété,1
+Benin,Péda-Houéyogbé,1
+Benin,Nikki,1
+Benin,Matéri,1
+Benin,Kandi,1
+Belize,Tegucigalpa,1
+Belize,Punta Gorda,1
+Belarus,"Vychulki, Brest Region, Brest",1
+Zimbabwe,Manicaland,1
+United Arab Emirates,FUJ,1
+United Arab Emirates,Al Ain - Abu Dhabi,1
+United Arab Emirates,Al Ain/Al Maqam,1
+United Arab Emirates,Al Karama,1
+United Arab Emirates,Al Mafraq,1
+United Arab Emirates,AlAin,1
+United Arab Emirates,Alain - AbuAhabi,1
+United Arab Emirates,Deira,1
+United Arab Emirates,Dubai-UAE,1
+United Arab Emirates,Abo Dhabi,1
+United Arab Emirates,"Garhoud, Dubai",1
+United Arab Emirates,Jumeirah/Dubai,1
+United Arab Emirates,Leicester,1
+United Arab Emirates,Marina,1
+United Arab Emirates,Rahba City,1
+United Arab Emirates,UMQ,1
+United Arab Emirates,United Arab Emirates,1
+Belarus,The Settlement of Lesnoy,1
+Belarus,Settl.Lesnoy,1
+Belarus,Poselok,1
+Belarus,Minsk Didtrict,1
+Belarus,Many Locations,1
+Belarus,Lida,1
+Belarus,Brest Region,1
+Belarus,Borovlyany,1
+Belarus,Bitebsk,1
+Belarus,Belarus,1
+Belarus,"A/g Lesnoy, Minsk Region",1
+Belarus,Gornel,1
+Barbados,Saint Michael,1
+Bangladesh,Kalibari Town,1
+Bangladesh,Zakiganj,1
+Bahrain,Muharraq,1
+Bahrain,Awali,1
+Bahrain,Bahrein,1
+Bahrain,"Building 10, Road 43",1
+Bahrain,Sanābis,1
+Bahrain,Adliya,1
+Bahrain,"Building 2009, Road 2641",1
+Bahrain,"Building 2858, Road 1653",1
+Bahrain,Busaiteen,1
+Bahrain,"Building 6347, Road Nakheel Street",1
+Bahrain,A'ali,1
+Azerbaijan,Xaçmaz,1
+Azerbaijan,Many Locations,1
+Azerbaijan,Zaqatala,1
+Azerbaijan,Nakhchivan,1
+Aruba,Oranjestad,1
+Armenia,Goris,1
+Armenia,Canton,1
+Antarctica,Concordia Station,1
+Antarctica,Antarctica,1
+Anguilla,The Quarter,1
+Angola,Andulo,1
+Angola,Otchinjau; Mupa,1
+Angola,Surabaya,1
+Angola,Libongue; Jamba Sede,1
+Angola,Benguela,1
+Angola,Bairro Ingombota,1
+American Samoa,Tafuna,1
+American Samoa,Cary,1
+American Samoa,Surry Hills,1
+American Samoa,San Francisco,1
+American Samoa,San Antonio,1
+American Samoa,Philadelphia,1
+American Samoa,Huntersville,1
+American Samoa,Highgate Hill,1
+Algeria,Bāb al-Wādī,1
+Algeria,Bab Ezzouar,1
+Algeria,Mostaghanem,1
+Algeria,Mostaganem,1
+Algeria,Misserghin,1
+Algeria,Mila,1
+Algeria,Middle of Algeria,1
+Algeria,Meftah,1
+Algeria,Ain Témouchent,1
+Algeria,Many Locations,1
+United States Minor Outlying Islands,Pohnpei,1
+United States Minor Outlying Islands,Palo Alto,1
+Algeria,Babez,1
+Uruguay,Investigative Site,1
+Uruguay,Las Piedras,1
+Uruguay,Melo,1
+Uruguay,Mercedes,1
+Uruguay,Multiple Locations,1
+Uruguay,Pando,1
+Uruguay,Punta del Este,1
+Uruguay,Rivera,1
+Uruguay,Salto,1
+Uruguay,Poblado Montevideo Chico,1
+Uruguay,Buenos Aires,1
+Uruguay,Canelones,1
+Uruguay,Carmelo,1
+Uruguay,Colonia del Sacramento,1
+Uruguay,Colonia Nicolich,1
+Uruguay,Florida,1
+Algeria,Larbaâ,1
+Algeria,Lakhdaria,1
+Algeria,Bejaja,1
+Zimbabwe,Harare - Seke South,1
+Zimbabwe,Gweru,1
+Uzbekistan,Namangan,1
+Uzbekistan,Multiple Locations,1
+Uzbekistan,Olmazor,1
+Uzbekistan,Jizzakh,1
+Uzbekistan,Chirchiq,1
+Uzbekistan,Chilanzar,1
+Algeria,Khenchla,1
+Algeria,Gouraya,1
+Algeria,Essania,1
+Algeria,Tindouf,1
+Algeria,El Eulma,1
+Algeria,East of Algeria,1
+Algeria,Draria,1
+Algeria,Djelfa,1
+Algeria,Deli Ibrahim,1
+Zimbabwe,Southerton,1
+Zimbabwe,Mawabeni,1
+Venezuela,El Hatillo Municipality,1
+Venezuela,El Tigre,1
+Venezuela,Estado Aragua,1
+Venezuela,Estado Monagas,1
+Venezuela,Falcón,1
+Venezuela,La Lara,1
+Venezuela,Latrinidad Caracas,1
+Venezuela,Maracay Estado Aragua,1
+Venezuela,"Maracay, Municipio Girardot",1
+Venezuela,Monagas,1
+Venezuela,Naguanagua,1
+Venezuela,Naguanagua/Valencia,1
+Venezuela,Gran Caracas,1
+Venezuela,Oriente,1
+Venezuela,Porlamar Local 02,1
+Venezuela,Puerto Cruz,1
+Venezuela,"Punto Fijo, Estado Falcon",1
+Venezuela,San Antonio de Los Altos,1
+Venezuela,San Roman Caracas,1
+Venezuela,Santa Lucía,1
+Venezuela,Santa Paula,1
+Venezuela,"Torre Venezuela, Piso 1",1
+Venezuela,Trujillo,1
+Venezuela,Turmero,1
+Algeria,Birkhadem,1
+Algeria,Bouzarea,1
+Algeria,Aïn Beïda,1
+Albania,Berat,1
+Albania,Kavajë,1
+Albania,Birmingham,1
+Albania,Sarandë,1
+Albania,Peshkopi,1
+Albania,Multiple Locations,1
+Albania,Burrel,1
+Albania,Alabaster,1
+Albania,Lezhë,1
+Albania,Krujë,1
+Aland Islands,Mariehamn,1
+Zimbabwe,Empandeni Mission,1
+Zimbabwe,Eastern Highlands,1
+Zimbabwe,Chiredzi,1
+Zimbabwe,Chinhoyi,1
+Zimbabwe,Ngundu,1
+Zimbabwe,Avondale,1
+Zimbabwe,Umguza Estate,1
+Zimbabwe,Saint Mary's,1
+Zimbabwe,UMP,1
+Virgin Islands,Vienna,1
+Afghanistan,Kandahar,1
+Yemen,Many Locations,1
+Yemen,Boehringer Ingelheim Investigational Site,1
+Yemen,Ibb,1
+Yemen,Ta‘izz,1
+Yemen,Taiz,1
+Yemen,Thamar,1
+Afghanistan,Ghazni,1
+Afghanistan,Fayzabad,1
+Afghanistan,Faryab,1
+Afghanistan,Asadabad,1
+Afghanistan,Camp Bastion Air Base,1
+Afghanistan,Bamyan,1
+Afghanistan,"Darwaz, Ishkashim, Shugnan, Wakhan Districts",1
+Afghanistan,Taloqan,1
+Afghanistan,Takhar,1
+Zimbabwe,Umzingwane,1
+Zimbabwe,Seke South,1
+Niger,Guidan Roumji,1
+Niger,Aguié,1
+New Caledonia,Poindimié,1
+New Caledonia,Kone,1
+New Caledonia,Bourail,1
+New Caledonia,Koumac,1
+New Caledonia,Winston Salem,1
+New Caledonia,Province Sud,1
+Netherlands Antilles,Curaçao,1
+Mozambique,Mossuril,1
+Mozambique,Moma,1
+Mozambique,Angoche,1
+Mozambique,Mecubúri,1
+Mozambique,"Matola, Xinavane, Machava and Namaacha",1
+Zambia,Kaoma,1
+North Korea,Seoul,1
+Mozambique,Matola,1
+Mozambique,Maringue,1
+Mozambique,Macuácua,1
+Mozambique,Macate,1
+Mozambique,Inhassunge,1
+Mozambique,Gondola,1
+Mozambique,Cuamba,1
+Mozambique,Chidenguele,1
+Mozambique,Chibonzane,1
+Mozambique,Cheringoma.,1
+North Macedonia,General Hospital Kavadarci,1
+North Macedonia,Stumica,1
+North Macedonia,Debar,1
+North Macedonia,Kicevo,1
+North Macedonia,Gevgelija,1
+Mozambique,Chefe Maputa,1
+Mozambique,Catuane,1
+Mozambique,Caia,1
+Mozambique,Boane,1
+Mozambique,Moamba,1
+American Samoa,Nu‘uuli,1
+Morocco,Tinajdad,1
+Morocco,Tazouta,1
+Morocco,Tarmight,1
+Morocco,Sidi Kacem,1
+Morocco,Sefrou,1
+Morocco,OUDA,1
+Morocco,Multiple Locations,1
+Morocco,Méknés,1
+Morocco,Meknés,1
+Morocco,Kelaat Mgouna,1
+Morocco,Hassan Rabat,1
+Morocco,FÉS,1
+Morocco,Boumalne Dades,1
+Morocco,Ayer,1
+Morocco,Arfoud,1
+Morocco,Sekoura,1
+Montserrat,Picayune,1
+Montenegro,Bar,1
+Montenegro,Novi Sad,1
+Montenegro,Cetinje,1
+Montenegro,Montenegro,1
+Montenegro,Kotor,1
+Mongolia,Selenge,1
+Zambia,Kapiri,1
+Oman,Samail,1
+Oman,Bawhser,1
+Oman,Ibri,1
+Oman,Bawshar,1
+Oman,Rustaq,1
+Mongolia,Baga Toirog,1
+Moldova,Orhei,1
+Moldova,Chiinu,1
+Moldova,Chinsinau,1
+Moldova,Chisina,1
+Moldova,Chisinãu (ex Kishinev),1
+Moldova,Drochia,1
+Moldova,Chisnau,1
+Moldova,Vorniceni,1
+Moldova,Saint Chisinau,1
+Micronesia,Kolonia,1
+Mayotte,Mayotte,1
+Mauritius,Curepipe,1
+Mauritius,Pamplemousses,1
+Mauritius,Floréal,1
+Mauritius,Forbach,1
+Mauritius,Solferino Phoenix,1
+Mauritius,Solferino-Phoenix,1
+Mauritius,Sayed Hossen Road,1
+Mauritius,Quatres Bornes,1
+Mauritius,Candos,1
+Mauritius,Centre de Flacq,1
+Martinique,Saint-Esprit,1
+Martinique,Fort-de-France Cedex,1
+Martinique,Ducos,1
+Martinique,Saint-Pierre,1
+Malta,Msd06 Gwardiamangia,1
+Malta,Mosta,1
+Malta,Many Locations,1
+Malta,Gwardiamangia,1
+Malta,Attard,1
+Malta,Paola,1
+Malta,Xewkija,1
+Malta,Xaghra,1
+Malta,Victoria,1
+Malta,Tal-Qroqq,1
+Malta,Sliema,1
+Malta,San Ġiljan,1
+Malta,Saint Julians,1
+Malta,Rabat,1
+Malta,Multiple Locations,1
+Mali,Mopti,1
+Mali,Mali,1
+Mali,Koro,1
+Zambia,Kasama,1
+Palestinian Territories,Jerusalem,1
+Palestinian Territories,Al-Zahra',1
+Palestinian Territories,Deir al-Balah,1
+Palestinian Territories,Deir Ghassaneh,1
+Palestinian Territories,Khan Yunis,1
+Palestinian Territories,Ramallah and Al-Bireh,1
+Palestinian Territories,Zahra City,1
+Mali,Kolondiéba,1
+Mali,Kolokani Circle,1
+Mali,Bougoula,1
+Mali,Faladiè,1
+Mali,Diassa,1
+Zambia,Katete,1
+Zambia,Katete District,1
+Panama,Clayton Ciudad Del Saber Edificio 118,1
+Panama,"Clayton, Ciudad Del Saber Edificio 219",1
+Panama,Via Cincuentenario,1
+Panama,Arraiján,1
+Panama,Consultorios Royal Center 108,1
+Panama,Carrasquilla Panama,1
+Panama,Curundú,1
+Panama,Carrasquilla,1
+Panama,David Chiriqui,1
+Panama,"David, Chiriqui",1
+Panama,El Espino,1
+Panama,"Guadalupe, La Chorrera",1
+Panama,Calle,1
+Panama,Calidonia,1
+Panama,Caledonia,1
+Panama,Nuevo Arraiján,1
+Panama,Ocean Business Plaza,1
+Panama,Panamá,1
+Panama,Panama - La Chorrera,1
+Panama,Bella Vista,1
+Panama,Panama Panama,1
+Panama,Panama Republic Panama,1
+Panama,Penonomé,1
+Panama,"Piso Numero 5, Consultorio 12; Via Espana, Las Sabanas,",1
+Panama,Barrio Colón,1
+Panama,Arraijan/Vista Alegre,1
+Panama,Republica de Panama,1
+Panama,Republico de Panama,1
+Panama,Río Hato,1
+Panama,Chitré,1
+Panama,Ciudad de Panama - La Chorrera,1
+Panama,San Jose de David,1
+Mali,Djalakorodji,1
+Mali,Tiby,1
+Mali,Banamba,1
+Zambia,Kenani,1
+Zambia,Rufunsa,1
+Papua New Guinea,Rabaul,1
+Papua New Guinea,Vanimo,1
+Papua New Guinea,Wewak,1
+Papua New Guinea,Sia,1
+Papua New Guinea,Alotau,1
+Papua New Guinea,Karkar District,1
+Papua New Guinea,Kavieng Subdistrict,1
+Papua New Guinea,Madang and Maprik,1
+Papua New Guinea,Marup Village,1
+Papua New Guinea,Mount Hagen,1
+Papua New Guinea,Namatanai,1
+Mali,Pongono,1
+Mali,Ou(SqrRoot)(Copyright)less(SqrRoot)(Copyright)bougou,1
+Mali,Niono,1
+Paraguay,Barrio Asunción,1
+Paraguay,Barrio Sajonia Asunción,1
+Paraguay,Esquina Pai Perez,1
+Paraguay,Florida,1
+Paraguay,Pai Perez,1
+Paraguay,Encarnación,1
+Paraguay,Campos Cervera,1
+Paraguay,Concepción,1
+Mali,Bla and San,1
+Maldives,Malè,1
+Malawi,Blantryre,1
+Malawi,Nkhata Bay,1
+Malawi,Domasi,1
+Malawi,"Ndirande, Blantyre",1
+Malawi,"Zingwanga, Blantyre",1
+Malawi,Thyolo,1
+Malawi,Chichiri,1
+Malawi,Iratu,1
+Malawi,Rumphi,1
+Malawi,Mzimba,1
+Malawi,Mwandama,1
+Malawi,Private Bag 360 Blantyre,1
+Malawi,Kapiri,1
+Malawi,Mtakataka,1
+Zambia,Emmasdale,1
+Zambia,Chivuna,1
+Madagascar,Tôlanaro,1
+Madagascar,Miandrivazo,1
+Madagascar,Mahajanga Majunga,1
+Madagascar,Madagascar,1
+Madagascar,Fiananransoa,1
+Madagascar,Fenoarivo,1
+Madagascar,Androhibe,1
+Madagascar,Analamanga,1
+Madagascar,Ambositra,1
+Madagascar,Vohipeno,1
+Madagascar,Vohibato,1
+Madagascar,Tsiroanomandidy,1
+Luxembourg,Esch-alzette,1
+Luxembourg,Dudelange,1
+Luxembourg,Diekierch,1
+Luxembourg,Bridel,1
+Luxembourg,Bissen,1
+Luxembourg,Bertrange,1
+Luxembourg,Bascharage,1
+Luxembourg,Hollenfels,1
+Luxembourg,Warken,1
+Luxembourg,Sanem,1
+Luxembourg,Rumelange,1
+Luxembourg,Rodange,1
+Luxembourg,Redange,1
+Luxembourg,Obercorn,1
+Luxembourg,Many Locations,1
+Luxembourg,Libramont,1
+Luxembourg,Larochette,1
+Luxembourg,Kehlen,1
+Luxembourg,Hosingen,1
+Luxembourg,Barble,1
+Luxembourg,Esch / Alzette,1
+Lithuania,Ziegzdriu K,1
+Lithuania,Vilniuslt,1
+Lithuania,"Vilnius, Kaunas, Klaipeda",1
+Lithuania,Vilnius LT,1
+Lithuania,Vilnius-21,1
+Lithuania,Vilniaus Apskritis,1
+Lithuania,Vilius,1
+Lithuania,Raseiniai,1
+Lithuania,Multiple Cities,1
+Lithuania,Marijampolė,1
+Lithuania,Lithuania,1
+Lithuania,Klapeda,1
+Lithuania,Klaipèda,1
+Lithuania,Kedauniai,1
+Lithuania,Kauno M. Sav,1
+Lithuania,Kaunas County,1
+Lithuania,Garliava,1
+Lithuania,"Eiveniu 2, Kaunas",1
+Lithuania,Dublin,1
+Lithuania,City Name,1
+Lithuania,Birštonas,1
+Lithuania,Žiežmariai,1
+Liechtenstein,Bendern,1
+Libya,Misratah,1
+Libya,Zintan,1
+Libya,Gharyan,1
+Liberia,Suacoco,1
+Liberia,Sinje,1
+Liberia,Sanniquellie,1
+Liberia,Salala,1
+Liberia,Saclepea,1
+Liberia,Panama,1
+Liberia,New Kru Town,1
+Liberia,Margibi,1
+Liberia,Kalkata,1
+Liberia,Harper,1
+Liberia,Fleh-la,1
+Liberia,Charlesville,1
+Liberia,Bong Town,1
+Liberia,Bolahun,1
+Liberia,Zwedru,1
+Lesotho,Koali,1
+Lesotho,Morija,1
+Lebanon,Maten,1
+Lebanon,ManyLocations,1
+Lebanon,Mansourieh,1
+Lebanon,Keserwen,1
+Lebanon,Jdeidé - Metn,1
+Lebanon,Sarba,1
+Lebanon,West Beirut,1
+Lebanon,Tarablus,1
+Lebanon,Taalabya,1
+Lebanon,South Metn,1
+Lebanon,South Beirut,1
+Lebanon,"Jbeil, Lebanon",1
+Lebanon,Jal El Baher,1
+Lebanon,Haykaliyeh-Tripoli,1
+Lebanon,Hadath,1
+Lebanon,El Shouf,1
+Lebanon,El Achrafîyé,1
+Lebanon,El-Chouf,1
+Latvia,Alūksne,1
+Latvia,Krāslavas Apriņķis,1
+Latvia,Ķekava,1
+Latvia,Kaunas,1
+Latvia,Jumprava,1
+Latvia,Zemgale,1
+Latvia,Ventspills,1
+Latvia,Varakļāni,1
+Laos,Muang Phon-Hong,1
+Laos,Sekong,1
+Laos,Muang Sing,1
+Laos,Sainyabuli,1
+Laos,Phouvong,1
+Laos,Pakse,1
+Kyrgyzstan,At-Bashy Village,1
+Kyrgyzstan,"Aksay Plateau, Naryn, Kyrgyzstan, Kyrgyzstan",1
+Kyrgyzstan,"Thalas, Chiu, Issik-Kul",1
+Kyrgyzstan,Aksay Plateau,1
+Kyrgyzstan,Sokuluk Village,1
+Kyrgyzstan,Naryn,1
+Kyrgyzstan,Multiple Locations,1
+Kyrgyzstan,Kara Suu,1
+Kuwait,Sulaibikat,1
+Kuwait,Shweikh,1
+Kuwait,Shuwakh Industrial,1
+Kuwait,Sharq,1
+Kuwait,Sabah Al Salem,1
+Kuwait,Qadesya,1
+Kuwait,Mishrif,1
+Kuwait,Mangaf,1
+Kuwait,Hawalli Area,1
+Kuwait,Farwaniya,1
+Kuwait,Andalusia,1
+Kuwait,Al Faḩāḩīl,1
+Kuwait,Ahmandi,1
+Kuwait,ADAN,1
+Kuwait,Adailiya,1
+Kuwait,Ad Dasmah,1
+Kuwait,Yarmouk,1
+Zambia,Chipata District,1
+Zambia,Macha,1
+Zambia,Masaiti,1
+Zambia,Chililabombwe,1
+Zambia,Mbala,1
+Qatar,Multiple Locations,1
+Qatar,Qatar,1
+Qatar,Zone 51,1
+Qatar,Al Wakrah,1
+Qatar,Alrayyan,1
+Qatar,Al-Wakrah,1
+Zambia,Mfuwe,1
+Republic of the Congo,Yasa Bonga,1
+Republic of the Congo,Beni,1
+Republic of the Congo,Dingila,1
+Republic of the Congo,Dubie,1
+Republic of the Congo,Dungu,1
+Republic of the Congo,Idgwi Island,1
+Republic of the Congo,Isangi,1
+Republic of the Congo,Karawa,1
+Republic of the Congo,Kindu,1
+Republic of the Congo,Kwamouth,1
+Republic of the Congo,Masi Manimba,1
+Republic of the Congo,Mbandaka,1
+Republic of the Congo,Mushie,1
+Republic of the Congo,Mwenga,1
+Republic of the Congo,Ngandajika,1
+Republic of the Congo,"Nkayi, RoC",1
+Republic of the Congo,Nyankunde,1
+Republic of the Congo,Pointe-Noire,1
+Republic of the Congo,Vanga,1
+Zambia,Shampande,1
+Reunion,La Possession,1
+Reunion,La Saline,1
+Reunion,Saint Pierre Cedex,1
+Kosovo,Gjakova,1
+Kosovo,Prizren,1
+Kosovo,Peja,1
+Kiribati,London,1
+Kazakhstan,Nur-Sultan,1
+Kazakhstan,Uzynaghash,1
+Kazakhstan,Alma-Ata,1
+Kazakhstan,Temirtau,1
+Kazakhstan,Temirlanovka,1
+Kazakhstan,Almaty Qalasy,1
+Kazakhstan,Aqtöbe,1
+Kazakhstan,Stepnogorsk,1
+Kazakhstan,Atyrau,1
+Kazakhstan,Zhezqazghan,1
+Kazakhstan,Gvardeysky,1
+Kazakhstan,Rudnyi,1
+Kazakhstan,Petropavlovsc,1
+Kazakhstan,Kaskelen,1
+Jordan,Russeifa,1
+Jordan,ManyLocations,1
+Jordan,Madaba,1
+Jordan,Boehringer Ingelheim Investigational Site,1
+Jordan,Az Zarqaa,1
+Jordan,Aydoun,1
+Jordan,Amaan,1
+Jordan,Aqaba,1
+Jersey,Jersey,1
+Jamaica,Annotto Bay,1
+Jamaica,May Pen,1
+Jamaica,Spanish Town,1
+Jamaica,Mandeville,1
+Jamaica,"Mona, Kingston 7",1
+Iraq,"Dohuk, Sulaimani, Erbil, Rural Areas",1
+Iraq,Dhi-Qar,1
+Iraq,Fallujah,1
+Iraq,AL-Kadimya,1
+Iraq,Sulaimania,1
+Iraq,Soran,1
+Iraq,"Several Cities in Iraq (Karbala, Basra, Najaf, Etc.)",1
+Iraq,Al-diwanyia,1
+Iraq,Sulaymānīyah,1
+Iraq,Risafa,1
+Iraq,Al Muthanná,1
+Iraq,AL Taqaddum,1
+Iraq,Anbar,1
+Iraq,Bab Al Muadham,1
+Iraq,Maysan Governorate,1
+Iraq,Manşūrīyah,1
+Iraq,Madīnat Bābil,1
+Iraq,Kut,1
+Iraq,Kurdistan,1
+Iraq,Camp Taji,1
+Iran,Mahmood-Abaad,1
+Iran,Khorramabad,1
+Iran,Kalāleh,1
+Iran,Islamshahr,1
+Iran,Hormozgan,1
+Iran,Ferdows,1
+Iran,Eslamshahr,1
+Iran,Bushehr,1
+Iran,BandarAbbas,1
+Iran,Bam,1
+Iran,Āmol,1
+Iran,Tehran University of Medical Sciences,1
+Zambia,Mutendere,1
+Rwanda,Nyakarenzo,1
+Rwanda,"Bugesera District, Nyamata Sector",1
+Rwanda,Bushekeri,1
+Rwanda,Ruhuha,1
+Rwanda,Nyanza,1
+Rwanda,Gysenyi,1
+Rwanda,Kabutare,1
+Rwanda,Kacyiru,1
+Rwanda,Kagano,1
+Rwanda,Gitarama/Muhanga,1
+Rwanda,Gitambi,1
+Rwanda,Nzahaha,1
+Rwanda,Kanombe,1
+Rwanda,Gihombo,1
+Rwanda,Rwimbogo,1
+Rwanda,Shangi,1
+Rwanda,Karengera,1
+Rwanda,Kibogora,1
+Rwanda,Rangiro,1
+Rwanda,Rukara,1
+Rwanda,Giheke,1
+Rwanda,Kinazi,1
+Rwanda,Kinihira,1
+Saint Kitts and Nevis,Ramsbury Site,1
+Saint Martin,Saint Martin,1
+San Marino,Domagnano,1
+Iceland,Iceland,1
+Iceland,Hudlaeknaslodin,1
+Iceland,Storhofda 45,1
+Iceland,Hringbraut,1
+Iceland,Fossvogur. Reykjavic,1
+Iceland,Multiple,1
+Iceland,Reykhavik,1
+Iceland,Various Cities in Iceland,1
+Iceland,Investigative Site,1
+Iceland,Hafnarfjördur,1
+Honduras,Tegucugalpa,1
+Honduras,Soto Cano Air Base,1
+Honduras,Santa Cruz de Yojoa,1
+Honduras,Santa Bárbara,1
+Honduras,Multiple Locations,1
+Honduras,La Esperanza,1
+Honduras,Concepción,1
+Honduras,Barrio del Centro,1
+Zambia,Mwavi,1
+Haiti,Plaine du Nord,1
+Zambia,Mwense,1
+Zambia,Namwala,1
+Zambia,Chibombo,1
+Senegal,All Cities Where There Is A Clinic,1
+Senegal,Diamniadio,1
+Senegal,"Oudallaye, Mbem-Mbem, Salalatou, Doundé, Nianghana, Gassane",1
+Senegal,Oussouye,1
+Senegal,Fatick,1
+Senegal,Potou,1
+Senegal,Kébémer,1
+Senegal,Sali,1
+Senegal,Guediawaye GOL SUD,1
+Senegal,Senegal,1
+Senegal,Sokone,1
+Senegal,Karang Poste,1
+Senegal,Thiadiay and Kolda,1
+Senegal,Kedoungou,1
+Senegal,Keur Socé,1
+Senegal,Louga,1
+Haiti,Pierre Payen,1
+Haiti,Montrouis,1
+Haiti,Marc,1
+Haiti,Lenbe,1
+Haiti,Cangé,1
+Haiti,Saint-Marc,1
+Guinea-Bissau,Varela,1
+Guinea-Bissau,Paunca,1
+Guinea-Bissau,Bandim,1
+Guinea-Bissau,"Apartado 861, Bissau",1
+Guinea-Bissau,Catío,1
+Guinea,Kindia,1
+Guinea,Kankan,1
+Guinea,Gueckedou,1
+Guinea,Boké,1
+Guinea,Kissidougou,1
+Guinea,N'Zerekore,1
+Guinea,Maférinya,1
+Guinea,Macenta,1
+Guinea,Labé,1
+Guinea,Donka,1
+Guatemala,Multiple Locations,1
+Guatemala,Mixco,1
+Guatemala,Mazatenango,1
+Guatemala,Jalapa,1
+Guatemala,Investigative Site,1
+Zambia,Chadiza,1
+Zambia,Ndola/Kitwe,1
+Zambia,Nyimba,1
+Zambia,Pemba,1
+Zambia,Petauke,1
+Zambia,Kabwe,1
+Guatemala,Guatemala: Coban,1
+Guatemala,Guatelama City,1
+Guatemala,Gautemala City,1
+Guatemala,Escuintla Escuintla,1
+Guatemala,Edificio Multimedica,1
+Guatemala,Departamento de San Marcos,1
+Guatemala,Cuidad de Guatemala,1
+Serbia and Montenegro,Bijelo Polje,1
+Serbia and Montenegro,Zrenjanin,1
+Serbia and Montenegro,Beograd (Belgrade),1
+Serbia and Montenegro,Kotor,1
+Serbia and Montenegro,Knez Selo,1
+Seychelles,Victoria,1
+Guatemala,Comalapa,1
+Guatemala,Chiimaltenango,1
+Guatemala,Caballo Blanco,1
+Guatemala,Barbena Santa Rosa,1
+Zambia,Kabwe;Chibombo,1
+Sierra Leone,Rokupr,1
+Sierra Leone,Bandasuma,1
+Sierra Leone,Bendu Malen,1
+Sierra Leone,Bombali District,1
+Sierra Leone,Futa Peje,1
+Sierra Leone,Gbinti,1
+Sierra Leone,Gerihun,1
+Sierra Leone,Goderich,1
+Sierra Leone,Gofor,1
+Sierra Leone,Hastings,1
+Sierra Leone,Jui,1
+Sierra Leone,Kailahun,1
+Sierra Leone,Kapesseh,1
+Sierra Leone,Koidu,1
+Sierra Leone,Koinadugu,1
+Sierra Leone,Kono,1
+Sierra Leone,Mange,1
+Sierra Leone,Njala,1
+Sierra Leone,Nyandehun,1
+Sierra Leone,Petifu,1
+Sierra Leone,Port Loko District,1
+Sierra Leone,Sahn,1
+Sierra Leone,Sahn Malen,1
+Sierra Leone,Tonkolili District,1
+Sierra Leone,Waterloo,1
+Sierra Leone,Western Area District,1
+Guatemala,Zona 11 Guatemala,1
+Guatemala,Antigua,1
+Guatemala,Vista Hermosa I,1
+Guatemala,Vila Hermosa I,1
+Guatemala,Sololá,1
+Guatemala,Santiago Sacatepéquez,1
+Zambia,Kabuta,1
+Singapore,S'pore,1
+Singapore,Simei New Town,1
+Singapore,Sinapore,1
+Singapore,Sites in Singapore,1
+Singapore,Spoc,1
+Singapore,Tiong Bahru,1
+Singapore,5 Lower Kent Ridge Road,1
+Singapore,Tiong Bahru Estate,1
+Singapore,"5 Lower Kent Ridge Road, Singapore",1
+Singapore,Bukit Batok New Town,1
+Singapore,Bukit Timah Road,1
+Singapore,Central Singapore,1
+Singapore,Connexion,1
+Singapore,Farrer Park,1
+Singapore,Hospital Drive,1
+Singapore,Investigative Site,1
+Singapore,Kuala Lumpur,1
+Singapore,Lower Kent Ridge Road,1
+Singapore,Napier Road,1
+Singapore,Pasir Panjang,1
+Singapore,Punggol,1
+Guatemala,Santa Rosita,1
+Guatemala,Santa María de Jesús,1
+Guatemala,San Pablo La Laguna,1
+Guatemala,San Marcos,1
+Guatemala,San Andrés Semetabaj,1
+Guatemala,Rabinal,1
+Guatemala,Quetzaltenango Ciudad,1
+Guam,Tiyan,1
+Guam,Mangilao Village,1
+Guadeloupe,Village,1
+Guadeloupe,Sainte-Rose,1
+Guadeloupe,Saint-Louis,1
+Guadeloupe,Port-Louis,1
+Guadeloupe,Le Moule,1
+Guadeloupe,Le Gosier,1
+Guadeloupe,Capesterre-Belle-Eau,1
+Guadeloupe,Gourbeyre,1
+Grenada,True Blue,1
+Grenada,The Lime,1
+Greenland,Tasiilaq,1
+Greenland,Aasiaat,1
+Greenland,Qasigiannguit,1
+Greenland,Qaqortoq,1
+Greenland,Nuussuaq,1
+Gibraltar,Gibraltar,1
+Ghana,Oti Region,1
+Ghana,Ofinso,1
+Ghana,Nkwanta North District,1
+Ghana,Nkawie Panyin,1
+Ghana,Cantonments,1
+Ghana,Brong Ahafo Region,1
+Ghana,Bonsasso,1
+Ghana,Bolgatanga,1
+Ghana,Boadi,1
+Ghana,Bekwai,1
+Ghana,Ayensuanor District,1
+Ghana,Atua,1
+Ghana,Atebubu,1
+Ghana,Assesewa,1
+Ghana,Ashaiman,1
+Ghana,Amasaman,1
+Ghana,Akuse,1
+Ghana,Afayili,1
+Ghana,Adukrom,1
+Ghana,Adawso,1
+Ghana,Accra-North,1
+Ghana,"Abura, Komenda, Agona, Upper Denkyira",1
+Georgia,Lorient Cedex,1
+Georgia,Lisi Lake,1
+Georgia,Kvemo Kartli,1
+Georgia,Imereti,1
+Georgia,Akhalts'ikhe,1
+Georgia,K'obulet'i,1
+Georgia,Tnilisi,1
+Zambia,Kafue,1
+Zambia,Kalulushi,1
+Zambia,Kamwala,1
+Afghanistan,Parwan,1
+Afghanistan,Laghmān,1
+Afghanistan,Khāş Kunaṟ,1
+Solomon Islands,Auki,1
+Somalia,Dusa Marreb,1
+Somalia,Borama,1
+Georgia,Bolnisi,1
+Georgia,Budapest,1
+Georgia,T'erjola,1
+Georgia,Samtredia,1
+Georgia,Sagarejo,1
+Georgia,Gardabani,1
+Georgia,Many Locations,1
+Georgia,Lviv,1
+Gabon,Oyem,1
+Gabon,Makokou,1
+Gabon,Lambaréne,1
+Gabon,Fougamou,1
+Gabon,B.P. 118 Lambarene,1
+Gabon,Port-Gentil,1
+French Southern and Antarctic Lands,Port-aux-Français,1
+French Polynesia,Uturoa,1
+French Polynesia,Paéa,1
+French Polynesia,Faa'a,1
+Fiji,Samabula,1
+Fiji,Padang,1
+Fiji,Lautoka,1
+Federal Republic of Yugoslavia,Suhareka,1
+Federal Republic of Yugoslavia,Novi Sad,1
+Faroe Islands,Toulouse,1
+Ethiopia,Girawa,1
+Ethiopia,Gīmbīcho,1
+Ethiopia,Gama Goffa,1
+Ethiopia,Dukem,1
+Eswatini,Ndvwabangeni,1
+Eswatini,Horo,1
+Eswatini,Hlatikulu,1
+Eswatini,Hhukwini,1
+Eswatini,Dvokolwako,1
+Eswatini,Zombodze,1
+Eswatini,Vuvulane,1
+Eswatini,Velebantfu,1
+Eswatini,Ulm,1
+Eswatini,Siphofaneni,1
+Eswatini,Siphocosini,1
+Eswatini,Nfontjeni,1
+Eswatini,Ndzingeni,1
+Eswatini,Ndzevane,1
+Estonia,"Meegomäe Village, Võru County",1
+Estonia,"Haabneeme, Viimsi Vald",1
+Estonia,Sõmeru,1
+Estonia,Sillamäe,1
+Estonia,Estonia,1
+Estonia,Rapla,1
+Estonia,Elva,1
+Estonia,Raja,1
+Estonia,Pÿrnu N/A,1
+Estonia,Järvamaa,1
+Estonia,Põlva,1
+Estonia,Põltsamaa,1
+Estonia,Pärsti Vald,1
+Estonia,Dublin,1
+Estonia,Kadrina,1
+Estonia,Kiviõli,1
+Zimbabwe,Seki,1
+South Sudan,Jamjang,1
+South Sudan,Barcelona,1
+South Sudan,Gogrial West,1
+South Sudan,Aweil,1
+South Sudan,Bunj,1
+South Sudan,Lankien,1
+South Sudan,Malualkon,1
+Eritrea,Asmara,1
+Equatorial Guinea,Santiago de Baney,1
+El Salvador,Barcelona,1
+El Salvador,Ávila,1
+El Salvador,Antiguo Cuscatlán,1
+El Salvador,Zacamil,1
+El Salvador,Vizcaya,1
+El Salvador,Vic (Barcelona),1
+El Salvador,Usulutan,1
+El Salvador,"Santa Tecla, La Libertad, El Salvador",1
+El Salvador,"Santa Tecla, La Libertad",1
+El Salvador,Santa Elena,1
+El Salvador,San Vicente,1
+El Salvador,Planes de Renderos,1
+El Salvador,Colonia Escalón,1
+El Salvador,Many Locations,1
+El Salvador,La Libertad,1
+El Salvador,El Escalón,1
+El Salvador,Comasagua,1
+El Salvador,Multiple Locations,1
+Ecuador,Milagro,1
+Ecuador,Guayaquil-Guayas,1
+Ecuador,Gauyas,1
+Ecuador,Escobedo,1
+Ecuador,El Ángel,1
+Ecuador,Daule,1
+Ecuador,Cumbayá,1
+Ecuador,Ciudadela Kennedy,1
+Ecuador,Capilla Mauta,1
+Ecuador,Boehringer Ingelheim Investigational Site,1
+Ecuador,Avenida La Coruña Nº 6337 Y San Ignacio,1
+Ecuador,Investigative Site,1
+Ecuador,Zaruma,1
+Ecuador,Santo Domingo,1
+Ecuador,Pastocalle,1
+Dominican Republic,Higüey,1
+Dominican Republic,Higuamo,1
+Dominican Republic,"Sosua, Cabarete",1
+Dominican Republic,Socorro Sanchez No. 160,1
+Dominican Republic,Santo Domingo. D.N.,1
+Dominican Republic,Azua,1
+Dominican Republic,Barrio Maria Auxiliadora,1
+Dominican Republic,Santo Domingo Iesta,1
+Dominican Republic,Bella Vista,1
+Dominican Republic,Villa Francisca,1
+Dominican Republic,Concepción de la Vega,1
+Sri Lanka,Werahera,1
+Sri Lanka,Angoda,1
+Sri Lanka,Balapitiya,1
+Sri Lanka,Battaramulla,1
+Sri Lanka,Colombo-80,1
