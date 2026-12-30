@@ -1,4 +1,5 @@
-﻿import json
+﻿import re
+import json
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -619,7 +620,14 @@ with tab_summary:
             textposition="outside",
             hovertemplate="<b>%{x}</b><br>Studies: %{y:,}<br>Share: %{customdata[0]:.2f}%<extra></extra>",
         )
-        fig_cmp.update_layout(showlegend=False, height=320, margin=dict(l=10, r=10, t=20, b=10))
+        max_y = cmp_df["Studies"].max() * 1.18
+        fig_cmp.update_traces(cliponaxis=False)
+        fig_cmp.update_layout(
+            showlegend=False,
+            height=340,
+            margin=dict(l=20, r=20, t=35, b=10),
+            yaxis=dict(range=[0, max_y], title="Studies"),
+        )
         st.plotly_chart(fig_cmp, width="stretch")
 
     st.divider()
@@ -629,7 +637,8 @@ with tab_summary:
     query = st.text_input("Search a country, city, or sponsor", placeholder="e.g., India, New York, Pfizer", key="entity_lookup")
 
     if query.strip():
-        q = query.strip()
+        terms = [t.strip() for t in query.split(",") if t.strip()]
+        pattern = "|".join([re.escape(t) for t in terms])
         s1, s2, s3 = st.columns(3)
 
         with s1:
@@ -640,7 +649,7 @@ with tab_summary:
                 df_s = countries.sort_values(v_col, ascending=False).reset_index(drop=True)
                 df_s["Rank"] = df_s.index + 1
                 df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
-                hits = df_s[df_s[c_col].astype(str).str.contains(q, case=False, na=False)].head(10)
+                hits = df_s[df_s[c_col].astype(str).str.contains(pattern, case=False, na=False)].head(10)
                 st.dataframe(hits[["Rank", c_col, v_col, "Share %"]], width="stretch", hide_index=True)
 
         with s2:
@@ -651,7 +660,7 @@ with tab_summary:
                 df_s = cities.sort_values(v_col, ascending=False).reset_index(drop=True)
                 df_s["Rank"] = df_s.index + 1
                 df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
-                hits = df_s[df_s[ct_col].astype(str).str.contains(q, case=False, na=False)].head(10)
+                hits = df_s[df_s[ct_col].astype(str).str.contains(pattern, case=False, na=False)].head(10)
                 st.dataframe(hits[["Rank", ct_col, v_col, "Share %"]], width="stretch", hide_index=True)
 
         with s3:
@@ -662,7 +671,8 @@ with tab_summary:
                 df_s = sponsors.sort_values(v_col, ascending=False).reset_index(drop=True)
                 df_s["Rank"] = df_s.index + 1
                 df_s["Share %"] = (df_s[v_col] / df_s[v_col].sum() * 100).round(2)
-                hits = df_s[df_s[sp_col].astype(str).str.contains(q, case=False, na=False)].head(10)
+                hits = df_s[df_s[sp_col].astype(str).str.contains(pattern, case=False, na=False)].head(10)
                 st.dataframe(hits[["Rank", sp_col, v_col, "Share %"]], width="stretch", hide_index=True)
     else:
         st.caption("Type a name above to check its rank, count, and share across countries, cities, and sponsors.")
+
