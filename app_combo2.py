@@ -576,6 +576,16 @@ with tab_sponsors:
             )
 # === TAB 4: COUNTRY PROFILE ===
 with tab_summary:
+    import os
+    def _load_country_csv(rel_path):
+        for p in [rel_path, os.path.join(os.path.dirname(__file__), rel_path)]:
+            if os.path.exists(p) and os.path.getsize(p) > 0:
+                return pd.read_csv(p)
+        return pd.DataFrame()
+
+    cities_by_country = _load_country_csv("data_summary/cities_by_country.csv")
+    sponsors_by_country = _load_country_csv("data_summary/sponsors_by_country.csv")
+    yearly_by_country = _load_country_csv("data_summary/yearly_by_country.csv")
     st.subheader("Country Deep Dive & Comparison")
     st.caption("Explore a complete profile for any country—year-wise trend, top cities, and leading sponsors with share %—or compare two countries side by side.")
 
@@ -725,3 +735,4 @@ with tab_summary:
             xaxis=dict(automargin=True),
         )
         st.plotly_chart(fig_cmp, width="stretch")
+
