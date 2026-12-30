@@ -685,7 +685,7 @@ with tab_summary:
                             text=c_yr_yoy["yoy_pct"].map(lambda v: f"{v:+.1f}%"),
                             textposition="outside",
                             cliponaxis=False,
-                            hovertemplate="<b>%{x}</b><br>Change vs. Prior Year: %{y:+.1f}%<extra></extra>",
+                            hovertemplate="<b>%{x}</b><br>Growth: %{y:+.1f}%<extra></extra>",
                         )
                     )
                     fig_yr.update_layout(
@@ -693,7 +693,7 @@ with tab_summary:
                         height=310,
                         margin=dict(l=40, r=20, t=30, b=20),
                         xaxis=dict(title="Year", dtick=1, automargin=True),
-                        yaxis=dict(title="Change vs. Previous Year (%)", zeroline=True, zerolinecolor="#64748b", automargin=True),
+                        yaxis=dict(title="Growth (%)", zeroline=True, zerolinecolor="#64748b", automargin=True),
                     )
 
                 st.plotly_chart(fig_yr, width="stretch")
@@ -782,6 +782,7 @@ with tab_summary:
             xaxis=dict(automargin=True),
         )
         st.plotly_chart(fig_cmp, width="stretch")
+
 
 
 
