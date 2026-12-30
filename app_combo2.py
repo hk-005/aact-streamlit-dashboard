@@ -623,7 +623,7 @@ with tab_summary:
             c_cities = cities_by_country[
                 cities_by_country["country"].astype(str).str.lower() == selected_country.lower()
             ].sort_values("sites", ascending=False).reset_index(drop=True)
-        p4.metric("Top Cities Shown", f"{len(c_cities)}")
+        p4.metric("Top Cities Shown", f"{min(top_n, len(c_cities))}")
 
         # Year-Wise Trend Chart for Selected Country
         if not yearly_by_country.empty:
@@ -782,6 +782,7 @@ with tab_summary:
             xaxis=dict(automargin=True),
         )
         st.plotly_chart(fig_cmp, width="stretch")
+
 
 
 
